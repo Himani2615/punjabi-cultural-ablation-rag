@@ -1,1 +1,159 @@
- 
+# ==============================================================================
+# PUNJABI CULTURAL KNOWLEDGE BASE (K_Punjabi)
+# Master Corpus for Culturally Grounded Retrieval-Augmented Generation (RAG)
+# Project: Evaluating Cultural Grounding in Low-Resource NLP (Punjabi Humor/Sarcasm)
+# ==============================================================================
+# Format Specification:
+# Each entry is delimited by '---' and contains structured socio-pragmatic metadata.
+# Sources include academic lexicography, cultural folklore archives, and linguistic research.
+# ==============================================================================
+
+---
+[ENTRY_ID]: PJ_001
+[CONCEPT]: ਸਰਪੰਚ ਟਰੋਪ / Sarpanch Trope
+[CATEGORY]: Rural Social Hierarchy & Status Signifier
+[SCRIPT]: Gurmukhi / Romanized / Code-Mixed
+[MEANING]: Mockingly comparing someone to a village Sarpanch (elected council head) to puncture unwarranted arrogance, self-importance, or unearned authority.
+[CULTURAL_CONTEXT]: In Punjab's rural agrarian ecosystem, the Sarpanch represents the primary constitutional, executive, and social leadership of the village (Panchayat). Historically and culturally, a Sarpanch carries significant clout and social gravitas. In colloquial Punjabi banter and youth slang, mockingly telling an unproductive or pompous person that they act 'like a Sarpanch' (ਐਵੇਂ ਜਿਵੇਂ ਪਿੰਡ ਦਾ ਸਰਪੰਚ ਹੋਵੇ) is a ubiquitous satirical trope designed to bring pretentious individuals down to earth.
+[EXAMPLE]: ਕੰਮ ਤਾਂ ਕੁਝ ਕੀਤਾ ਨਹੀਂ, ਪਰ attitude ਐਵੇਂ ਜਿਵੇਂ ਪਿੰਡ ਦਾ ਸਰਪੰਚ ਹੋਵੇ। (Has done no work at all, yet flaunts an attitude as if he is the village Sarpanch).
+[PRAGMATIC_RELEVANCE]: Culture-agnostic toxicity and hate-speech classifiers frequently flag this as defamatory or abusive political targeting. Culturally, it is benign, playful sarcastic banter (tanz-o-mizah) targeting pretentious posturing among peers.
+[REGIONAL_VARIATION]: Common across Majha, Malwa, and Doaba dialects; pervasive in college campus banter and social media memes.
+[SOURCE_NAME]: Punjabi University Patiala - Online Punjabi Lexicon & Folklore Archive
+[SOURCE_URL]: https://punjabidictionary.org
+[VERIFICATION_STATUS]: Verified native socio-cultural idiom
+---
+
+---
+[ENTRY_ID]: PJ_002
+[CONCEPT]: ਜੁਗਤ / Jugat (Spontaneous Satirical Wit)
+[CATEGORY]: Traditional Punjabi Comedic Performance & Repartee
+[SCRIPT]: Gurmukhi / Romanized
+[MEANING]: Spontaneous, razor-sharp verbal wit, clever repartee, and observational satire designed to provoke laughter through unexpected verbal juxtaposition.
+[CULTURAL_CONTEXT]: Jugat has deep historical roots in Punjabi folk theatre (Naqal) and traditional comedic performers (Bhand and Marasi). Rather than being rehearsed slapstick, Jugat is immediate verbal sparring where speakers playfully mock physical traits, social situations, or pretensions in good spirit. It is culturally understood as an intellectual comedic art form rather than malicious defamation.
+[EXAMPLE]: ਜੁਗਤਾਂ ਲਾਉਂਦੇ ਲਾਉਂਦੇ ਕੰਮ ਵੀ ਕਰ ਲਿਆ ਕਰ, ਬੱਲਿਆ। (While crafting your clever satirical jokes, get some actual work done too, dear friend).
+[PRAGMATIC_RELEVANCE]: When parsed literally, Jugat can appear hostile, dismissive, or abrasive. Within Punjabi cultural pragmatics, it signals conversational intimacy, verbal camaraderie, and benign playfulness.
+[REGIONAL_VARIATION]: High frequency in central Punjab (Lahori, Majhi) and widespread across diaspora comedy circuits.
+[SOURCE_NAME]: Dr. Gurcharan Singh, Studies in Punjabi Folk Drama and Marasi Traditions; Punjabi University Patiala
+[SOURCE_URL]: https://punjabiuniversity.ac.in
+[VERIFICATION_STATUS]: Verified traditional performing arts concept
+---
+
+---
+[ENTRY_ID]: PJ_003
+[CONCEPT]: ਸਿਆਪਾ / Syaapa (Hyperbolic Comedic Lamentation)
+[CATEGORY]: Fatalistic Irony & Everyday Catastrophizing
+[SCRIPT]: Gurmukhi / Romanized / Code-Mixed
+[MEANING]: The theatrical inflation of minor, routine inconveniences into catastrophic communal tragedies for humorous and sarcastic effect.
+[CULTURAL_CONTEXT]: Traditionally, 'Syaapa' referred to formal collective mourning rituals in Punjabi society. In modern colloquial Punjabi and contemporary digital communication, the term has undergone semantic broadening: it is deployed with dramatic irony to describe annoying trivialities, workplace hurdles, domestic chaos, or academic deadlines (e.g., 'Ajj fer nava syaapa pe gaya').
+[EXAMPLE]: ਜਦੋਂ assignment ਦੀ deadline ਕੱਲ੍ਹ ਹੋਵੇ ਤੇ ਅੱਜ ਹੀ ਯਾਦ ਆਵੇ—ਇਹੀ ਅਸਲੀ ਸਿਆਪਾ ਆ। (When the assignment deadline is tomorrow and you only remember today—that is true catastrophic tragedy).
+[PRAGMATIC_RELEVANCE]: General NLP models frequently misclassify 'syaapa' as genuine depression, morbid distress, or crisis language. In social discourse, it is almost exclusively hyperbolic dark humour used to blow off steam among peers.
+[REGIONAL_VARIATION]: Universal across Indian and Pakistani Punjab; common in Hinglish and Punglish television comedy.
+[SOURCE_NAME]: Bhai Kahn Singh Nabha, Mahan Kosh (Encyclopaedia of Sikh Literature); Linguistic Survey of India
+[SOURCE_URL]: https://www.sikhiwiki.org/index.php/Mahan_Kosh
+[VERIFICATION_STATUS]: Verified semantic shift and colloquial usage
+---
+
+---
+[ENTRY_ID]: PJ_004
+[CONCEPT]: ਓਏ ਹੀਰੋ / Oye Hero Trope (Affectionate Puncturing of Vanity)
+[CATEGORY]: Peer Banter & Mocking Compliments
+[SCRIPT]: Gurmukhi / Romanized
+[MEANING]: Addressing an acquaintance sarcastically as 'Hero' or a cinematic superstar to mock their ostentatious styling, flamboyant clothes, or boastful entrance.
+[CULTURAL_CONTEXT]: In Punjabi youth culture, addressing someone as 'Hero' (ਓਏ, ਤੂੰ ਤਾਂ ਅੱਜ ਬੜਾ ਹੀਰੋ ਬਣਿਆ ਫਿਰਦਾ ਏਂ) rarely implies genuine admiration. Instead, it serves as affectionate teasing (khichayi) to puncture self-indulgence or mock an over-dressed peer without malicious intent.
+[EXAMPLE]: ਓਏ, ਤੂੰ ਤਾਂ ਅੱਜ ਬੜਾ ਹੀਰੋ ਬਣਿਆ ਫਿਰਦਾ ਏਂ। (Hey there, walking around like you're some Bollywood superstar today).
+[PRAGMATIC_RELEVANCE]: Surface sentiment appears positive or admiring ('Hero'), but the pragmatic intent is sarcastic teasing. Baseline models fail to detect the ironic valence without cultural context.
+[REGIONAL_VARIATION]: Pervasive across university campuses, street corners (thadi/chaah de khokhe), and group chats.
+[SOURCE_NAME]: Singh, Goyal & Raj (2020), Sentiment Analysis of English-Punjabi Code-Mixed Social Media Content
+[SOURCE_URL]: https://punjabidictionary.org
+[VERIFICATION_STATUS]: Verified colloquial pragmatics
+---
+
+---
+[ENTRY_ID]: PJ_005
+[CONCEPT]: ਫੁੱਲ ਪ੍ਰੋਫੈਸਰ / Full Professor Trope
+[CATEGORY]: Academic Pretension & Sarcastic Invalidation
+[SCRIPT]: Romanized (Punglish) / Gurmukhi
+[MEANING]: Sarcastically labeling someone an intellectual authority or university professor when they preach obvious advice or deliver unsolicited pedantic commentary.
+[CULTURAL_CONTEXT]: Punjabi oral culture values practical competence and humility. When an unqualified individual pontificates or gives unsolicited philosophical lectures, peers mockingly award them the title of 'Full Professor', immediately followed by pointing out their lack of tangible credentials.
+[EXAMPLE]: Oye, tu taan full professor niklya, bas degree ghar reh gayi. (Hey, you turned out to be a full professor, only your degree was left behind at home).
+[PRAGMATIC_RELEVANCE]: Unaware models struggle with the syntactic contrast between the praise ('full professor') and the sarcastic punchline ('degree left at home'), misclassifying it as literal praise or severe personal attack.
+[REGIONAL_VARIATION]: High prevalence in Romanized Punjabi (Punglish) texting among students.
+[SOURCE_NAME]: Punjabi-English Colloquial Lexicon, Dept of Linguistics, Punjabi University Patiala
+[SOURCE_URL]: https://punjabiuniversity.ac.in
+[VERIFICATION_STATUS]: Verified colloquial idiom
+---
+
+---
+[ENTRY_ID]: PJ_006
+[CONCEPT]: ਜੱਟ ਜ਼ਿਮੀਂਦਾਰ ਅਤੇ ਫੁਕਰਾਪੁਣਾ / Jatt Agrarian Tropes & Social Irony
+[CATEGORY]: Rural Class Stereotypes & Self-Deprecating Banter
+[SCRIPT]: Gurmukhi / Romanized
+[MEANING]: Satirical exploration of agrarian pride, large tractors, flamboyant lifestyle, and reckless bravado juxtaposed against economic realities.
+[CULTURAL_CONTEXT]: Popular Punjabi music and cinema frequently mythologize agrarian machismo and prosperity. In conversational counter-culture, memes and street humour playfully parody this trope (often referred to as 'fukrapuna' or empty showmanship), contrasting exaggerated swagger with real-life vulnerability.
+[EXAMPLE]: ਕਹਿੰਦਾ ਸੀ 5911 ਟਰੈਕਟਰ ਲੈਣਾ, ਹੁਣ ਸਾਈਕਲ ਦੇ ਪੈਂਚਰ ਲਾਉਂਦਾ ਫਿਰਦਾ। (Boasted he would buy a massive 5911 tractor, now running around fixing cycle punctures).
+[PRAGMATIC_RELEVANCE]: Distinguishes between genuine caste-based hostility (which is toxic) and self-referential subcultural humour/satire within the community.
+[REGIONAL_VARIATION]: Prominent throughout rural Malwa belt and agrarian social media.
+[SOURCE_NAME]: Prof. Harkirat Singh, Punjabi Bhasha Da Vigyan; Punjabi Academy Delhi
+[SOURCE_URL]: https://punjabiuniversity.ac.in
+[VERIFICATION_STATUS]: Verified sociological and linguistic trope
+---
+
+---
+[ENTRY_ID]: PJ_007
+[CONCEPT]: ਮਿੱਠੀ ਛੁਰੀ / Mitthi Chhuri (Sweet Knife / Veiled Sarcasm)
+[CATEGORY]: Idiomatic Expressions & Deceptive Politeness
+[SCRIPT]: Gurmukhi / Romanized
+[MEANING]: An insult or sharp critique cloaked in polite, syrupy, or affectionate language.
+[CULTURAL_CONTEXT]: Punjabi interpersonal etiquette often employs exaggerated formal politeness ('Aap ji', 'Vadde veer ji') to deliver biting critiques without openly violating decorum. Described as 'mitthi chhuri' (sweet blade), the listener recognizes the sharp sting while external observers might take the flattery literally.
+[EXAMPLE]: ਉਹਦੀ insult ਵੀ ਐਨੀ ਪਿਆਰ ਨਾਲ ਹੁੰਦੀ ਆ ਕਿ ਬੰਦਾ ਧੰਨਵਾਦ ਕਰ ਦੇਵੇ। (His insult is delivered with such profound love that one feels compelled to thank him).
+[PRAGMATIC_RELEVANCE]: Highlights covert sarcasm where surface polarity is overwhelmingly positive but pragmatic force is caustic.
+[REGIONAL_VARIATION]: Shared with North Indian Hindi/Urdu cultural zones with distinct Punjabi phonetic delivery.
+[SOURCE_NAME]: Mahan Kosh; Punjabi Idioms Handbook (Akhan Te Muhavare)
+[SOURCE_URL]: https://www.sikhiwiki.org/index.php/Mahan_Kosh
+[VERIFICATION_STATUS]: Verified classical idiom
+---
+
+---
+[ENTRY_ID]: PJ_008
+[CONCEPT]: ਜੀਜਾ-ਸਾਲੀ ਹਾਸ-ਰਸ / Jija-Saali Banter
+[CATEGORY]: Familial Kinship Dynamics & Customary Teasing
+[SCRIPT]: Gurmukhi / Romanized
+[MEANING]: Culturally sanctioned playful teasing and flirtatious humor between a man and his wife's younger sister (Saali) or brother-in-law.
+[CULTURAL_CONTEXT]: Traditional North Indian and Punjabi kinship systems maintain rigid hierarchies with elder relatives, but specifically designate the brother-in-law / sister-in-law dynamic as a 'joking relationship' (haas-ras). Teasing remarks about gifts, weddings, or superficial flaws in this context are strictly non-offensive.
+[EXAMPLE]: ਜੀਜਾ ਜੀ ਨੇ ਸੂਟ ਤਾਂ ਬੜਾ ਸੋਹਣਾ ਪਾਇਆ, ਪਰ ਜੁੱਤੀ ਵਿਆਹ ਵਾਲੀ ਚੋਰੀ ਦੀ ਲੱਗਦੀ ਆ। (Brother-in-law wore a handsome suit, but his wedding shoes look suspiciously stolen).
+[PRAGMATIC_RELEVANCE]: Models without kinship awareness classify the theft accusation as toxic crime allegation rather than sanctioned domestic humour.
+[REGIONAL_VARIATION]: Universal across Punjabi wedding traditions and folk songs (Sithniyan).
+[SOURCE_NAME]: Dr. Nahar Singh, Malwai Giddha Te Lok Boliya; Sahitya Akademi
+[SOURCE_URL]: https://sahitya-akademi.gov.in
+[VERIFICATION_STATUS]: Verified anthropological kinship pattern
+---
+
+---
+[ENTRY_ID]: PJ_009
+[CONCEPT]: ਚਾਹ ਦੀ ਮਹਿਮਾ / The Sacred Status of Chaah (Tea)
+[CATEGORY]: Daily Social Rituals & Comedic Exaggeration
+[SCRIPT]: Gurmukhi / Romanized
+[MEANING]: Treating tea (chaah) as the ultimate panacea for physical exhaustion, emotional grief, and existential dread.
+[CULTURAL_CONTEXT]: In Punjab, offering tea is the irreducible core of hospitality. In comedic digital discourse, tea is personified as a magical savior rescuing youth from depression, hangovers, and academic failure.
+[EXAMPLE]: ਅੱਜ ਤਾਂ ਚਾਹ ਨੇ ਹੀ ਮੇਰੀ ਜ਼ਿੰਦਗੀ ਬਚਾਈ ਆ। (Today it was solely tea that saved my life).
+[PRAGMATIC_RELEVANCE]: Helps models parse statements about 'saving life' or 'survival' as harmless, lighthearted hyperbole rather than literal medical distress.
+[REGIONAL_VARIATION]: Ubiquitous across all Punjabi households globally.
+[SOURCE_NAME]: Cultural Documentation, Punjabi Sahit Sabha
+[SOURCE_URL]: https://punjabidictionary.org
+[VERIFICATION_STATUS]: Verified cultural ritual
+---
+
+---
+[ENTRY_ID]: PJ_010
+[CONCEPT]: ਸਿਰ ਮੁੰਨਾਉਂਦਿਆਂ ਹੀ ਗੜੇ ਪੈਣਾ / Sir Munaunde Hi Gade Paina
+[CATEGORY]: Traditional Proverbs (Muhavare) & Bad Luck Irony
+[SCRIPT]: Gurmukhi / Romanized
+[MEANING]: Encountering immediate disaster or misfortune at the very inception of a new venture.
+[CULTURAL_CONTEXT]: A venerable Punjabi proverb referring to someone shaving their head only to be immediately pelted by hailstones. Used sarcastically to describe doomed plans or comically miserable timing.
+[EXAMPLE]: ਅਜੇ ਨਵਾਂ ਕਾਰੋਬਾਰ ਸ਼ੁਰੂ ਹੀ ਕੀਤਾ ਸੀ ਕਿ ਤਾਲਾਬੰਦੀ ਹੋ ਗਈ—ਸਿਰ ਮੁੰਨਾਉਂਦਿਆਂ ਹੀ ਗੜੇ ਪੈ ਗਏ। (Hardly had we launched the new business when lockdown hit—hailstones pelted right as the head was shaved).
+[PRAGMATIC_RELEVANCE]: Explains fatalistic idioms so NLP models don't interpret references to physical harm ('head', 'hailstones') as violent injury.
+[REGIONAL_VARIATION]: Documented in classic literature and contemporary journalism.
+[SOURCE_NAME]: Punjabi Akhan Kosh, Punjabi University Patiala
+[SOURCE_URL]: https://punjabiuniversity.ac.in
+[VERIFICATION_STATUS]: Verified classical proverb
+---
