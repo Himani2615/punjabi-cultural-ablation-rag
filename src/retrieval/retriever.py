@@ -43,10 +43,9 @@ class CulturalKnowledgeIngestor:
         for idx, entry in enumerate(raw_entries):
             entry_str = entry.strip()
             # Ignore comments and headers
-            if not entry_str or entry_str.startswith("#"):
-                # Check if there are key fields inside despite header comments
-                if "[ENTRY_ID]" not in entry_str:
-                    continue
+            # Ignore sections without an entry ID
+            if not entry_str or "[ENTRY_ID]" not in entry_str:
+                continue
 
             # Extract fields using regex
             doc_id_match = re.search(r"\[ENTRY_ID\]:\s*(.+)", entry_str)

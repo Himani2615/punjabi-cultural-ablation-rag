@@ -8,6 +8,7 @@ Trains separate XLM-RoBERTa models for each condition:
 """
 
 import sys
+import argparse
 from pathlib import Path
 import yaml
 import numpy as np
@@ -22,20 +23,22 @@ from transformers import (
     DataCollatorWithPadding,
 )
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-from data_loader import load_data
-from retrieval.retriever import CulturalKnowledgeManager
-from preprocessing.text_cleaner import PunjabiTextCleaner
-
-
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "src"))
+
+from src.data_loader import load_data
+from src.retrieval.retriever import CulturalKnowledgeManager
+from src.preprocessing.text_cleaner import PunjabiTextCleaner
+
 CONFIG_PATH = ROOT / "config" / "config.yaml"
 
 
 def load_config():
-    with open(CONFIG_PATH, "r", encoding="utf-8") as f:
-        return yaml.safe_load(f)
+    if CONFIG_PATH.exists():
+        with open(CONFIG_PATH, "r", encoding="utf-8") as f:
+            return yaml.safe_load(f)
+    return {}
 
 
 def prepare_condition_data(
@@ -96,13 +99,17 @@ def train_condition_model(
     id2label,
     output_dir,
     config,
+    epochs=3,
+    batch_size=4,
+    learning_rate=2e-5,
 ):
     """Trains XLM-RoBERTa model for a specific condition."""
     model_name = config.get("classifier", {}).get("model_name", "xlm-roberta-base")
     max_length = config.get("classifier", {}).get("max_sequence_length", 128)
 
     print(f"\n{'='*60}")
-    print(f"Training model for Condition {condition}")
+    print(f"Training model for Condition {condition} ({model_name})")
+    print(f"Epochs: {epochs} | Batch size: {batch_size} | Learning rate: {learning_rate}")
     print(f"{'='*60}")
 
     tokenizer = AutoTokenizer.from_pretrained(model_name)
@@ -137,10 +144,10 @@ def train_condition_model(
 
     args = TrainingArguments(
         output_dir=str(ROOT / "outputs" / f"training_{condition.lower()}"),
-        num_train_epochs=3,
-        learning_rate=2e-5,
-        per_device_train_batch_size=4,
-        per_device_eval_batch_size=4,
+        num_train_epochs=epochs,
+        learning_rate=learning_rate,
+        per_device_train_batch_size=batch_size,
+        per_device_eval_batch_size=batch_size,
         eval_strategy="epoch",
         save_strategy="no",
         logging_steps=10,
@@ -162,7 +169,7 @@ def train_condition_model(
     print(f"\nStarting fine-tuning for Condition {condition}...")
     trainer.train()
 
-    print(f"\nTest-set results for Condition {condition}:")
+    print(f"\nTest-set evaluation for Condition {condition}:")
     metrics = trainer.evaluate()
     print(metrics)
 
@@ -190,24 +197,60 @@ def train_condition_model(
     return metrics, predicted_ids
 
 
+def parse_args():
+    parser = argparse.ArgumentParser(description="Train Condition-Specific XLM-RoBERTa Models")
+    parser.add_argument(
+        "--data_path",
+        type=str,
+        default=None,
+        help="Path to dataset CSV (if omitted, uses config.yaml default)",
+    )
+    parser.add_argument(
+        "--epochs",
+        type=int,
+        default=3,
+        help="Number of training epochs (default: 3)",
+    )
+    parser.add_argument(
+        "--batch_size",
+        type=int,
+        default=4,
+        help="Batch size for training and eval (default: 4)",
+    )
+    parser.add_argument(
+        "--learning_rate",
+        type=float,
+        default=2e-5,
+        help="Learning rate (default: 2e-5)",
+    )
+    parser.add_argument(
+        "--conditions",
+        nargs="+",
+        default=["A", "B", "C", "D"],
+        help="List of conditions to train (e.g., --conditions A B C D, or --conditions C)",
+    )
+    return parser.parse_args()
+
+
 def main():
-    print("="*60)
+    args = parse_args()
+
+    print("=" * 60)
     print("FOUR-CONDITION ABLATION TRAINING")
-    print("="*60)
+    print("=" * 60)
 
     # Load configuration
     config = load_config()
 
     # Load data
-    train_df, test_df, label2id, id2label = load_data()
+    train_df, test_df, label2id, id2label = load_data(data_path=args.data_path)
 
     # Initialize knowledge manager for contextual conditions
     print("\nInitializing Cultural Knowledge Manager...")
     knowledge_manager = CulturalKnowledgeManager(config)
     knowledge_manager.load_all_indexes()
 
-    # Train models for all four conditions
-    conditions = ["A", "B", "C", "D"]
+    conditions = [c.upper() for c in args.conditions]
     condition_names = {
         "A": "zero_context",
         "B": "pan_indian",
@@ -218,6 +261,10 @@ def main():
     all_results = {}
 
     for condition in conditions:
+        if condition not in condition_names:
+            print(f"[WARNING] Skipping unknown condition: {condition}")
+            continue
+
         condition_name = condition_names[condition]
         output_dir = ROOT / "models" / f"xlmr_{condition_name}"
 
@@ -241,13 +288,16 @@ def main():
 
         # Train model
         metrics, predictions = train_condition_model(
-            condition,
-            train_dataset,
-            test_dataset,
-            label2id,
-            id2label,
-            output_dir,
-            config,
+            condition=condition,
+            train_dataset=train_dataset,
+            test_dataset=test_dataset,
+            label2id=label2id,
+            id2label=id2label,
+            output_dir=output_dir,
+            config=config,
+            epochs=args.epochs,
+            batch_size=args.batch_size,
+            learning_rate=args.learning_rate,
         )
 
         all_results[condition] = {
@@ -257,18 +307,20 @@ def main():
         }
 
     # Summary comparison
-    print("\n" + "="*60)
+    print("\n" + "=" * 60)
     print("SUMMARY: CONDITION COMPARISON")
-    print("="*60)
+    print("=" * 60)
     for condition, results in all_results.items():
         print(f"\nCondition {condition}:")
-        print(f"  Accuracy: {results['metrics']['eval_accuracy']:.4f}")
-        print(f"  Macro F1: {results['metrics']['eval_macro_f1']:.4f}")
-        print(f"  Model: {results['output_dir']}")
+        eval_acc = results["metrics"].get("eval_accuracy", 0.0)
+        eval_f1 = results["metrics"].get("eval_macro_f1", 0.0)
+        print(f"  Accuracy: {eval_acc:.4f}")
+        print(f"  Macro F1: {eval_f1:.4f}")
+        print(f"  Saved Checkpoint: {results['output_dir']}")
 
-    print("\n" + "="*60)
-    print("TRAINING COMPLETE")
-    print("="*60)
+    print("\n" + "=" * 60)
+    print("TRAINING PIPELINE COMPLETE")
+    print("=" * 60)
 
 
 if __name__ == "__main__":
