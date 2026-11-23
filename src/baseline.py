@@ -6,7 +6,8 @@ from transformers import (
 
 
 class PunjabiBaseline:
-    def __init__(self, model_name, label2id, id2label):
+    def __init__(self, model_name, label2id, id2label, max_length=256):
+        self.max_length = max_length
         self.tokenizer = AutoTokenizer.from_pretrained(model_name)
 
         self.model = AutoModelForSequenceClassification.from_pretrained(
@@ -20,5 +21,5 @@ class PunjabiBaseline:
         return self.tokenizer(
             list(texts),
             truncation=True,
-            max_length=128,
+            max_length=self.max_length,
         )

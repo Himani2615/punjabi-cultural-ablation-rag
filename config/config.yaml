@@ -31,15 +31,15 @@ paths:
 retrieval:
   top_k: 2
   min_score: 0.0
-  embedding_type: "tfidf"  # 'tfidf' provides robust offline fallback; 'huggingface' enables dense multilingual transformers
+  embedding_type: "huggingface"  # Changed from 'tfidf'
   embedding_model_name: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
   chunk_delimiter: "---"
 
 classifier:
   model_name: "xlm-roberta-base"
-  max_sequence_length: 128
-  context_max_length: 64
-  batch_size: 4
+  max_sequence_length: 256       # Changed from 128
+  context_max_length: 128
+  batch_size: 8
   num_labels: 5
   labels:
     - "dark_humor"

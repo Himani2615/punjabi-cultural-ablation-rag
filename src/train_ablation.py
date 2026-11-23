@@ -13,6 +13,8 @@ from pathlib import Path
 import yaml
 import numpy as np
 import pandas as pd
+import torch
+import torch.nn as nn
 from datasets import Dataset
 from sklearn.metrics import accuracy_score, f1_score, classification_report
 from transformers import (
@@ -32,6 +34,27 @@ from src.retrieval.retriever import CulturalKnowledgeManager
 from src.preprocessing.text_cleaner import PunjabiTextCleaner
 
 CONFIG_PATH = ROOT / "config" / "config.yaml"
+
+import torch
+import torch.nn as nn
+
+
+class WeightedTrainer(Trainer):
+    """Custom Trainer applying smoothed class weights to prevent majority-class collapse."""
+    def __init__(self, class_weights=None, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.class_weights = class_weights
+
+    def compute_loss(self, model, inputs, return_outputs=False, **kwargs):
+        labels = inputs.pop("labels")
+        outputs = model(**inputs)
+        logits = outputs.get("logits")
+        loss_fct = nn.CrossEntropyLoss(
+            weight=self.class_weights.to(logits.device) if self.class_weights is not None else None
+        )
+        loss = loss_fct(logits.view(-1, self.model.config.num_labels), labels.view(-1))
+        return (loss, outputs) if return_outputs else loss
+
 
 
 def load_config():
@@ -99,18 +122,25 @@ def train_condition_model(
     id2label,
     output_dir,
     config,
-    epochs=3,
-    batch_size=4,
-    learning_rate=2e-5,
+    epochs=6,
+    batch_size=8,
+    learning_rate=3e-5,
 ):
     """Trains XLM-RoBERTa model for a specific condition."""
     model_name = config.get("classifier", {}).get("model_name", "xlm-roberta-base")
-    max_length = config.get("classifier", {}).get("max_sequence_length", 128)
+    max_length = config.get("classifier", {}).get("max_sequence_length", 256)
 
     print(f"\n{'='*60}")
     print(f"Training model for Condition {condition} ({model_name})")
-    print(f"Epochs: {epochs} | Batch size: {batch_size} | Learning rate: {learning_rate}")
+    print(f"Epochs: {epochs} | Batch size: {batch_size} | Max len: {max_length} | LR: {learning_rate}")
     print(f"{'='*60}")
+
+    # Compute smoothed class weights to prevent majority-class collapse
+    counts = np.bincount(train_dataset["labels"], minlength=len(label2id))
+    counts = np.maximum(counts, 1)
+    weights = (len(train_dataset) / (len(label2id) * counts)) ** 0.5
+    class_weights = torch.tensor(weights, dtype=torch.float)
+    print(f"Class weights: {np.round(weights, 2)}")
 
     tokenizer = AutoTokenizer.from_pretrained(model_name)
     model = AutoModelForSequenceClassification.from_pretrained(
@@ -146,10 +176,14 @@ def train_condition_model(
         output_dir=str(ROOT / "outputs" / f"training_{condition.lower()}"),
         num_train_epochs=epochs,
         learning_rate=learning_rate,
+        warmup_ratio=0.1,
+        weight_decay=0.01,
         per_device_train_batch_size=batch_size,
         per_device_eval_batch_size=batch_size,
         eval_strategy="epoch",
-        save_strategy="no",
+        save_strategy="epoch",
+        load_best_model_at_end=True,
+        metric_for_best_model="macro_f1",
         logging_steps=10,
         report_to="none",
         seed=42,
@@ -157,7 +191,8 @@ def train_condition_model(
 
     data_collator = DataCollatorWithPadding(tokenizer=tokenizer)
 
-    trainer = Trainer(
+    trainer = WeightedTrainer(
+        class_weights=class_weights,
         model=model,
         args=args,
         train_dataset=train_dataset,
@@ -196,7 +231,6 @@ def train_condition_model(
 
     return metrics, predicted_ids
 
-
 def parse_args():
     parser = argparse.ArgumentParser(description="Train Condition-Specific XLM-RoBERTa Models")
     parser.add_argument(
@@ -208,19 +242,19 @@ def parse_args():
     parser.add_argument(
         "--epochs",
         type=int,
-        default=3,
+        default=6,
         help="Number of training epochs (default: 3)",
     )
     parser.add_argument(
         "--batch_size",
         type=int,
-        default=4,
+        default=8,
         help="Batch size for training and eval (default: 4)",
     )
     parser.add_argument(
         "--learning_rate",
         type=float,
-        default=2e-5,
+        default=3e-5,
         help="Learning rate (default: 2e-5)",
     )
     parser.add_argument(
@@ -244,6 +278,18 @@ def main():
 
     # Load data
     train_df, test_df, label2id, id2label = load_data(data_path=args.data_path)
+
+    eval_dir = ROOT / "data" / "evaluation"
+    eval_dir.mkdir(parents=True, exist_ok=True)
+    test_export = test_df.copy()
+    if "primary_label" not in test_export.columns:
+        test_export["primary_label"] = test_export["labels"].map(id2label)
+    test_export.to_csv(eval_dir / "test_split.csv", index=False)
+
+    knowledge_manager = CulturalKnowledgeManager(config)
+    knowledge_manager.build_all_indexes()
+    knowledge_manager.load_all_indexes()
+
 
     # Initialize knowledge manager for contextual conditions
     print("\nInitializing Cultural Knowledge Manager...")
