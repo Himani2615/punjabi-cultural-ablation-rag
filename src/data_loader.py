@@ -7,7 +7,7 @@ from sklearn.model_selection import train_test_split
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config" / "config.yaml"
-DEFAULT_DATA_PATH = ROOT / "data" / "annotated" / "sample_punjabi_humor_dataset.csv"
+DEFAULT_DATA_PATH = ROOT / "data" / "annotated" / "combined_dataset.csv"
 
 STANDARD_LABELS = [
     "dark_humor",
