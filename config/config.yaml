@@ -9,7 +9,7 @@ project:
 
 paths:
   data:
-    annotated: "data/annotated/sample_punjabi_humor_dataset.csv"
+    annotated: "data/annotated/combined_dataset.csv"
     raw: "data/raw"
     processed: "data/processed"
     evaluation: "data/evaluation"
