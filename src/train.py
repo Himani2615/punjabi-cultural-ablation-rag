@@ -14,7 +14,12 @@ sys.path.insert(0, str(ROOT / "src"))
 import numpy as np
 from datasets import Dataset
 from sklearn.metrics import accuracy_score, f1_score, classification_report
-from transformers import Trainer, TrainingArguments, DataCollatorWithPadding
+from transformers import (
+    Trainer,
+    TrainingArguments,
+    DataCollatorWithPadding,
+    set_seed,
+)
 
 from src.data_loader import load_data
 from src.baseline import PunjabiBaseline
@@ -25,35 +30,19 @@ OUTPUT_DIR = ROOT / "models" / "xlmr_punjabi_baseline"
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Train Punjabi XLM-RoBERTa Baseline")
-    parser.add_argument(
-        "--data_path",
-        type=str,
-        default=None,
-        help="Path to dataset CSV (uses config.yaml default if omitted)",
-    )
-    parser.add_argument(
-        "--epochs",
-        type=int,
-        default=3,
-        help="Number of training epochs (default: 3)",
-    )
-    parser.add_argument(
-        "--batch_size",
-        type=int,
-        default=4,
-        help="Batch size (default: 4)",
-    )
-    parser.add_argument(
-        "--learning_rate",
-        type=float,
-        default=2e-5,
-        help="Learning rate (default: 2e-5)",
-    )
+    parser.add_argument("--data_path", type=str, default=None)
+    parser.add_argument("--epochs", type=int, default=3)
+    parser.add_argument("--batch_size", type=int, default=4)
+    parser.add_argument("--learning_rate", type=float, default=2e-5)
+    parser.add_argument("--seed", type=int, default=42)
     return parser.parse_args()
 
 
 def main():
     args = parse_args()
+
+
+    set_seed(args.seed)
 
     train_df, test_df, label2id, id2label = load_data(data_path=args.data_path)
 
@@ -61,6 +50,7 @@ def main():
         model_name=MODEL_NAME,
         label2id=label2id,
         id2label=id2label,
+        max_length=256,
     )
 
     def prepare_dataset(df):
@@ -97,7 +87,8 @@ def main():
         save_strategy="no",
         logging_steps=10,
         report_to="none",
-        seed=42,
+        seed=args.seed,
+        data_seed=args.seed,
     )
 
     data_collator = DataCollatorWithPadding(tokenizer=baseline.tokenizer)
@@ -122,20 +113,17 @@ def main():
     predicted_ids = np.argmax(predictions.predictions, axis=-1)
 
     print("\nClassification report:")
-    print(
-        classification_report(
-            test_df["labels"].astype(int),
-            predicted_ids,
-            labels=list(range(len(label2id))),
-            target_names=[id2label[i] for i in range(len(id2label))],
-            zero_division=0,
-        )
-    )
+    print(classification_report(
+        test_df["labels"].astype(int),
+        predicted_ids,
+        labels=list(range(len(label2id))),
+        target_names=[id2label[i] for i in range(len(id2label))],
+        zero_division=0,
+    ))
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     trainer.save_model(str(OUTPUT_DIR))
     baseline.tokenizer.save_pretrained(str(OUTPUT_DIR))
-
     print(f"\nBaseline model saved to: {OUTPUT_DIR}")
 
 
