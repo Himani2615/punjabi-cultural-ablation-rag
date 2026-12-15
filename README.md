@@ -2,8 +2,6 @@
 
 **Evaluating Cultural Grounding in Low-Resource NLP: An Ablation Study of Punjabi Dark Humour, Sarcasm, and Offensive Content**
 
-Master Repository: [https://github.com/Himani2615/punjabi-cultural-ablation-rag](https://github.com/Himani2615/punjabi-cultural-ablation-rag)
-
 ---
 
 ## 1. Executive Summary & Research Motivation
@@ -121,16 +119,18 @@ The architecture decouples linguistic representation from cultural memory. Durin
 
 ```
 punjabi-cultural-ablation-rag/
+├── config/
+│   └── config.yaml                 # Centralized project configuration
 ├── cultural_knowledge/             # Three isolated cultural knowledge corpora
 │   ├── punjabi_context.txt         # K_Punjabi (Condition C)
 │   ├── indian_context.txt          # K_Indian (Condition B)
 │   └── western_context.txt         # K_Western (Condition D)
 ├── data/
-│   ├── raw/                        # Unfiltered social media & meme text
-│   ├── processed/                  # Deduplicated & cleaned data
-│   ├── annotated/                  # Human-annotated ground-truth datasets
-│   │   └── sample_punjabi_humor_dataset.csv
-│   └── evaluation/                 # Test partitions & benchmark splits
+│   └── annotated/                  # Human-annotated ground-truth datasets
+│       └── sample_punjabi_humor_dataset.csv
+├── figures/                        # Publication-ready diagrams & tables
+│   ├── figure2_cultural_ablation.png
+│   └── table1_taxonomy_exemplars.png
 ├── src/
 │   ├── preprocessing/              # Script detection & text normalization
 │   │   ├── __init__.py
@@ -142,24 +142,19 @@ punjabi-cultural-ablation-rag/
 │   │   └── retriever.py            # Corpus ingestor & knowledge manager
 │   ├── models/                     # Classification heads & model wrappers
 │   │   ├── __init__.py
-│   │   ├── baseline.py             # XLM-RoBERTa baseline wrapper
 │   │   └── classifier.py           # Conditioning & inference interface
 │   ├── evaluation/                 # Standard & specialized diagnostic metrics
 │   │   ├── __init__.py
 │   │   └── metrics.py              # Accuracy, F1, FPOR, CSTS computations
 │   ├── __init__.py
-│   ├── data_loader.py              # Stratified dataset split loader
+│   ├── baseline.py                 # Baseline model wrapper
+│   ├── data_loader.py              # Flexible stratified dataset split loader
 │   ├── orchestrator.py             # Core 4-stream ablation orchestrator
-│   ├── train.py                    # HuggingFace fine-tuning trainer
+│   ├── train.py                    # HuggingFace baseline trainer
+│   ├── train_ablation.py           # 4-condition fine-tuning trainer
 │   └── predict.py                  # Interactive CLI prediction
-├── config/
-│   └── config.yaml                 # Centralized project configuration
 ├── experiments/
 │   └── run_ablation.py             # Full 4-condition reproducible runner
-├── tests/
-│   ├── test_knowledge_bases.py     # Knowledge base integrity & warning tests
-│   ├── test_retrieval.py           # Vector store isolation & search tests
-│   └── test_ablation.py            # 4-condition orchestration & metric tests
 ├── results/                        # Logs, CSV summaries & evaluation JSONs
 ├── requirements.txt                # Project dependencies
 └── README.md                       # Research documentation
@@ -170,7 +165,7 @@ punjabi-cultural-ablation-rag/
 ## 8. Installation & Setup
 
 ### Prerequisites
-* Python 3.9+ (Python 3.10 recommended)
+* Python 3.9+ (Python 3.10–3.12 recommended)
 * PyTorch 2.0+
 
 ### Setup Environment
@@ -194,84 +189,31 @@ pip install -r requirements.txt
 
 ## 9. Usage Guide
 
-### 9.1 Building Knowledge Base Indexes
-To parse and index the three cultural knowledge bases into independent vector indices:
-```python
-from src.retrieval.retriever import CulturalKnowledgeManager
-import yaml
-
-with open("config/config.yaml", "r", encoding="utf-8") as f:
-    config = yaml.safe_load(f)
-
-manager = CulturalKnowledgeManager(config)
-manager.build_all_indexes()
-print("All 3 cultural indexes successfully constructed and isolated.")
+### 9.1 Training Condition-Specific Models
+To fine-tune XLM-RoBERTa across the four experimental ablation conditions:
+```bash
+python src/train_ablation.py --data_path data/annotated/sample_punjabi_humor_dataset.csv --epochs 3 --batch_size 4
+```
+To train only a specific condition (e.g., Punjabi RAG - Condition C):
+```bash
+python src/train_ablation.py --conditions C --epochs 3
 ```
 
-### 9.2 Performing Cultural Retrieval
-To query an isolated knowledge base:
-```python
-from src.retrieval.retriever import CulturalKnowledgeManager
-import yaml
-
-with open("config/config.yaml", "r", encoding="utf-8") as f:
-    config = yaml.safe_load(f)
-
-manager = CulturalKnowledgeManager(config)
-manager.load_all_indexes()
-
-# Query Punjabi Knowledge Base
-punjabi_retriever = manager.get_retriever("punjabi")
-results = punjabi_retriever.retrieve("ਕੰਮ ਤਾਂ ਕੁਝ ਕੀਤਾ ਨਹੀਂ, ਪਰ attitude ਐਵੇਂ ਜਿਵੇਂ ਪਿੰਡ ਦਾ ਸਰਪੰਚ ਹੋਵੇ।", top_k=1)
-
-for doc, score in results:
-    print(f"Concept:  {doc.metadata['concept']}")
-    print(f"Context:  {doc.metadata['cultural_context']}")
-    print(f"Source:   {doc.metadata['source_name']}")
-    print(f"Score:    {score:.4f}")
-```
-
-### 9.3 Running the Four-Condition Ablation Study
-To execute the ablation matrix across an evaluation dataset:
+### 9.2 Running the Four-Condition Ablation Study
+To execute the complete ablation evaluation matrix across an evaluation dataset:
 ```bash
 python experiments/run_ablation.py --data_path data/annotated/sample_punjabi_humor_dataset.csv --top_k 2
 ```
 This produces:
 * `results/ablation_results.json`: Full per-instance execution logs with source citations, similarity scores, and model formatting.
-* `results/ablation_summary.csv`: Tabular breakdown for comparative statistical analysis.
+* `results/ablation_summary.csv`: Tabular breakdown for comparative statistical analysis (Accuracy, Macro-F1, FPOR).
 
-### 9.4 Running the Test Suite
+### 9.3 Interactive Prediction
+To test utterances interactively with cultural context retrieval:
 ```bash
-python -m pytest tests/ -v
-# Or run individual verification suites:
-python tests/test_knowledge_bases.py
-python tests/test_retrieval.py
-python tests/test_ablation.py
+# Test with Punjabi Cultural Context (Condition C)
+python src/predict.py --condition C
+
+# Test with Zero Context Baseline (Condition A)
+python src/predict.py --condition A
 ```
-
----
-
-## 10. Research Status & Roadmap
-
-| Module | Status | Notes |
-| :--- | :---: | :--- |
-| **Research Architecture & Formulation** | ✅ Complete | Specified in research paper and methodology documents. |
-| **Three Isolated Cultural Knowledge Bases** | ✅ Complete | Documented with traceable citations in `cultural_knowledge/`. |
-| **Retrieval Architecture & Ingestion** | ✅ Complete | Isolated vector indices for Punjabi, Indian, and Western corpora. |
-| **Four-Condition Ablation Orchestrator** | ✅ Complete | Conditions A, B, C, D implemented in `src/orchestrator.py`. |
-| **Evaluation Metrics Suite** | ✅ Complete | Accuracy, Macro-F1, FPOR, CSTS in `src/evaluation/metrics.py`. |
-| **Unit & Integration Test Suite** | ✅ Complete | Verified isolation, non-leakage, and formatting in `tests/`. |
-| **Pilot Dataset (32 samples)** | ✅ In Place | `data/annotated/sample_punjabi_humor_dataset.csv`. |
-| **Full Dataset Annotation & Scaling** | ⏳ In Progress | Expanding from pilot to full multi-annotator benchmark. |
-| **XLM-RoBERTa Checkpoint Fine-Tuning** | ⏳ Pending | Training pending complete dataset curation (`src/train.py`). |
-| **Cross-Cultural & Multimodal Extensions**| ⏳ Planned | Future phase as detailed in methodology document. |
-
----
-
-## 11. Authors & Research Attribution
-
-* **Himani Singh** (Department of AI & DS, IGDTUW, Delhi)
-* **Drishti Chaudhary** (Department of AI & DS, IGDTUW, Delhi)
-* **Garima Singh** (Department of AI & DS, IGDTUW, Delhi)
-* **Anshika Ahuja** (Department of AI & DS, IGDTUW, Delhi)
-* **Shailesh Kamble** (Department of IT, IGDTUW, Delhi)
