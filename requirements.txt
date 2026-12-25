@@ -1,0 +1,15 @@
+# Core Machine Learning & Language Modeling Backbone
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.14.0
+accelerate>=0.21.0
+
+# Data Processing & Evaluation
+scikit-learn>=1.2.0
+pandas>=2.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+
+# Dense Multilingual Embeddings & Vector Search (Optional for Neural RAG)
+sentence-transformers>=2.2.0
+

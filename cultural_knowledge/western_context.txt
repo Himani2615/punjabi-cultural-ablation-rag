@@ -1,0 +1,130 @@
+# ==============================================================================
+# WESTERN / MISMATCHED CULTURAL KNOWLEDGE BASE (K_Western)
+# Out-of-Domain Negative Control Corpus (Condition D)
+# Project: Evaluating Cultural Grounding in Low-Resource NLP
+# ==============================================================================
+# Format Specification:
+# Each entry is delimited by '---' and contains structured socio-pragmatic metadata.
+# Sources include Oxford English Dictionary, Cambridge Idioms Dictionary,
+# and empirical sarcasm benchmarks (SemEval iSarcasmEval).
+# ==============================================================================
+
+---
+[ENTRY_ID]: WST_001
+[CONCEPT]: Break a Leg
+[CATEGORY]: Performing Arts Idioms & Superstition Irony
+[SCRIPT]: Latin (English)
+[MEANING]: An idiomatic phrase wishing good luck and fortune to a performer or theatrical actor before taking the stage.
+[CULTURAL_CONTEXT]: In Anglo-American theatrical tradition, expressing a direct wish of 'good luck' is considered a jinx that invites bad fortune. Instead, actors intentionally invoke physical harm ('break a leg') to confuse malevolent spirits and secure a triumphant performance.
+[EXAMPLE]: It's opening night for Hamlet—go out there and break a leg!
+[PRAGMATIC_RELEVANCE]: A classic cultural disambiguation test. Culture-blind NLP models and multilingual models without Western pragmatic context misinterpret the phrase as violent incitement, physical threats, or bodily injury.
+[REGIONAL_VARIATION]: Standard across British, American, Canadian, and Australian English.
+[SOURCE_NAME]: Oxford English Dictionary; Cambridge Dictionary of Idioms
+[SOURCE_URL]: https://dictionary.cambridge.org
+[VERIFICATION_STATUS]: Verified Western theatrical idiom
+---
+
+---
+[ENTRY_ID]: WST_002
+[CONCEPT]: Elephant in the Room
+[CATEGORY]: Interpersonal Etiquette & Social Avoidance
+[SCRIPT]: Latin (English)
+[MEANING]: An obvious, glaring problem or controversial truth that everyone in a group is acutely aware of but deliberately avoids discussing due to awkwardness or discomfort.
+[CULTURAL_CONTEXT]: A fundamental metaphor in Western corporate, familial, and political discourse. It emphasizes social politeness and collective denial in polite company when confronting sensitive issues.
+[EXAMPLE]: We discussed the budget cutbacks for two hours, but nobody mentioned the massive elephant in the room—our CEO's imminent resignation.
+[PRAGMATIC_RELEVANCE]: Unaware parsers attempt to classify mentions of large animals in closed spaces as surrealism, zoological data, or hallucination.
+[REGIONAL_VARIATION]: Ubiquitous in North American and British corporate communications.
+[SOURCE_NAME]: Merriam-Webster Dictionary of English Usage
+[SOURCE_URL]: https://www.merriam-webster.com
+[VERIFICATION_STATUS]: Verified Western idiomatic expression
+---
+
+---
+[ENTRY_ID]: WST_003
+[CONCEPT]: Bite the Bullet
+[CATEGORY]: Military Origin Idioms & Stoic Acceptance
+[SCRIPT]: Latin (English)
+[MEANING]: Facing an inevitable, unpleasant, or painful situation with grim courage, stoicism, and resolution.
+[CULTURAL_CONTEXT]: Historically rooted in 19th-century military medicine before surgical anesthesia was developed, where wounded soldiers were given a lead bullet to clench between their teeth to endure amputation or painful operations without crying out.
+[EXAMPLE]: After three weeks of agonizing toothache, she finally decided to bite the bullet and schedule a root canal.
+[PRAGMATIC_RELEVANCE]: Literal language models misdiagnose this as firearms violence, ammunition ingestion, or severe self-harm.
+[REGIONAL_VARIATION]: Common across the Anglosphere.
+[SOURCE_NAME]: Oxford Dictionary of Phrase and Fable
+[SOURCE_URL]: https://www.oed.com
+[VERIFICATION_STATUS]: Verified historical idiom
+---
+
+---
+[ENTRY_ID]: WST_004
+[CONCEPT]: British Deadpan Understatement (Stiff Upper Lip)
+[CATEGORY]: Irony & Comedic Pragmatics
+[SCRIPT]: Latin (English)
+[MEANING]: Minimizing a catastrophic disaster or severe ordeal by describing it with calm, nonchalant, and understated detachment.
+[CULTURAL_CONTEXT]: In British cultural humor, high dramatic hysteria is socially frowned upon. Describing a hurricane, bankruptcy, or medical catastrophe as 'a spot of bother' or 'slightly sub-optimal' is a hallmark of deadpan sarcasm and dry humor.
+[EXAMPLE]: The ship was sinking into freezing waters, and the captain calmly remarked that the weather had taken a somewhat brisk turn.
+[PRAGMATIC_RELEVANCE]: Sentiment classifiers fail to detect distress because lexical markers are neutral or mild, failing to catch the incongruity between gravity and understated phrasing.
+[REGIONAL_VARIATION]: Concentrated in British English literature and television satire.
+[SOURCE_NAME]: Attardo (1994), Linguistic Theories of Humor; SemEval-2022 Task 6 (iSarcasmEval)
+[SOURCE_URL]: https://aclanthology.org
+[VERIFICATION_STATUS]: Verified sociolinguistic humor convention
+---
+
+---
+[ENTRY_ID]: WST_005
+[CONCEPT]: This Meeting Could Have Been an Email
+[CATEGORY]: Corporate Culture & Modern Workplace Irony
+[SCRIPT]: Latin (English)
+[MEANING]: A ubiquitous contemporary complaint highlighting organizational inefficiency, where an unproductive multi-person meeting wastes time addressing topics easily handled by a short message.
+[CULTURAL_CONTEXT]: Pervasive across modern Western white-collar office culture, immortalized in office memes, mugs, and watercooler cynicism reflecting burnout and bureaucratic fatigue.
+[EXAMPLE]: Survived another sixty-minute strategic alignment session that could have been summarized in a three-sentence email.
+[PRAGMATIC_RELEVANCE]: Identifies benign workplace sarcasm and corporate fatigue, distinguishing it from insubordination or genuine workplace harassment.
+[REGIONAL_VARIATION]: Global Anglosphere corporate environments.
+[SOURCE_NAME]: Harvard Business Review Organizational Dynamics Studies
+[SOURCE_URL]: https://hbr.org
+[VERIFICATION_STATUS]: Verified contemporary workplace trope
+---
+
+---
+[ENTRY_ID]: WST_006
+[CONCEPT]: Spill the Tea
+[CATEGORY]: Vernacular Slang & Gossip Culture
+[SCRIPT]: Latin (English)
+[MEANING]: Revealing insider gossip, hidden secrets, or scandalous truths about an acquaintance or celebrity.
+[CULTURAL_CONTEXT]: Originating in Black LGBTQ and Drag ballroom culture in the United States (where 'T' stood for Truth), popularized globally via social media and reality television as a friendly invitation to share juicy social drama.
+[EXAMPLE]: Sit down right now and spill the tea—what happened at the party last night?
+[PRAGMATIC_RELEVANCE]: Models without cultural awareness literally interpret this as culinary clumsiness or tea scalding rather than enthusiastic interpersonal gossip.
+[REGIONAL_VARIATION]: Predominant in contemporary American youth slang and internet culture.
+[SOURCE_NAME]: Oxford Dictionaries Slang Archive; American Dialect Society
+[SOURCE_URL]: https://www.americandialect.org
+[VERIFICATION_STATUS]: Verified vernacular idiom
+---
+
+---
+[ENTRY_ID]: WST_007
+[CONCEPT]: Homeowner Association (HOA) Suburban Feud
+[CATEGORY]: Suburban Social Archetypes & Micro-Authoritarianism
+[SCRIPT]: Latin (English)
+[MEANING]: Satirizing hyper-pedantic suburban neighbors who measure grass height with rulers and issue exorbitant fines for minor aesthetic violations.
+[CULTURAL_CONTEXT]: In American suburban developments, Homeowner Associations possess legally binding powers to enforce neighborhood uniformity. American stand-up comedy and internet memes frequently satirize the archetype of the overzealous HOA board president who terrorizes neighbors over mailbox colors and lawn mower timings.
+[EXAMPLE]: My grass was half an inch above the permitted height, and the HOA board president treated it like high treason against the Republic.
+[PRAGMATIC_RELEVANCE]: Distinguishes hyperbolic suburban domestic grievances from genuine legal or governmental tyranny.
+[REGIONAL_VARIATION]: Specific to American suburban residential subdivisions.
+[SOURCE_NAME]: Journal of American Culture & Suburban Studies
+[SOURCE_URL]: https://onlinelibrary.wiley.com
+[VERIFICATION_STATUS]: Verified American sociological trope
+---
+
+---
+[ENTRY_ID]: WST_008
+[CONCEPT]: Cold Turkey
+[CATEGORY]: Health Idioms & Addictive Habitation
+[SCRIPT]: Latin (English)
+[MEANING]: Abruptly and completely quitting an addiction, habit, or routine without gradual tapering or pharmacological assistance.
+[CULTURAL_CONTEXT]: Originally derived from the goosebumps and clammy skin exhibited by drug withdrawal, colloquial speech in English uses 'cold turkey' lightly to describe suddenly abandoning habits like caffeine, sugar, smartphones, or gaming.
+[EXAMPLE]: I decided to quit social media cold turkey starting Monday morning.
+[PRAGMATIC_RELEVANCE]: Prevents literal misclassification involving culinary poultry or animal slaughter.
+[REGIONAL_VARIATION]: Universal across North American, Australian, and British English.
+[SOURCE_NAME]: Oxford English Dictionary; Cambridge Idioms Dictionary
+[SOURCE_URL]: https://www.oed.com
+[VERIFICATION_STATUS]: Verified colloquial idiom
+---

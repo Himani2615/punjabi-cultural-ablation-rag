@@ -1,0 +1,53 @@
+# Model checkpoints
+
+/models/
+/outputs/
+/indexes/
+
+
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+
+# Environment & credentials
+.env
+.env.local
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+
+
+# JSON configs (keep configuration files)
+*.json
+!package.json
+!tsconfig.json
+!config.json
+!results/*.json
+
+
+# Data files (allow CSV files in data/ directory)
+*.csv
+!data/*.csv
+!data/**/*.csv
+
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.ipynb_checkpoints/
+*.ipynb
