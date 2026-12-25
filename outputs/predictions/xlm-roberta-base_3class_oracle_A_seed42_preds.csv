@@ -1,0 +1,375 @@
+id,text,script,primary_label,humor,sarcasm,dark_humor,offensive,culture_dependency,culture_tag,labels,primary_label_orig,predicted_id,predicted_label,condition,gating,seed
+p265,Barbie: ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਪਤਲੀ ਜਿਹੀ ਕਮਰ।Charbie: ਵਿਆਹ ਤੋਂ ਬਾਅਦ ਕਮਰ ਨਹੀਂ ਕਮਰਾ।,Gurmukhi+English,other_humor,1,0,1,0,1,Indian_social,2,dark_humor,1,sarcasm,A,oracle,42
+p1987,ਮੈਨੂੰ ਪੜ੍ਹਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਨਾ ਕਰ ਦੋਸਤ ਤੇਰੀ ਸਮਝ ਤੋਂ ਬਹੁਤ ਦੂਰ ਹੈ ਮੇਰਾ ਕਿਰਦਾਰ...,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1907,ਥੱਕ ਗਏ ਚੰਗੇ ਬਣ ਬਣ ਕੇ ਹੁਣ ਬੁਰੇ ਹੀ ਠੀਕ ਹਾਂ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p1388,"ਬੁੱਢੇ ਕੁੜੀਆਂ ਸੈੱਟ ਕਰ ਰਹੇ ਆ ਤੇ ਮੁੰਡਿਆਂ ਦੀ ਅੱਖ ਅੰਟੀਆਂ ਤੇ ਆ, ਸਾਰਾ system ਈ ਖਰਾਬ ਹੋਇਆ ਪਿਆ",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,2,other_humor,A,oracle,42
+p2294,"ਜੇ ਤੁਹਾਡੇ Message ਦਾ ਜਵਾਬ ਨਹੀ ਦਿੰਦੇ, Actually ਉਹ ਤੁਹਾਨੂੰ ਹੀ ਜਵਾਬ ਦੇ ਚੁੱਕੇ ਨੇ",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p966,ਗਰੂਰ ਨਹੀਂ ਕੋਈ ਇਸ ਮਿੱਟੀ ਦੇ ਪੁਤਲੇ ਦਾ ਪਰ ਬੇ-ਵਜਾ ਝੁਕਣਾ ਵੀ ਸਾਡੀ ਫਿਤਰਤ ਨਹੀਂ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1608,"ਜਿਸ ਵਿੱਚ ਸੱਚ ਬੋਲਣ ਦਾ ਹੌਸਲਾ ਹੁੰਦਾ ਹੈ, ਸਭ ਤੋਂ ਵੱਧ ਨਫਰਤ ਵੀ ਲੋਕ ਉਸਨੂੰ ਹੀ ਕਰਦੇ ਨੇ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1866,"ਜਦੋਂ ਸੌਣ ਲੱਗੇ, ਕੀਤਾ ਕੋਈ ਕਾਂਡ ਯਾਦ ਆ ਜਾਵੇ",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p768,ਭਰੋਸਾ ਰਬੜ ਦੇ ਵਾਂਗੂ ਹੁੰਦਾ ਹੈ...ਜੋ ਹਰ ਗਲਤੀ ਦੇ ਬਾਅਦ ਘੱਟ ਤੋਂ ਘੱਟ ਹੋਈ ਜਾਂਦਾ ਹੈ...!!!,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p917,ਜੇ ਟਾਈਮ ਮਿਲੇ ਤਾਂ ਸੋਚੀ ਜਰੂਰ ਇੱਕ ਬੇਪਰਵਾਹ ਨੇ ਤੇਰੀ ਇੰਨੀ ਪਰਵਾਹ ਕਿਉਂ ਕੀਤੀ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2262,ਰੂਹਾਂ ਦੇ ਹਾਣੀ ਕਦੇ ਵਿਛੜ ਨਹੀਂ ਸਕਦੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p546,ਭਾਰਤ ਵਿੱਚ ਸਭ ਤੋਂ ਸੁਰੱਖਿਅਤ ਕੋਈ ਚੀਜ਼ ਹੈ ਤਾਂ ਉਹ ਹੈ ਕਿਸਾਨਾਂ ਦੇ ਕਰਜੇ ਦੀ 'ਫਾਇਲ'। ਕਿਸੇ ਦੀ ਸੜ ਜਾਂਦੀ ਹੈ ਤੇ ਕਿਸੇ ਦੀ ਚੋਰੀ ਹੋ ਜਾਂਦੀ ਹੈ ਪਰ ਇਸਨੂੰ ਕੁੱਝ ਨਹੀਂ ਹੁੰਦਾ।,Gurmukhi,sarcasm,1,1,0,0,1,Punjabi_political,1,sarcasm,0,non_humorous,A,oracle,42
+p1552,ਉਸਦੇ ਭਾਣੇ ਤੋਂ ਬਾਹਰ ਕੁਝ ਵੀ ਨਹੀਂ ।,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2245,ਕਮਲਾ ਜਾ ਕਿਸੇ ਹੋਰ ਵੱਲ ਦੇਖ ਦਾ ਸੀ ਫੇਰ ਕਿ ਮੈਂ ਕੁੱਟ ਤਾ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1700,ਬੱਸ ਇਕ ਮੁਸਕਰਾਹਟ ਹੀ ਗਵਾਈ ਹੈ ਬਾਕੀ ਤਾਂ ਮੈ ਬਹੁਤ ਖੁਸ਼ ਹਾਂ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p112,ਇਨਸਾਨ ਘਰ-ਘਰ ਵਿੱਚ ਪੈਦਾ ਹੁੰਦੇ ਨੇ ਬਸ ਇਨਸਾਨੀਅਤ ਹੀ ਕਿਤੇ-ਕਿਤੇ ਜਨਮ ਲੈਂਦੀ ਹੈ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2377,ਫਰਾਂਸ ਵਿੱਚ ਇੱਕ ਸੜਕ ਹੈ ਜੋ ਸਿਰਫ ਦਿਨ ਵਿੱਚ ਦੋ ਵਾਰ ਕੁਝ ਹੀ ਘੰਟਿਆਂ ਲਈ ਇਸਤੇਮਾਲ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ। ਸਮੁੰਦਰ ਦੇ ਵਿੱਚ ਬਣੀ ਹੋਣ ਕਾਰਨ ਬਾਕੀ ਸਮਾਂ ਇਹ ਸੜਕ ਪਾਣੀ ਦਾ ਲੈਵਲ ਵਧਣ ਕਾਰਨ 13 ਫੁੱਟ ਪਾਣੀ ਅੰਦਰ ਗਾਇਬ ਹੋ ਜਾਂਦੀ ਹੈ।,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2176,ਪੰਜਾਬ ਦੇ ਗੱਦਾਰ। ਸਰਕਾਰੀ ਹੁਕਮਾਂ ਤਹਿਤ ਕਿਸਾਨੀ ਸੰਘਰਸ਼ ਵਿੱਚ ਫੁੱਟ ਪਾਉਣ ਵਾਲੇ ਗੱਦਾਰ।,Gurmukhi,non_humorous,0,0,0,1,0,Punjabi_political,0,non_humorous,0,non_humorous,A,oracle,42
+p1124,ਜੇ ਕਿਸੇ ਵਿੱਚ ਜ਼ਰੂਰਤ ਤੋਂ ਜ਼ਿਆਦਾ ਡੁੱਬੋਗੇ ਯਕੀਨ ਕਰਿਓ ਅੰਤ ਵਿੱਚ ਤੁਹਾਨੂੰ ਟੁੱਟਣਾ ਹੀ ਪੈਣਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2466,ਪਤਾ ਨਹੀਂ ਕਿਹੜੇ ਨੇ ਸੂਰਜ ਨੂੰ ਗਾਲ ਕੱਢ ਦਿੱਤੀ ਜਿਹੜਾ ਇੰਨਾ ਤਪਿਆ ਫਿਰਦਾ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1407,"ਇਹ ਫਰਕ ਹੈ ਸਰੀਰ ਨੂੰ ਢੱਕ ਕੇ ਰੱਖਣ ਵਿੱਚ ਤੇ ਨੰਗੇ ਫਿਰਨ ਵਿੱਚ। ਗਲਤ ਸੋਚ ਨਹੀਂ, ਗਲਤ ਤਾਂ ਫੈਸ਼ਨ ਹੈ। ਸਮਝ ਆਈ ਕਿ ਨਹੀਂ ਜੇ ਨਹੀਂ ਆਈ ਗੁੜ ਤੇ ਟੌਫੀ ਵੱਲ ਦੇਖੋ",Gurmukhi,non_humorous,0,0,0,1,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2197,"ਪੜਿਆ ਮੂਰਖੁ ਆਖੀਐ ਜਿਸੁ ਲਬੁ ਲੋਭੁ ਅਹੰਕਾਰਾ ॥ (Labels: ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ, ਹੰਕਾਰ, ਈਰਖਾ, ਨਿੰਦਾ)",Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1199,"ਹਾਏ ਰੱਬਾ ਇੰਨੀ ਠੰਡ ਆ, ਦਿਲ ਕਰਦਾ ਗਰਮ ਪਾਣੀ ਚ ਡੁੱਬ ਕੇ ਮਰ ਜਾ",Gurmukhi,other_humor,1,1,1,0,0,none,2,dark_humor,1,sarcasm,A,oracle,42
+p365,ਇਹ ਹੈ ਉਹ ਬੰਦਾ ਜਿਸ ਨੇ ਗੰਡਾਸੇ ਦੇ ਦਮ ਤੇ ਮੀਂਹ ਰੋਕ ਕੇ ਰੱਖਿਆ ਹੈ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1395,ਰੋਟੀ ਉੱਪਰ ਘਿਓ ਅਤੇ ਨਾਮ ਨਾਲ ਜੀ ਲਗਾਉਣ ਨਾਲ ਸਵਾਦ ਅਤੇ ਇੱਜਤ ਦੋਨੋ ਵੱਧ ਜਾਂਦੇ ਨੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1361,"ਦੁਨੀਆ ਕਦੇ ਚੁੱਪ ਕਰਦੀ ਆ, ਕਹਿਣ ਦਿਓ ਜੇ ਕੋਈ ਕੁਝ ਕਹਿੰਦਾ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2192,ਜਦੋਂ ਗੈਰਾਂ ਨਾਲ ਦਿਲ ਲੱਗ ਜਾਵੇ ਤਾਂ ਆਪਣਿਆ 'ਚ ਕਮੀਆਂ ਨਜ਼ਰ ਆਉਣ ਲੱਗ ਜਾਂਦੀਆ ਨੇ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1772,ਤੁਹਾਨੂੰ ਸੌਂਹ ਆ ਕੁੜੀਓ ਜੇ ਪਾਪਾ ਦੇ ਪਰੀ ਨੂੰ ਵੇਖ ਕੇ ਹੌਂਕੇ ਭਰੇ,Gurmukhi,non_humorous,0,0,0,1,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p487,ਮਾਸਟਰ ਦਾ ਦਿੱਤਾ ਗਿਆਨ। ਮਾਂ ਬਾਪ ਦੀ ਗੱਲ। ਦੋਸਤਾਂ ਦੀ ਪੁੱਠੀ ਸਲਾਹ।,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1055,"ਵਫ਼ਾਦਾਰ ਬਣੋ ਤਾਲੇ ਦੀ ਤਰ੍ਹਾਂ, ਉਹ ਟੁੱਟ ਜਾਂਦਾ ਹੈ ਪਰ ਕਦੇ ਵੀ ਆਪਣੀ ਚਾਬੀ ਨਹੀਂ ਬਦਲਦਾ।",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p439,ਕੀ ਫਾਇਦਾ ਇਸ Google ਦਾ ਜਿਸਨੂੰ ਇਹ ਨਹੀਂ ਪਤਾ ਕੀ ਮੇਰੇ ਵਾਲੀ ਕਿੱਥੇ ਆ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p677,"ਕਦੇ ਕਦੇ ਦਿਲ ਕਰਦਾ ਹੈ ਕਿ ਟਾਈਪਿੰਗ ਛੱਡ ਕੇ Auto correct ਨੂੰ ਕਹਿ ਦੇਵਾਂ, ਲੈ ਭਰਾਵਾਂ ਪਹਿਲਾਂ ਤੂੰ ਹੀ ਲਿਖ ਲੈ...",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p340,ਕਨੇਡਾ-ਅਮਰੀਕਾ ਨੂੰ ਜਾਣ ਵਾਲੀਆਂ ਬੱਸਾਂ.. ਆਪਾਂ ਤਾਂ ਆਵਦੀ ਬੱਸ ਚੋ ਉਤਰ ਕੇ ਏਸ ਬੱਸ ਚ ਬੈਠ ਗਏ ਤੇ ਘਰੇ ਫੋਨ ਵੀ ਕਰਤਾ ਕਿ ਮੈਂ ਖੱਟੀ ਬੱਸ ਤੇ ਕਨੇਡਾ ਚੱਲਿਆ ਉਹ ਕਹਿੰਦੇ ਧਿਆਨ ਨਾਲ ਜਾਈ 😂,Gurmukhi,other_humor,1,1,1,0,1,Punjabi_diaspora,2,dark_humor,2,other_humor,A,oracle,42
+p223,ਅਰਾਮ ਕਰਨ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਜਗ੍ਹਾ ਹੈ ਪਾਰਲੀਮੈਂਟ... ਆਪਣੇ ਜਿੱਤਣ ਦਾ ਅਫ਼ਸੋਸ ਕਰ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p2260,ਗੁਰੂ ਬਿਨ ਗਿਆਨ ਨਹੀ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2199,ਲਗਭਗ 2000 ਰੁਪਏ ਦੀ ਮੱਕੀ Popcorn ਦੇ ਰੂਪ ਵਿੱਚ ਸਿਨੇਮਾ ਵਿੱਚ 2 ਲੱਖ ਰੁਪਏ ਤੋਂ ਜ਼ਿਆਦਾ ਦੀ ਵਿਕ ਜਾਂਦੀ ਹੈ। ਜਦਕਿ ਉਸੇ ਮੱਕੀ ਨੂੰ ਦਿਨ ਰਾਤ ਮਿਹਨਤ ਨਾਲ ਪੈਦਾ ਕਰਨ ਵਾਲੇ ਕਿਸਾਨ ਦੇ ਪੱਲੇ ਕੁਝ ਨਹੀਂ ਪੈਂਦਾ।,Gurmukhi+English,non_humorous,0,0,0,0,0,Punjabi_social,0,non_humorous,0,non_humorous,A,oracle,42
+p764,ਕਈ ਵੇਲੇ Situation ਏਦਾ ਦੀ ਹੋ ਜਾਦੀ ਕਿ ਸਮਝ ਨੀ ਲੱਗਦੀ ਦਿਲ ਦੀ ਸੁਣੀਏ ਜਾ ਦਿਮਾਗ ਦੀ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1078,ਕੂੜੇ 'ਚ ਸੁੱਟੀ ਹੋਈ ਰੋਟੀ ਇਹ ਦੱਸਦੀ ਹੈ ਕਿ ਪੇਟ ਭਰਨ ਤੋਂ ਬਾਅਦ ਬੰਦਾ ਆਪਣੀ 'ਔਕਾਤ ਭੁੱਲ ਜਾਂਦਾ ਹੈ ',Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p2405,"ਸਭ ਦਾ ਕਰਦੇ ਆ ਦਿਲੋਂ ਮਿੱਤਰਾ, ਕੋਈ ਵਰਤੇ ਜਾਂ ਪਰਖੇ ਉਹ ਗੱਲ ਵੱਖਰੀ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1842,ਸੱਭ ਡਿਗਰੀਆਂ-ਡੁਗਰੀਆਂ ਹੋ ਗਈਆਂ ਮੇਰੀ ਸਹੇਲੀਆਂ ਦੇ ਵਿਆਹ ਦੀ ਹੁਣ ਤਿਆਰੀ ਆ,Gurmukhi,sarcasm,1,1,0,0,1,Indian_social,1,sarcasm,1,sarcasm,A,oracle,42
+p1954,ਪਤਾ ਹੈ ਪਾਪਾ ਦੀ ਪਰੀ ਹਾਂ ਮੈ - ਪਾਪਾ ਦਾ ਪਾਰਾ ਹਾਂ ਮੈ; ਪਾਰਾ? - ਹਾਂ ਮੈਨੂੰ ਦੇਖ ਕੇ ਉਸਦਾ ਪਾਰਾ ਜ਼ਰੂਰ ਚੜ ਜਾਂਦਾ ਹੈ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p657,"ਆਪੋ ਆਪਣੀ ਫਿਤਰਤ ਹੈ ਆਪੋ ਆਪਣੇ ਜ਼ਜ਼ਬਾਤ ਨੇ, ਕਿਸੇ ਨੂੰ ਸ਼ੋਕ ਨੇ ਬਦਲਿਆ ਤੇ ਕਿਸੇ ਨੂੰ ਹਾਲਾਤ ਨੇ!",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1259,"ਇੱਕ ਸੱਚ ਰਿਸ਼ਤੇਦਾਰਾਂ ਦਾ ਲੈਣ ਦੇਣ ਵਿਚ ਦਿੱਤਾ ਹੋਇਆ ਕੱਪੜਾ ਸੀਤਾ ਨਹੀਂ ਜਾਂਦਾ,ਬਸ ਰਿਸ਼ਤੇਦਾਰਾਂ ਵਿੱਚ ਹੀ ਲੂਟੇ ਮਾਣ ਲੈਂਦਾ ਰਹਿੰਦਾ",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1993,ਇੱਕ ਦਿਨ ਤਾਰ ਨੇ ਟੁੱਟ ਜਾਣਾ ਜਦ ਵੱਸ ਤੁਹਾਡੇ ਦੇ ਪੈਲਾ ਤੁੰਬਾ ਜਿੰਦੜੀ ਦਾ ਸਦਾ ਨਈ ਵੱਜਦਾ ਰਹਿੰਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p047,ਸਾਰਾ ਦਿਨ Phone ਤੇ ਲੱਗੇ ਰਹਿੰਦੇ ਹੋ... ਇਹ ਦੁਨੀਆਂ ਤੇ ਆਪਣੇ ਘਰ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਤਾਹਨਾ ਹੈ!,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2288,ਪੈਸਾ ਰਿਸ਼ਤੇਦਾਰੀ ਦਾ ਲੈਈਸੈਂਸ ਬਣ ਚੁੱਕਿਆ ਜਿਹਦੇ ਕੋਲ ਨਹੀਂ ਉਹ ਰਿਸ਼ਤੇਦਾਰੀ ਦੇ ਕਾਬਿਲ ਨਹੀਂ..,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p863,"ਬੱਚੇਪਿਤਾਪਹਿਚਾਣ ਪਿਉ ਦੀਮੱਤ ਪੂਰੀ ਆ ਬਾਪ ਵਰਗੀ, ਤੇ ਸ਼ਕਲੋਂ ਪੂਰੀ ਮਾਂ ਵਰਗੀ ਧੀ ਬਾਪ ਦੀ ਕਦੇ ਡੋਲੀ ਨਹੀਂ ਹਿੰਡ ਪਹਿਚਾਣ ਬਣਾਉਣੀ ਉਹਦੇ ਨਾਲ ਵਰਗੀ..pB",Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p322,"ਪਾਵੇ ਪਾਵੇ ਪਾਵੇ, ਉਹ ਪੁੱਠੇ ਬੂਹੇ ਆਲੀ FLUSH ਦੀ ਮੌਜ ਬੜੀ ਹਵਾ ਫਰਲ ਫਰਲ ਚਿੱਤੜਾਂ ਨੂੰ ਆਵੇ। ਇਸ ਮਿਸਤਰੀ ਨੂੰ ਦਿਲੋਂ ਸਲਾਮ ਹੈ।",Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1263,ਅੰਗਰੇਜੀ ਸਿਰਫ ਸਿੱਖਣੀ ਮੁਸ਼ਕਿਲ ਆ ਪੀਣੀ ਤਾਂ ਬਹੁਤ ਸੌਖੀ ਆ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1657,ਕਬੀਰ ਅਲਹ ਕੀ ਕਰਿ ਬੰਦਗੀ ਜਿਹ ਸਿਮਰਤ ਦੁਖੁ ਜਾਇ ॥,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1791,ਤੇਰੇ ਇਕ ਸੂਟ ਦੀ ਵਾਰੀ ਮਹੀਨਾ ਆਉਂਦੀ ਨਾ ਤੇ ਮੈਂ ਦੋ ਕੱਛਿਆ ਨੂੰ ਬਦਲ ਬਦਲ ਪਾ ਲੈਨਾ ਹਾਂ।,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1779,"I'm Not The Best But I'm So ""ਅੰਤ""",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p2157,ਜਦੋ ਮੈਂ ਬਾਪੂ ਬਣ ਗਿਆ। ਪਾਪਾ ਮੈਨੂੰ ਤੁਸੀ ਸਕੂਲ ਛੱਡਣ ਕਿਉਂ ਆਉਂਦੇ ਓ? ਬਾਕੀਆ ਦੀਆ ਤਾ ਮੰਮੀਆ ਆਉਂਦੀਆਂ। ਬਸ ਪੁੱਤ ਤਾਂਹੀ,Gurmukhi,sarcasm,1,1,0,0,1,Punjabi_social,1,sarcasm,1,sarcasm,A,oracle,42
+p2081,ਰੱਬ ਕਰੇ ਮੈਂ ਮਰ ਕੇ ਵੀ ਤੇਰੇ ਕੋਲ ਰਹਾਂ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1288,ਸਦਾ ਲਈ ਛੱਡਕੇ ਤੁਰ ਜਾਣ ਵਾਲਿਆਂ ਦੀਜਿਹੜੀ ਕਦੇ-ਕਦੇ ਖੋ ਪੈਂਦੀ ਆਉਹਦਾ ਕਿਤੇ ਕੋਈ ਪਰਵਾਸ ਨਈ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1683,"ਕੀ ਖੱਟਿਆ ਕੀ ਵੱਟਿਆ, ਬਹੁਤਾ ਹਿਸਾਬ ਨਹੀ ਲਾਈਦਾ, ਚਿਹਰੇ ਹੱਸਦੇ-ਵੱਸਦੇ ਰਹਿਣ ਹੋਰ ਕੀ ਚਾਹੀਦਾ...kuch_gallan",Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1542,ਇਕ ਅਜਿਹਾ Dialogue ਦੱਸੋ ਜਿਸਨੂੰ ਤੁਸੀਂ ਬਹੁਤ ਵਾਰ ਬੋਲਦੇ ਹੋ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p1721,"ਪਹਿਲਾਂ Hmm ਸ਼ਬਦ ਸੀ, ਹੁਣ 5 ਮਿੰਟ ਗੱਲ ਕਰਨ ਤੋਂ ਬਾਅਦ ਸਾਰੇ ਹੋਰ ਦੱਸੋ ਜੀ ਕਰਨ ਲੱਗ ਜਾਂਦੇ ਨੇ, ਲੱਗਦਾ ਹੁਣ ਇਸ ਹੋਰ ਦੱਸੋ ਜੀ ਦਾ ਵੀ ਕੋਈ ਹੱਲ ਕਰਨਾ ਪਊਗਾ",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2416,ਕਹਿੰਦੀ ਮੈਂ ਤੈਨੂੰ ਏਨਾ ਪਿਆਰ ਕਰੂੰ ਤੂੰ ਪਾਗਲ ਹੋ ਜਾਵੇਂਗਾ..ਮੈਂ ਕਿਹਾ ਰਹਿਣ ਦੇ ਭੈਣੇ ਮੈਂ ਤੇ ਪਹਿਲਾਂ ਹੀ ਬਹੁਤ ਵੱਡਾ ਮੈਂਟਲ ਹਾਂ...,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p017,"Oye, tu taan full professor niklya, bas degree ghar reh gayi.",Romanized,sarcasm,1,1,0,1,1,Punjabi_banter,1,sarcasm,1,sarcasm,A,oracle,42
+p2061,ਮੂਰਖਾਂ ਦੇ ਘੇਰੇ ਵਿਚੋਂ ਹੱਥ ਜੋੜਕੇ ਨਿਕਲ ਜਾਣਾ ਹੀ ਸਿਆਣਪ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1959,"ਜਦੋਂ ਜਿੱਤੋ, ਚੁੱਪ ਰਹੋ, ਜਿੱਤ ਨੂੰ ਬੋਲਣ ਦਿਓ; ਜਦੋਂ ਹਾਰੋ ਤਾਂ ਵੀ ਚੁੱਪ ਰਹੋ, ਹਾਰ ਵੀ ਮਾਣਯੋਗ ਸਮਝੀ ਜਾਵੇਗੀ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1248,ਮਤਲਬੀ ਨਹੀਂ ਹਾਂ ਬਸ ਦੂਰ ਹੋ ਗਏ ਹਾਂ ਉਨਾਂ ਲੋਕਾਂ ਕੋਲੋਂ ਜਿਨਾਂ ਨੂੰ ਮੇਰੀ ਕਦਰ ਨਹੀਂ ਹੈ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p786,Oye ਰੱਬਾ ਕੋਈ ਤਾਂ ਭਾਗਾਂ ਵਾਲਾ ਦਿਨ ਚੜਾ ਦੇ ਹੋਰ ਮੈਨੂੰ ਕੁਝ ਨਹੀਂ ਚਾਹੀਦਾ ਬਸ ਮੇਰਾ ਪਤਲੂ ਨਾਲ ਵਿਆਹ ਕਰਵਾ ਦੇ,Gurmukhi+English,sarcasm,1,1,0,0,1,Indian_social,1,sarcasm,1,sarcasm,A,oracle,42
+p442,ਪਰਾਂ ਹੋ ਜਾ ਯਾਰ... ਕੂਲਰ ਦੀ ਹਵਾ ਆ ਲੈਣ ਦੇ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2408,ਦੁਨੀਆ ਦੀਆਂ 3 ਸੱਚਾਈਆ. ਨੂੰਹ. ਨਾਰੀਅਲ. ਜਵਾਈ. ਕਿਹੋ ਜਿਹੇ ਨਿਕਲਣਗੇ ਕੋਈ ਮਾਈ ਦਾ ਲਾਲ ਨਹੀ ਦੱਸ ਸਕਦਾ।,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1012,ਇਹ ਹਨ ਡਾ. ਗਣੇਸ਼ ਰੱਖ ਜੋ ਕਿ ਪੁਣੇ ਤੋਂ ਹਨ। ਡਾ. ਗਣੇਸ਼ ਆਪਣੇ ਹਸਪਤਾਲ ਵਿੱਚ ਕਿਸੇ ਵੀ ਬੇਟੀ ਦੇ ਜਨਮ ਲੈਣ ਤੇ ਉਸ ਦੇ ਮਾਪਿਆਂ ਤੋਂ ਕੋਈ ਵੀ ਡਲੀਵਰੀ ਫੀਸ ਨਹੀਂ ਲੈਂਦੇ। ਡਾ. ਗਣੇਸ਼ ਹੁਣ ਤੱਕ 1000 ਤੋਂ ਵੀ ਵੱਧ ਬੱਚੀਆਂ ਦੇ ਜਨਮ ਦੀ ਡਲੀਵਰੀ ਫੀਸ ਮੁਆਫ ਕਰ ਚੁੱਕੇ ਹਨ ਜਿਸਨੂੰ ਕਿ ਉਹ ਭਰੂਣ ਹੱਤਿਆ ਰੋਕਣ ਵਿੱਚ ਆਪਣਾ ਬਹੁਤ ਹੀ ਛੋਟਾ ਜਿਹਾ ਯੋਗਦਾਨ ਗਿਣਦੇ ਹਨ। ਇਨਸਾਨੀਅਤ ਦੇ ਇਸ ਹੀਰੋ ਨੂੰ ਦਿਲ ਤੋਂ ਸਲਾਮ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p760,"Gusse ਨਾ ਹੋਇਆ ਕਰਨਹੀਂ ਤਾਂ ਐਂਵੀ"" ਕੁੱਟ ਖਾ ਲਵੇਂਗਾ """,Gurmukhi+English,other_humor,1,0,0,0,0,none,2,regular_humor,1,sarcasm,A,oracle,42
+p1583,ਗਲਤੀ ਵੀ ਇਨਸਾਨ ਤੋਂ ਹੀ ਹੁੰਦੀ ਹੈ. SORRY,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2031,"ਛੱਡ ਦੇ ਫ਼ਿਕਰਾਂ ਕੱਲ ਦੀਆਂ, ਤੂੰ ਹੱਸ ਕੇ ਅੱਜ ਗੁਜ਼ਾਰ... ਕੱਲ ਜੋ ਹੋਣਾ ਹੋ ਕੇ ਰਹਿਣਾ, ਆਪੇ ਭਲੀ ਕਰੂ ਕਰਤਾਰ।",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p089,"""ਤਾਏ-ਚਾਚੇ ਰਲ-ਮਿਲ ਵਿਹੜੇ ਵਿੱਚ ਬਹਿੰਦੇ ਸੀ ਬੜਾ ਹੀ ਪਿਆਰ ਸੀ ਤੇ ਸਾਰੇ ਇਕੱਠੇ ਰਹਿੰਦੇ ਸੀ... ਮੈਨੂੰ ਮੇਰੇ ਪਿੰਡ ਦਾ ਨਜ਼ਾਰਾ ਯਾਦ ਆਉਂਦਾ ਏ""",Gurmukhi,non_humorous,0,0,0,0,0,Punjabi_social,0,non_humorous,0,non_humorous,A,oracle,42
+p2139,ਕਿ ਤੁਸੀਂ ਗਰਮੀ ਤੋਂ ਪਰੇਸ਼ਾਨ ਹੋ? ਮੈਂ ਕਿ ਕਰਾਂ ਫਿਰ ਮੈਂ ਤਾਂ ਆਪ ਪਰੇਸ਼ਾਨ ਹਾਂ।,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p086,"""ਜਦੋਂ ਹਵਾਈ ਜਹਾਜ਼ ਦੇ ਟੈਰਾ ਵਾਂਗ ਦੋਨੋਂ ਪੈਰ ਹੌਲੀ ਹੌਲੀ ਬਾਹਰ ਆਉਣ ਲੱਗਣ ਤਾਂ ਸਮਝ ਲੋ activa ਵਾਲੀ ਮੈਡਮ ਬਰੈਕ ਲਾਉਣ ਲੱਗੀ ਹੈ""",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2327,ਕਰੋਨਾ ਵਾਇਰਸ ਕਰ ਕੇ ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਫਸਿਆ ਪੁੱਤ 1400 ਕਿੱਲੋਮੀਟਰ ਦਾ ਸਫ਼ਰ ਤੈਅ ਕਰਕੇ ਪੁੱਤ ਨੂੰ ਤੇਲੰਗਾਨਾ ਲੈ ਕੇ ਪਹੁੰਚੀ ਮਾਂ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p997,"ਤੁਹਾਨੂੰ ਖੁਸ਼ ਰਹਿਣ ਦੇ ਨਵੇਂ ਕਾਰਨਾਂ ਨੂੰ ਲੱਭਣਾ,ਕਦੇ ਨਹੀਂ ਛੱਡਣਾ ਚਾਹੀਦਾ..pB",Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2337,ਆਨੰਦ ਲੰਗਰ ਖਾਣ ਵਿੱਚ ਹੀ ਨਹੀਂਲੰਗਰ ਵਰਤਾਉਣ ਵਿੱਚਵੀ ਹੁੰਦਾ ਹੈ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2220,ਕਦੇ Rang ਦੇਖ ਕੇ Pyaar ਨਾ ਕਰੋ ਕਿਉਂਕਿ ਭੂਰੀ ਕੀੜੀ ਕਾਲੀ ਕੀੜੀ ਤੋਂ ਜ਼ਿਆਦਾ Zor ਨਾਲ ਕੱਟਦੀ ਹੈ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p731,ਕੁੜੀਓ ਇੱਕ ਗੱਲ ਦੱਸੋ ਜਦੋਂ ਰੱਬ ਦਿਮਾਗ਼ ਵੰਡ ਰਿਹਾ ਸੀ ਉਦੋਂ ਤੁਸੀਂ ਕਿੱਥੇ ਗਈਆਂ ਸੀ..?,Gurmukhi,non_humorous,0,0,0,1,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p2365,ਤੁਸੀ ਕਿਸੇ ਦੇ ਬੁਰੇ ਬਰਤਾਵ ਨੂੰ ਜਿੰਨਾ ਬਰਦਾਸ਼ਤ ਕਰੋਗੇ ਓਹ ਇਨਸਾਨ ਓਨਾ ਹੀ ਤੁਹਾਡੀ ਜ਼ਿੰਦਗੀ ਚ ਜ਼ਹਿਰ ਘੋਲੇਗਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p378,Google ਵੀ ਪੂਰੀ ਔਰਤ ਆ ਇੱਕ ਗੱਲ ਪੁੱਛੋ 10 ਗੱਲਾਂ ਦੱਸਦੀ ਆ ਲੂਣ-ਮਿਰਚਾਂ ਲਾਕੇ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p232,ਲਕੀਰਾਂ ਹੋਰ ਵੀ ਬਣਦੀਆਂ ਦਰਦ ਦੀਆਂ ਸ਼ਾਇਦ... ਸ਼ੁਕਰ ਖੁਦਾ ਦਾ ਹੱਥ ਛੋਟਾ ਜਿਹਾ ਦਿੱਤਾ...,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p318,ਕਿਸ ਕਿਸ ਨਾਲ ਹੋਇਆ ਕਦੇ ਏਦਾਂ?,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2425,ਮੈਂ ਝੁੱਕ ਜਾਵਾਂ ਤਾਂ ਸਾਰੇ ਮਸਲੇ ਹੱਲ ਹੋ ਜਾਣ ਪਰ ਮੇਰੇ ਕਿਰਦਾਰ ਮੈਨੂੰ ਇਹ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੰਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p005,ਪੜ੍ਹਾਈ ਦੀ ਟੈਂਸ਼ਨ ਇੰਨੀ ਆ ਕਿ ਕਿਤਾਬ ਖੋਲ੍ਹਦੇ ਹੀ ਨੀਂਦ ਆ ਜਾਂਦੀ ਆ।,Gurmukhi,other_humor,1,0,0,0,0,none,2,regular_humor,1,sarcasm,A,oracle,42
+p1506,"ਅਰਜ ਕੀਤਾ ਹੈ ਕਈ ਬਨਾ ਕੇ ਨਕਲੀ ਜੀ Id Insta ਤੇ,ਵਿੱਚ ਲਿਖਦੇ Lives in canada ਆ ਔਖਾ ਆ ਇਹਨਾ ਮਹਾਪੁਰਸ਼ਾ ਦਾ , ਇਹ ਚਾਰਦੇ ਮੇਰੇ ਵਾਂਗੂ ਪਿੰਡ ਭੇਡਾਂ ਹੀ ਆ",Gurmukhi+English,sarcasm,1,1,0,0,1,Punjabi_social,1,sarcasm,1,sarcasm,A,oracle,42
+p1131,"ਤੇਰੇ ਬਾਰੇ ਮੇਰਾ ਕੋਈ ਖਿਆਲ ਨਹੀ ਬਦਲੇਗਾ, ਸਾਲ ਬਦਲੇਗਾ ਪਰ Dil ਦਾ ਹਾਲ ਨਹੀ ਬਦਲੇਗਾ",Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1928,"ਲੋਕਾਂ ਦੀ ਏਨੀ ਫਿਕਰ ਵੀ ਨਾ ਕਰੋ., ਕਿ ਉਹ ਤੁਹਾਨੂੰ ਮਤਲਬੀ ਸਮਝਣ..!",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p2217,ਮਿਲ ਜਾਵੇ ਜੇ ਮੁਲਕ ਦਾ ਹਾਕਮ ਪੁੱਛਾਂ ਇੱਕ ਸਵਾਲ... ਹੱਕਾਂ ਲਈ ਸੰਘਰਸ਼ ਕਰਾਂ ਜਾਂ ਫ਼ਸਲਾਂ ਦੀ ਸੰਭਾਲ??,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2312,"ਜਿੰਦਗੀ ਜੋ ਵੀ ਦਿੰਦੀ ਹੈ ਉਸਨੂੰ ਖਿੜੇ ਮੱਥੇ ਸਵੀਕਾਰ ਕਰੋ ""ਕਿਉਂਕਿ"" ਜਦੋਂ ਜਿੰਦਗੀ ਕੁਛ ਲੈਣ ਤੇ ਆਉਂਦੀ ਹੈ ਤਾਂ ਸਾਡਾ ਆਖਰੀ ਸਾਹ ਤੱਕ ਵੀ ਲੈ ਜਾਂਦੀ ਹੈ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p434,ਸਭ ਤੋਂ ਸੋਹਣੀ ਫੋਟੋ। ਕੁਝ ਵੀ ਲਿਖਣ ਲਈ ਨਹੀਂ ਸ਼ੇਅਰ ਕਰ ਦਿਓ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p362,ਕੋਠੇ ਤੋਂ ਕਪੜੇ ਚੁੱਕ ਲਵੋ ਹਨੇਰੀ ਆ ਗਈ..,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p508,ਇੱਕ ਵਾਰ ਲੱਗ ਜੂ ਦੋ ਬਾਰ ਲੱਗ ਜੂ ਭੁਲੇਖਾ ਹਰ ਵਾਰ ਥੋੜੀ ਲੱਗਦਾ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p435,ਰੱਬ ਜੀ ਸੁਖੀ ਰੱਖੇ ਮੇਰੇ ਵੀਰੇ ਨੂੰ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p900,"ਇਹਨਾਂ ਚੰਦਰੇ ਨੋਟਾਂ ਨੇ,, ਕਈ ਘਰ ਉਜਾੜ ਦਿੱਤੇ, ਇਸ ਪੈਸੇ ਦੀ ਖਾਤਿਰ ਭਰਾਵਾਂ ਨੇ ਭਰਾ ਮਾਰ ਦਿੱਤੇ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p932,ਹੁਣ ਦੱਸੋ ਪਹਿਲਾਂ ਟਾਵਰ ਆਇਆ ਜਾਂ ਮੁਹੱਲਾ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p995,"ਨਿਰਮਾ ਦੇ ਫਾਊਂਡਰ ਕਰਸਨ ਭਾਈ ਪਟੇਲ ਭਾਰਤ ਦੇ 17ਵੇਂ ਸਭ ਤੋਂ ਅਮੀਰ ਆਦਮੀ ਹਨ। 35609 ਕਰੋੜ ਦੀ ਸੰਪਤੀ ਇਸਦੇ ਕੋਲ ਹੈ। ਇਹਨਾਂ ਨੇ ਨਿਰਮਾ ਡਿਟਰਜੈਂਟ ਨੂੰ ਘਰ ਵਿੱਚ ਹੀ ਖ਼ੁਦ ਬਣਾਇਆ ਸੀ, ਨੌਕਰੀ ਤੇ ਜਾਂਦੇ ਸਮੇਂ ਅਤੇ ਘਰ ਆਉਂਦੇ ਸਮੇਂ ਇਸਨੂੰ ਵੇਚਕੇ ਆਇਆ ਕਰਦੇ ਸਨ। ਇਹਨਾਂ ਨੇ ਨਿਰਮਾ ਨਾਮ ਐਕਸੀਡੈਂਟ ਵਿੱਚ ਮਰ ਚੁੱਕੀ ਆਪਣੀ ਬੇਟੀ ਨਿਰੂਪਮਾ ਦੇ ਨਾਮ ਤੇ ਰੱਖਿਆ ਸੀ।",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2275,ਬਹੁਤ ਕਿਸਮਤ NAL ਮਿਲਦੇ ਨੇ ਮੇਰੇ ਵਰਗੇ DOST ਸਮਝੇ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1052,Gravity ਨਾਮ ਦੀ ਵੀ ਕੋਈ ਚੀਜ਼ ਹੁੰਦੀ ਆ ਬੱਸ ਲੋਕਾਂ ਨੂੰ ਬੇਵਕੂਫ ਬਣਾਈ ਜਾ ਰਹੇ ਆ। ਕਰੋ ਟੈਗ ਬਿਗ ਬੌਸ ਦੇਖਣ ਵਾਲਿਆਂ ਨੂੰ।,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1091,ਜੇ ਕਿਸੇ ਬੇਟੀ ਜਾਂ ਭੈਣ ਨੂੰ ਸਾਡੀ ਵਜ੍ਹਾ ਨਾਲ ਰਸਤਾ ਬਦਲਣਾ ਪੈਂਦਾ ਹੈ ਤਾਂ ਗਲੀ ਦੇ ਕੁੱਤਿਆਂ ਤੇ ਸਾਡੇ ਵਿੱਚ ਕੋਈ ਫਰਕ ਨਹੀਂ ਰਹੇਗਾ ...,Gurmukhi,non_humorous,0,0,0,1,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1527,ਜਿੱਥੋਂ ਆਪਣੇ ਹੀ ਨਾ ਦਿਖਾਈ ਦੇਣ ਉਹ ਉਚਾਈ ਕਿਸ ਕੰਮ ਦੀ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1277,ਸੜੋ ਰੀਸ ਤੁਹਾਡੇ ਤੋਂ ਹੋਣੀ ਵੀ ਨਈ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p985,ਐਨਾ ਢੀਠ ਕਰ ਲਿਆ ਆਪਣੇ ਆਪ ਨੂੰ ਕਿ ਹੁਣ ਨਾ ਕਿਸੇ ਦੇ ਆਉਣ ਨਾਲ ਫਰਕ ਪੈਂਦਾ ਤੇ ਨਾ ਕਿਸੇ ਦੇ ਜਾਣ ਨਾਲ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1592,ਮੱਟੂ ਜਾ ਤੀਜੇ ਦਿਨ ਬੂਬੀ ਬਣਾ ਕੇ ਬਹਿ ਜਾਂਦਾ ਅੱਜ ਮੈਂ ਵੀ ਨਹੀਂ ਮਨਾਉਂਣਾ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1298,ਕੱਪੜਿਆਂ ਦੇ ਮਸ਼ਹੂਰ ਬ੍ਰੈਂਡ 'Gucci' ਨੇ ਇੱਕ ਫੈਸ਼ਨ ਸ਼ੋਅ ਵਿੱਚ ਮਰਦ ਮਾਡਲਾਂ ਨੂੰ ਪੱਗ ਬੰਨ੍ਹ ਪੇਸ਼ ਕੀਤਾ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਇੱਕ-ਇੱਕ 'Gucci' ਦੀ ਪੱਗ ਨੂੰ ਆਨਲਾਈਨ 800 ਡਾਲਰ (ਲਗਭਗ 56000 ਰੁਪਏ) ਵਿੱਚ ਵੇਚਿਆ।,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p945,ਯਾਦਾਂ ਵੀ ਕੀ-ਕੀ ਕਰਾ ਦਿੰਦੀਆਂ ਨੇ ਕੋਈ ਸ਼ਾਇਰ ਹੋ ਗਿਆ ਤੇ ਕੋਈ ਚੁੱਪ ਹੋ ਗਿਆ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p840,ਆਈ ਸੀ ਹਨੇਰੀ ਮੇਰੇ ਉੱਡ ਗਏ ਕੱਛੇ ਮੈਂ Moto ਨੂੰ ਦੱਸਿਆ ਕਹਿੰਦੀ ਬਹੁਤ ਅੱਛੇ ਬਹੁਤ ਅੱਛੇ,Gurmukhi+English,other_humor,1,0,0,0,0,none,2,regular_humor,1,sarcasm,A,oracle,42
+p1084,ਘਰਾਂ ਵਿੱਚ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਖੰਡ ਸ਼ੁੱਧ ਸ਼ਾਕਾਹਾਰੀ ਨਹੀਂ ਹੁੰਦੀ ਕਿਉਂਕਿ ਖੰਡ ਨੂੰ ਦੁੱਧ ਵਰਗਾ ਚਿੱਟਾ ਬਣਾਉਣ ਲਈ ਹੱਡੀਆਂ ਦੇ ਕੋਲੇ (Bone Charcoal) ਦੀ ਵਰਤੋਂ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2441,"ਭਰਨੀਆਂ ਵੀ ਇੱਥੇ ਨੇ, ਜੇ ਕਰਨੀਆਂ ਇੱਥੇ ਨੇ ਤਾਂ, ਕਿਸੇ ਨੂੰ ਦੁੱਖ ਦੇ ਕੇ ਸੁੱਖ ਦੀ ਉਮੀਦ ਨਾ ਰੱਖੋ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1242,ਜੇ ਕੋਈ ਤੁਹਾਡੇ ਲਈ ਦਿਲ ਦਾ ਦਰਵਾਜ਼ਾ ਬੰਦ ਕਰ ਲੈਂਦਾ ਹੈ ਤਾਂ ਉਹਨੂੰ ਦੱਸ ਦਿਓ ਕੀ ਕੁੰਡੀ ਦਰਵਾਜ਼ੇ ਦੇ ਬਾਹਰ ਵੀ ਹੁੰਦੀ ਹੈ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p525,ਜਦੋਂ ਤੁਹਾਡਾ ਕਰੀਬੀ ਤੁਹਾਡੇ ਤੇ ਗੁੱਸਾ ਕਰਨਾ ਛੱਡ ਦੇਵੇ ਤਾਂ ਸਮਝ ਲਿਓ ਤੁਸੀਂ ਉਸਨੂੰ ਖੋ ਚੁੱਕੇ ਹੋ..,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1808,"ਆਹ ਅੱਜ ਕੱਲ ਦੀਆਂ ਕੁੜੀਆਂ ਉਨ੍ਹਾਂ ਖੂਨ ਨੀ ਹੁੰਦਾ, ਜਿੰਨ੍ਹਾਂ Attitude ਹੁੰਦਾ ਹੈ..!",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,2,other_humor,A,oracle,42
+p567,"ਤੂੰ ਜਾ ਆਪਣੀ ਖੁਸ਼ੀ ਦੇਖ, ਦਿਲ ਦਾ ਕੀ ਆ ਇਹਨੂੰ ਮੈਂ ਆਪੇ ਸਮਝਾ ਲਊ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2409,ਅੱਜ ਕੱਲ ਦੇ ਸਮੇਂ ਵਿੱਚ ਕਿਸੇ ਨੂੰ ਸਫਾਈ ਦੇਣ ਦੀ ਲੋੜ ਨਹੀਂ ਅਗਲਾ ਜਿਵੇਂ ਚੱਲਦਾ ਹੈ ਉਵੇਂ ਹੀ ਚੱਲੋ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p616,ਮੈਂ ਤਾਂ ਹੁਣ ਛੱਡ ਦਿੱਤਾ ਲੋਕਾਂ ਦੇ ਪਿੱਛੇ ਭੱਜਣਾ ਕਿਉਕਿ ਜੀਹਦੇ ਨਾਲ ਜਿੰਨੀ ਮੁਹੱਬਤ ਕੀਤੀ ਉਸਨੇ ਸਾਨੂੰ ਗਿਰਿਆ ਹੀ ਸਮਝਿਆ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2376,ਫਰੀਦਾ ਬੁਰੇ ਦਾ ਭਲਾ ਕਰਿਗੁਸਾ ਮਨਿ ਨ ਹਢਾਇ ॥ਦੇਹੀ ਰੋਗੁ ਨ ਲਗਈਪਲੈ ਸਭੁ ਕਿਛੁ ਪਾਇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p513,"ਕਦੀ ਮਹਿਸੂਸ ਕਰਕੇ ਦੇਖੀ ਮੇਰੇ ਨਾ ਹੋਣ ਨੂੰ, ਜਾਣ ਜਾਏਂਗਾ ਸੱਜਣਾ ਕਿ ਕਿਸੇ ਖਾਸ ਦਾ ਘਾਟਾ ਕੀ-ਕੀ ਖੋਹ ਲੈਂਦਾ ਏ।",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p565,"ਜਿੰਮੇਵਾਰੀਆਂ ਮਜਬੂਰ ਕਰ ਦਿੰਦੀਆਂ ਨੇ ਆਪਣਾ ਦੇਸ਼ ਛੱਡਣ ਨੂੰ, ਨਹੀਂ ਤਾਂ ਹਰ ਕੋਈ ਆਪਣੇ ਪਰਿਵਾਰ ਨਾਲ ਜਿਉਣਾ ਚਾਹੁੰਦਾ ਹੈ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p641,"Man: Moto ਅੱਜ ਤੂੰ ਬਹੁਤ ਪਿਆਰੀ ਲੱਗ ਰਹੀ ਏ।Woman: ਹਾਏ! ਮੈਂ ਮਰ ਜਾਵਾ ਗੁੜ ਖਾਕੇ!Man: ਤੂੰ ਆਪਣਾ ਇਰਾਦਾ ਨਾ ਬਦਲੀ, ਮੈਂ ਹੁਣੇ ਗੁੜ ਲੈ ਕੇ ਆਉਂਦਾ।",Gurmukhi+English,other_humor,1,1,1,0,0,none,2,dark_humor,1,sarcasm,A,oracle,42
+p2266,ਪਿਆਰ ਤਾਂ ਕਰਦੀ ਨਹੀਂ ਬਾਂਦਰੀ ਜਿਹੀ ਸ਼ੱਕ ਤੀਜ਼ੇ ਦਿਂਨ ਕਰਨ ਲੱਗ ਜਾਂਦੀ ਆ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1174,ਮਾਲਕਿਨ (ਨੌਕਰਾਨੀ ਨੂੰ):- ਤੂੰ ਤਿੰਨ ਦਿਨ ਹੋਰ ਕੰਮ ਤੇ ਨਹੀਂ ਆਈ ਤੇ ਦਸਿਆ ਵੀ ਨਹੀਂ ? ਨੌਕਰਾਨੀ :- ਮੈਡਮ ਜੀ ਮੈਂ ਤਾਂ Fb ਤੇ ਸਟੇਟਸ update ਕਰ ਦਿੱਤਾ ਸੀ :- going to ਫ਼ਿਜ਼ for three days... ਤੇ ਸਾਬ ਜੀ ਨੇ ਤਾਂ ਕਮੈਂਟ ਵੀ ਕੀਤਾ ਸੀ missing you ਗੁਲਾਬੋ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1559,ਦੇਖਣ ਦਾ ਨਜ਼ਰੀਆ ਵੀ ਗਲਤ ਹੋ ਸਕਦਾ ਜਰੂਰੀ ਤਾਂ ਨਹੀਂ ਹਰ ਵਾਰ ਗਲਤੀ ਸਾਡੀ ਹੋਵੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1762,ਕਿਸੇ ਕੋਲ ਇਦਾ ਦਾ ਕੋਈ Msg ਹੈ ਜਿਹਨੂੰ 11 ਲੋਕਾਂ ਨੂੰ ਭੇਜਣ ਨਾਲ ਕਣਕ ਆਪੇ ਵੱਢੀ ਜਾਵੇ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1256,ਮੌਤ ਜੀ.. i Miss U. ਆਜਾ ਜਲਦੀ ਹੁਣ Dill ਨਹੀ ਲੱਗਦਾ.,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p1117,ਇੱਕ ਇਹ ਦਿਨ ਹੈ ਕਿ ਸਾਰੀ ਦੁਨੀਆਂ ਹੀ ਰੁੱਸੀ ਰੁੱਸੀ ਜਾਪਦੀ ਹੈ ਤੇ ਇੱਕ ਮੇਰੇ ਬਚਪਨ ਦੇ ਦਿਨ ਸੀ ਜਦੋਂ ਹਰ ਗਲੀ ਹੀ ਚੱਲ ਖੇਡੀਏ ਅਵਾਜ਼ਾਂ ਮਾਰਦੀ ਸੀ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2109,"ਬਹੁਤ ਤਕਲੀਫ ਦਿੰਦਾ ਹੈ ""ਉਹ ਪਲ"" ਜਦੋਂ ਅਸੀਂ ਅੰਦਰੋਂ ਟੁੱਟ ਰਹੇ ਹੋਈਏ ਤੇ ਮਜ਼ਬੂਰੀ ਵਿੱਚ ਮੁਸਕਰਾਉਣਾ ਪਵੇ।",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p264,ਜਦੋਂ ਮੇਰੇ Friends ਘਰ ਆਉਂਦੇ ਨੇ ਤਾਂ ਅੱਧਾ ਘੰਟਾ ਤਾਂ ਉਹਨਾ ਨੂੰ ਇਹ ਸਮਝਾਉਣ ਲੰਘ ਜਾਂਦਾ ਕਿ ਗਾਲਾਂ ਨਾ ਕੱਢੋ ਯਾਰ ਮੰਮੀ ਪਾਪਾ ਘਰ ਨੇ।,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1033,"ਕਿੰਨੀ ਪਿਆਰੀ ਲਾਈਨ ਹੈ ਚਤੁਰਾਈਆਂ ਨਾਲ ਜੱਗ ਜਿੱਤਿਆ ਜਾ ਸਕਦਾ ਏ, ਰੱਬ ਨਹੀਂ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1356,"ਬਿਨਾਂ ਵਿਖਾਵੇ ਤੋਂ, ਮੁਹੱਬਤ ਨਿੱਘੀ ਹੈ, ਰੱਬ ਦੀ ਇਬਾਦਤ..",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1576,ਬੰਦਾ ਜ਼ਿੰਦਗੀ ਬਣਾਉਣ ਦੇ ਚੱਕਰ ਵਿੱਚ ਜ਼ਿੰਦਗੀ ਜਿਉਣਾ ਭੁੱਲ ਜਾਂਦਾ ਹੈ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p099,ਅੱਜ ਤੱਕ ਸਮਝ ਨੀ ਆਈ ਕੀ ਦਿਲ ਚ ਜਦੋ ਕੋਈ ਹੱਡੀ ਨੀ ਹੁੰਦੀ ਤਾਂ ਸਾਲਾ ਟੁੱਟ ਦਾ ਕਿੱਦਾਂ,Gurmukhi,sarcasm,1,1,0,1,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p925,ਦੁਨੀਆਂ ਦੇ ਸਭ ਤੋਂ ਸ਼ਰੀਫ ਇਨਸਾਨ ਉਹੀ ਹੈ ਜੋ ਗੋਲਗੱਪੇ ਖਾਂਣ ਤੋਂ ਬਾਅਦ ਪਾਪੜੀ ਨਹੀਂ ਮੰਗਦੇ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p907,ਮੀਹ ਵਾਲੇ ਮੌਸਮ ਵਿੱਚਜਵਾਕ: ਪਕੌੜੇ ਮਿਲ ਜਾਣ ਤਾਂ ਮਜ਼ਾ ਆ ਜਾਵੇਨੌ-ਜਵਾਨ: ਸਹੇਲੀ ਯਾਦ ਆਈ ਜਾਂਦੀ ਆਮੇਰੇ ਵਰਗੇ: ਮੋਬਾਈਲ ਚਾਰਜ ਕਰ ਲਵਾਂ ਯਾਰ ਸਾਲੀ ਲਾਈਟ ਦਾ ਕੋਈ ਭਰੋਸਾ ਨੀ,Gurmukhi,sarcasm,1,1,0,1,1,Punjabi_social,1,sarcasm,1,sarcasm,A,oracle,42
+p2358,"ਜਿੰਨਾਂ ਨੂੰ ਅਸੀਂ ਆਪਣੇ ਪੰਜਿਆਂ ਚ ਫੜਕੇ ਉੱਡਣਾ ਸਿਖਾਇਆ, ਹੁਣ ਉਹ ਸੋਚਦੇ ਆ ਕਿ ਅਸਮਾਨ ਸਾਡਾ ਹੀ ਆ..",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p427,"ਉਮਰਾਂ ਤੱਕ ਨਹੀਂ ਭੁੱਲਦੇ ਮੀਤ ਪੁਰਾਣੇ ਬਚਪਨ ਦੇ, ਮੁੜਕੇ ਨਹੀਂਉ ਆਂਉਦੇ ਦਿਨ ਮਰਜਾਣੇ ਬਚਪਨ ਦੇ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p930,ਹਰ ਰਿਸ਼ਤੇ ਨੂੰ ਸਮਾਂ ਦਿਓ ਕਿਤੇ ਅਜਿਹਾ ਨਾ ਹੋਵੇ ਕਿ ਕੱਲ੍ਹ ਨੂੰ ਤੁਹਾਡੇ ਕੋਲ ਸਮਾਂ ਹੋਵੇ ਪਰ ਰਿਸ਼ਤਾ ਕੋਈ ਨਾ ਬਚੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2016,ਰੱਬ ਨਾਲ ਇਸ਼ਕ ਚ ਇਕ ਵਕਤ ਉਹ ਵੀ ਆਉਂਦਾ ਹੈ ਕਿ ਦੁਆ ਤਾਂ ਬਹੁਤ ਦੂਰ ਦੀ ਗੱਲ ਹੈ ਬੰਦਾ ਸਿਰਫ ਸੋਚਦਾ ਹੈ ਤੇ ਰੱਬ ਨਵਾਜ਼ ਦਿੰਦਾ ਹੈ।,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p470,Dear Guyzzz ਹਰ ਕੁੜੀ ਚ Girlfriend ਦੀ ਭਾਲ ਨਾ ਕਰਿਆ ਕਰੋ ਕੁੜੀ ਇੱਕ ਚੰਗੀ ਦੋਸਤ ਵੀ ਬਣ ਸਕਦੀ ਹੈ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,2,other_humor,A,oracle,42
+p436,"ਪਿਆਰ ਕਰਦੇ ਹਾਂ ਇਸ ਲਈ ਫਿਕਰ ਕਰਦੇ ਹਾਂ, ਜੇ ਨਫਰਤ ਕਰਨ ਲਗ ਪਏ ਤਾਂ ਜਿਕਰ ਵੀ ਨਹੀਂ ਕਰਾਂਗੇ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1655,ਗੁੱਸਾ ਆਉਣ ਸਮੇਂ ਗੁੱਸੇ ਵਿੱਚ ਬੋਲਣ ਤੇ ਤਾਕਤ ਨਹੀ ਲੱਗਦੀ ਬਲਕਿ ਗੁੱਸਾ ਆਉਣ ਸਮੇਂ ਸ਼ਾਂਤ ਰਹਿਣ ਵਿੱਚ ਬਹੁਤ ਤਾਕਤ ਲੱਗਦੀ ਹੈ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2092,ਹਿੱਕ ਤੇਰੀ ਤੇ ਫੈਰ ਮੇਰਾ ਵੇਲੀਆਂ ਜੇ ਹੋਰ ਕਿਤੇ ਕਰਾਲੀ ਮੰਗਣੀ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1399,ਅੱਜ ਸਵੇਰੇ ਇੱਕ ਸੋਹਣੀ ਜਿਹੀ ਕੁੜੀ ਖਿੜਕੀ ਚ ਖੜੀ ਹੋ ਕੇ ਹੱਥ ਹਿਲਾ ਰਹੀ ਸੀ ਮੈਂ ਵੀ 15 ਮਿੰਟ ਤੱਕ ਖੜਾ ਹੱਥ ਹਿਲਾਉਂਦਾ ਰਿਹਾ ਫਿਰ ਮੈਨੂੰ ਪਤਾ ਲੱਗਿਆ ਉਹ ਤੇ ਖਿੜਕੀਆਂ ਸਾਫ ਕਰ ਰਹੀ ਸੀ ਦੀਵਾਲੀ ਆਉਣ ਵਾਲੀ ਆ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,2,other_humor,A,oracle,42
+p2015,"ਸਟਾਈਲ ਵੱਖਰਾ ਜਿਹਾ ਬਣਾ ਕੇ, ਮਾਣ ਕਰੀਦਾ ਪੰਜਾਬੀ ਸੂਟ ਪਾ ਕੇ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2065,"ਮੱਥੇ ਦੀਆਂ ਲਿਖੀਆਂ ਕਦੇ ਪੜ੍ਹੀਆਂ ਨੀ ਜਾਂਦੀਆਂ, ਜੋ ਬੀਤ ਗਈਆਂ ਘੜੀਆਂ, ਉਹ ਫੜੀਆਂ ਨੀ ਜਾਂਦੀਆਂ।",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1434,"ਚੇਹਰੇ ਤਾਂ ਮਿਲ ਜਾਣਗੇ ਸਾਡੇ ਤੋਂ ਵੀ ਖੂਬਸੂਰਤ ਪਰ ਗੱਲ ਜਦੋਂ ਦਿਲ ਦੀ ਆਉਗੀ ਨਾ, ਹਾਰ ਜਾਉਗੇ ਤੁਸੀਂ...",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p2284,ਕੋਈ ਹੱਥ ਤੋਂ ਤਾਂ ਖੋ ਸਕਦਾ ਹੈ ਪਰ ਨਸੀਬ 'ਚੋਂ ਨਹੀਂ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p841,"ਮੈਡਮ ਕਲਾਸ ਚ ਬੋਲੀ MY TEACHER ਤੇ ਲੇਖ ਲਿਖੋ, ਥੋੜੀ ਦੇਰ ਬਾਅਦ ਇੱਕ ਬੱਚਾ ਉੱਠ ਕੇ ਬੋਲਿਆ ਮੈਡਮ ਜੀ ਸ਼ਮਕਛੱਲੋ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਚ ਕੀ ਕਹਿੰਦੇ ਆ?",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,2,other_humor,A,oracle,42
+p1196,"ਜਦੋ TEACHER ਕੋਈ ਬੇਕਾਰ Joke ਸੁਣਾਵੇ, ਆਹ ਕੀ ਸੀ? ਮਾਰਦੇ ਮੈਨੂੰ ਯਰ, ਹੱਸਣਾ ਸੀ? ਘਰ ਅੱਜ ਨੀ ਆਉਣਾ ਚਾਹੀਦਾ ਸੀ. ਜਦੋ TEACHER TEST ਤੋ ਪਹਿਲਾ ਕੋਈ ਬੇਕਾਰ Joke ਸੁਣਾਵੇ, ਸਿਰਾ.. ਬਾਹਲਾ ਹਸਾਉਣੇ ਓ, ਹਾਹਾਹਾ, ਤੁਸੀ ਤਾਂ ਬਾਹਲੀ ਅੱਤ ਕਰਾਉਣੇ ਓ",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p179,ਮੈਂ ਤਾਂ ਵੈਸੇ ਹੱਸੀ ਸੀ ਬੱਸ ਮਾਹੌਲ ਜਿਹਾ ਰੱਖਿਆ ਸੀ ਤੂੰ ਲੈ ਗਿਆ Serious ਚੱਲ ਮੈਂ ਤਾਂ ਵਿਹਲੀ ਸੀ ਤੂੰ ਐਵੇਂ ਛੱਡ ਤੀ ਵੇ ਜਿਹੜੀ ਤੇਰੀ ਪਹਿਲੀ ਸੀ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p532,Math student ਦਾ ਵਿਆਹ 😂😂😂,Gurmukhi+English,sarcasm,1,1,0,0,1,Indian_social,1,sarcasm,1,sarcasm,A,oracle,42
+p2187,"ਜੇ ਤੁਸੀਂ ਸਹੀ ਨਹੀਂ ਹੋ ਤਾਂ ਗੁੱਸਾ ਕਿਉਂ? ""ਸ਼ਰਮ ਕਰੋ"" ਜੇ ਤੁਸੀਂ ਸਹੀ ਹੋ ਤਾਂ ਗੁੱਸਾ ਕਿਉਂ? ""ਸ਼ਾਂਤ ਰਹੋ""",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1147,"ਆਖ਼ਰ ਹੀ ਸਹੀ ਇਹ ਗੱਲ ਸਮਝ ਆ ਗਈ, ਜਿਸਨੂੰ ਮੈਂ ਬਾਹਰ ਲੱਭਦਾ ਫਿਰਦਾ ਸੀ, ਉਹ ਮੇਰੇ ਅੰਦਰ ਹੀ ਮੌਜੂਦ ਏ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p758,"ਵਕਤ ਦੀ ਚਪੇੜ ਐਨੀ ਬੁਰੀ ਹੁੰਦੀ ਹੈ, ਜੋ ਜ਼ਿੰਦਗੀ ਨੂੰ ਇੱਕ ਪਲ ਵਿੱਚ ਬਦਲ ਕੇ ਰੱਖ ਦਿੰਦੀ ਹੈ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2214,"ਗੱਲ ਤੇਰੀ ਨਹੀਂ ਮੈਂ ਕਰਦਾ ਮੈਂ ਸਾਰੇ ਅਜ਼ਮਾਂ ਲਏ, ਜਿੱਥੇ ਕਦਰ ਨਹੀਂ ਮੇਰੀ ਮੈਂ ਪੈਰ ਪਿੱਛੇ ਪਾ ਲਏ..",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1501,ਜੇ ਧੀ ਸੁਖੀ ਤਾਂ ਮਾਪੇ ਸੌਖੇਜੇ ਧੀ ਔਖੀ ਤਾਂ ਮਾਪੇ ਵੀ ਔਖੇਹੇ ਰੱਬਾ ਧੀਂਆਂ ਦੇ ਕਰਮਾਂ ਚ ਕਦੇ ਕੋਈ ਦੁੱਖ ਨਾ ਲਿਖੀਂ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1047,ਸੋਚੋ ਕਿੰਨੀ ਗੱਲ ਜ਼ਰੂਰੀ ਹੋਣੀ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p684,kamleya ਤੈਨੂੰ ਸਾਰੀ ਰਾਤ ਇੰਦਾ ਯਾਦ ਕਰੀਦਾ ਜਿੰਦਾ ਸਵੇਰੇ ਪੇਪਰ ਹੋਵੇ ਮੇਰਾ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p101,ਬਾਪੂ - ਪੁੱਤ ਜੇ ਤੂੰ ਇਸ ਵਾਰ ਪੇਪਰਾਂ ਚ ਫੇਲ ਹੋਇਆ ਤਾਂ ਮੈਨੂੰ ਆਪਣਾ ਬਾਪੂ ਨਾ ਕਹੀ। ਰਿਜਲਟ ਤੋਂ ਬਾਅਦ। ਬਾਪੂ - ਪੁੱਤ ਤੇਰਾ ਰਿਜਲਟ ਕਿਵੇਂ ਰਿਹਾ? ਪੁੱਤ - ਦਿਮਾਗ ਖਰਾਬ ਨਾ ਕਰ ਬਚਿੱਤਰ ਸਿੰਘ ਹੁਣ ਤੂੰ ਬਾਪੂ ਕਹਿਣ ਦਾ ਹੱਕ ਗਵਾ ਚੁੱਕਿਆ ਹੈ।,Gurmukhi,sarcasm,1,1,0,0,1,Punjabi_social,1,sarcasm,1,sarcasm,A,oracle,42
+p200,ਕੁੜੀ ਆ ਦੁਨਾਲੀ ਐਵੇਂ ਹੱਥ ਨਾ ਤੂੰ ਲਾਲੀ ਟੇਡਾ-ਟੇਡਾ ਤੱਕਦਾ ਕਾਕਾ ਉਮਰ ਨਾ ਘਟਾਲੀ..,Gurmukhi,other_humor,1,1,1,0,0,none,2,dark_humor,1,sarcasm,A,oracle,42
+p1833,"ਸਾਇੰਸ ਟੀਚਰ: ਓਏ ਸੌਂ ਰਿਹਾ ਆਂ ਤੂੰ? ਅਮਿਤ: ਨਹੀਂ ਸਰ, gravity ਕਰਕੇ ਸਿਰ ਨੀਚੇ ਗਿਰ ਰਿਹਾ ਹੈ...",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1981,ਅਸੀ Single ਹੀ ਠੀਕ ਹਾਂ ਜਿਨਾ ਦਾ Boyfriend ਹੈ ਉਹਨਾ ਨੇ ਕਿਹੜਾ ਲੰਕਾ ਜਿੱਤ ਲਈ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p771,ਅਸੀਂ ਕਿਸੇ ਨੂੰ ਬਿਗਾਨਾ ਨਹੀਂ ਕੀਤਾਜਿਸ ਦਾ ਦਿੱਲ ਭਰ ਜਾਂਦਾ ਉਹ ਸਾਨੂੰ ਛੱਡ ਜਾਂਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1980,"ਅੱਜ ਦਾ ਗਿਆਨ, ਜੀਵਨ ਅਤੇ ਮੌਤ ਪਰਮਾਤਮਾ ਦੇ ਹੱਥ ਐ, ਸਾਡੇ ਹੱਥ ਤਾਂ ਸਿਰਫ Mobile ਐ",Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1526,"ਚੰਗੀਆਂ ਕਿਤਾਬਾਂ ਤੇ ਸੱਚੇ ਦਿਲ, ਹਰ ਕੋਈ ਨਹੀਂ ਪੜ ਸਕਦਾ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2417,ਮੈਡੀਕਲ ਭਾਸ਼ਾ ਵਿੱਚ ਇਸ ਲਾਈਨ ਦਾ ਮਤਲਬ ਹੈ ਜ਼ਿੰਦਗੀ ਤੇ ਸਿੱਧੀ ਲਾਈਨ ਦਾ ਮਤਲਬ ਹੈ ਮੌਤ ਜੇ ਤੁਹਾਡੀ ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਉਤਰਾਅ-ਚੜ੍ਹਾਅ ਚਲ ਰਹੇ ਨੇ ਤਾਂ ਘਬਰਾਇਓ ਨਾ ਤੇ ਪਰਮਾਤਮਾ ਦਾ ਸ਼ੁਕਰ ਕਰੋ ਕਿਉਂਕਿ ਤੁਸੀਂ ਅਜੇ ਜ਼ਿੰਦਾ ਹੋ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p304,tention ਉਦੋਂ ਮੁੱਕਣੀ ਜਦੋਂ ਅਸੀਂ ਆਪ ਮੁੱਕ ਜਾਣਾ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1339,ਬਹੁਤ ਕੁਝ ਸਿਖਾਉਂਦੀ ਏ ਤਸਵੀਰ ਅਗਵਾਈ ਦਾ ਉਦੇਸ਼ ਦੁਨੀਆਂ ਨੂੰ ਸਹੀ ਰਸਤਾ ਦਿਖਾਉਣਾ ਹੁੰਦਾ ਏ ਹਕੂਮਤ ਕਰਨਾ ਨਹੀਂ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1792,"ਸਾਲੀ boring life, ਨਾ ਕੋਈ ਸਹੇਲੀ ਨਾ ਕੋਈ wife.",Gurmukhi+English,non_humorous,0,0,0,1,0,Indian_social,0,non_humorous,0,non_humorous,A,oracle,42
+p2195,ਝੁਕੀ ਹੋਈ ਧੌਣ ਨਾਲ Mobile 'ਚ ਅਜਨਬੀ ਰਿਸ਼ਤੇ ਜੁੜ ਸਕਦੇ ਨੇ ? ਤਾਂ ਹਕੀਕਤ ਦੇ ਰਿਸ਼ਤਿਆਂ 'ਚ ਧੌਣ ਝੁਕਾਉਣ 'ਚ ਕੀ ਹਰਜ਼ ਹੈ ??,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1327,ਗੁਰਦੁਆਰਾ ਸਾਹਿਬ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਕੋਰਟ ਹੈ ਜਿਸ ਵਿੱਚ ਪਰਮਾਤਮਾ ਆਪ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੇ ਰੂਪ ਵਿੱਚ ਜੱਜ ਬਣ ਕੇ ਤੁਹਾਡੇ ਦੁੱਖ ਸੁੱਖ ਸੁਣਨ ਅਤੇ ਹਰ ਮੁਸ਼ਕਿਲ ਦਾ ਹੱਲ ਕਰਨ ਲਈ ਹਰ ਰੋਜ਼ ਵਿਰਾਜਮਾਨ ਹੁੰਦੇ ਹਨ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p058,"ਨਜ਼ਰਾਂ ਦਾ ਖੇਲ ਤਾਂ ਜਵਾਕ ਖੇਡਿਆ ਕਰਦੇ ਨੇ, ਜੱਟੀ ਤਾਂ ਜਦੋਂ ਵੀ ਵਾਰ ਕਰਦੀ ਏ ਦਿਲ ਤੇ ਦਿਮਾਗ ਤੇ ਕਰਦੀ ਆ",Gurmukhi,sarcasm,1,1,0,0,1,Punjabi_social,1,sarcasm,0,non_humorous,A,oracle,42
+p873,ਜੇ ਕੁਝ ਪਲ ਮੁਸਕਰਾਉਣ ਨਾਲ ਤਸਵੀਰ ਸੋਹਣੀ ਆ ਸਕਦੀ ਹੈ ਤਾਂ ਸੋਚੋ ਹਰ ਦਮ ਮੁਸਕਰਾਉਂਦੇ ਰਹਿਣ ਨਾਲ ਜ਼ਿੰਦਗੀ ਕਿੰਨੀ ਖੂਬਸੂਰਤ ਹੋ ਜਾਵੇਗੀ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1796,ਜਰਮਨੀ ਦੁਨੀਆ ਦਾ ਪਹਿਲਾ ਦੇਸ਼ ਬਣ ਚੁੱਕਿਆ ਹੈ ਜਿਸਨੇ ਟਰੱਕਾਂ ਨੂੰ ਚਲਾਉਣ ਲਈ ਇਲੈਕਟ੍ਰੋਨਿਕ ਹਾਈਵੇ ਤਿਆਰ ਕਰ ਲਿਆ ਹੈ...,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2447,ਅੱਜ ਕੱਲ ਦੀਆਂ ਕੁੜੀਆਂ ਨੂੰ ਤਾਂ ਇੰਨਾ ਖੇਡਾਂ ਦੇ ਨਾਮ ਵੀ ਨਹੀ ਪਤਾ ਹੋਣੇ ਜਿਹਨੂੰ ਪਤਾ ਉਹ ਦੱਸੋ ਫੇਰ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p734,ਕਿਸੇ ਦੇ ਇੰਨਾ ਕਰੀਬ ਵੀ ਨਾ ਜਾਵੋ ਕਿ ਉਹ ਤੁਹਾਡੀ ਕਦਰ ਅਤੇ ਫਿਕਰ ਕਰਨਾ ਹੀ ਛੱਡ ਦੇਵੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2005,ਅੱਜ ਜਦੋਂ ਮੈਂ ਰੋਟੀ ਪਿੱਛੇ ਭੱਜਦਾ ਹਾਂ ਤਾਂ ਯਾਦ ਆਉਂਦਾ ਹੈ ਕਿ ਕਦੇ ਰੋਟੀ ਖਵਾਉਣ ਵਾਸਤੇ ਮੇਰੀ ਮਾਂ ਮੇਰੇ ਪਿੱਛੇ ਭੱਜਦੀ ਹੁੰਦੀ ਸੀ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2158,ਕਿਸੇ ਵੀ ਔਰਤ ਨੂੰ ਸ਼ਾਮ 6 ਵਜੇ ਤੋਂ ਬਾਅਦ ਅਤੇ ਸਵੇਰ 6 ਵਜੇ ਤੋਂ ਪਹਿਲਾ ਗ੍ਰਿਫਤਾਰ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1894,ਆਜ਼ਾਦ ਕਰ ਦਿੱਤਾ ਉਹਨਾਂ ਨੂੰ ਜੋ ਸਾਡੇ ਨਾਲ ਮਤਲਬ ਲਈ ਰੱਖਦੇ ਸੀ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1118,ਮੇਰਾ ਕੋਈ ਕੀ ਵਿਗਾੜੇਗਾ ਮੈਂ ਤਾਂ ਖੁਦ ਆਪਣਾ ਸਾਰਾ ਕੁਝ ਵਿਗਾੜ ਰੱਖਿਆ ਏ,Gurmukhi,other_humor,1,0,0,0,0,none,2,regular_humor,0,non_humorous,A,oracle,42
+p1044,"ਇਤਿਹਾਸ ਗਵਾਹ ਹੈ ਕਿ ਨਹਾਉਣ ਤੋਂ ਬਾਅਦ ਬੰਦਾ ਬਾਲਟੀ ਵਿੱਚ ਉੰਨਾ ਪਾਣੀ ਹੀ ਛੱਡਦਾ ਹੈ, ਜਿੰਨੇ ਪਾਣੀ ਨਾਲ ਸਿਰਫ ਕੱਛਾ ਧੋਤਾ ਜਾ ਸਕੇ",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p627,ਸਾਡੇ ਬਹੁਤ Frnd ਇੱਦਾਂ ਦੇ ਹੁੰਦੇ ਆ ਕਿ ਜਦੋਂ ਤੱਕ ਅਸੀਂ ਉਹਨਾਂ ਦਾ ਪੁੱਠਾ ਨਾਮ ਲੈ ਕੇ ਨਹੀਂ ਬੁਲਾਉਂਦੇ ਮਜਾਲ ਆ ਕਿ ਉਹ ਬੋਲ ਵੀ ਪੈਣ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1826,ਸਾਡੀ ਕਦਰ ਉਨਾ ਤੋਂ ਪੁੱਛ ਕੇ ਵੇਖ ਜਿਨਾ ਨੂੰ ਮੁੜ ਕੇ ਨਹੀਂ ਵੇਖਿਆ ਅਸੀਂ ਤੇਰੇ ਲਈ....,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1111,ਇੰਨੇ ਕੇਸ ਤਾਂ ਸਾਲੇ ਕਰੋਨਾ ਦੇ ਨਹੀਂ ਸੀ ਜਿੰਨੇ ਕਨੇਡਾ ਵਾਲੀਆਂ ਠੱਗ ਕੁੜੀਆਂ ਦੇ ਨਿਕਲ ਆਏ,Gurmukhi,non_humorous,0,0,0,1,0,Punjabi_diaspora,0,non_humorous,2,other_humor,A,oracle,42
+p2235,ਅੱਖਾਂ ਨੂੰ ਸਮਝਾ ਕੇ ਦਿਲ ਨੂੰ ਮਨਾ ਕੇ ਤੇਰੇ ਤੋਂ ਦੂਰ ਰਹਿਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਾਂਗੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2169,ਅੱਜਕੱਲ੍ਹ ਦੀ ਜੈਨਰੇਸ਼ਨ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਝੂਠ: ਕੰਪਨੀ ਵਾਲਿਆਂ ਦਾ ਫੋਨ ਸੀ!,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p668,"ਭੁੱਖ, ਡਰ, ਮੌਤ ਤੇ ਪਿਆਰ ਸਾਰਾ ਕੁਝ ਆਹ ਫੋਟੋ ਵਿੱਚ ਹੈ 😔",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1859,"ਇਹ ਦਿਲ ਦਾ ਕੀ ਆ, ਇਹ ਤਾਂ ਜੀਅ ਲੈਂਦਾ ਆ ਤੇਰੀ ਯਾਦਾਂ ਨਾਲ, ਆਹ ਅੱਖਾਂ ਦਾ ਕੀ ਕਰਾਂ?, ਜੋ ਤਰਸਦੀਆ ਰਹਿੰਦੀਆ ਤੇਰੇ ਦੀਦਾਰ ਨੂੰ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2399,ਜੇ ਮੈਂ ਕੁੜੀ ਨੂੰ ਪਲਪੋਜ ਹੋਲੀ ਵਾਲੇ ਦਿਨ ਕਰਾਂ ਤਾਂ ਵਧੀਆ ਰਹੁ ਜੇ ਕੁੜੀ ਨੇ ਕਲੇਸ਼ ਪਾਤਾ ਤੇ ਮੇਰਾ ਮੂਹ ਕਾਲਾ ਕੀਤਾ ਤਾਂ 'ਹੋਲੀ' ਕਰਕੇ ਐਨੀ ਬੇਜਤੀ ਵੀ ਨੀ ਹੋਣੀ....ਹਾਂ ਇਹ ਵਧੀਆ ਰਹੁ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,2,other_humor,A,oracle,42
+p453,"ਸਮਝਾ ਸਾਰੇ ਰਹੇ ਹਨ, ਸਮਝ ਕੋਈ ਨਹੀਂ ਰਿਹਾ",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p573,ਖੁਸ਼ ਰਿਹਾ ਕਰੋ ਦਸਵੀ ਵਾਲਿਓ ਕੀ ਪਤਾ ਹੁੰਦਾ ਕਦੋਂ Result ਆ ਜਾਵੇ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p2308,ਮੂੰਹ ਦੇ ਮਿੱਠੇ ਦਿਲ ਦੇ ਕਾਲੇ ਨੇ ਅੱਜ ਕੱਲ ਲੋਕੀ ਇੱਕ ਨਹੀ ਯਾਰਾਂ ਦੋ - ਦੋ ਸ਼ਕਲਾਂ ਵਾਲੇ ਨੇ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p207,ਜਿੱਥੇ ਯਾਰੀ ਲੱਗ ਜਾਵੇ.. ਫੇਰ ਕੀ ਰੌਲੇ ਜਾਤਾਂ-ਪਾਤਾਂ ਦੇ...,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p022,"ਕੰਮ ਤਾਂ ਕੁਝ ਕੀਤਾ ਨਹੀਂ, ਪਰ attitude ਐਵੇਂ ਜਿਵੇਂ ਪਿੰਡ ਦਾ ਸਰਪੰਚ ਹੋਵੇ।",Gurmukhi+English,other_humor,1,1,0,1,1,Punjabi_social,2,offensive_humor,0,non_humorous,A,oracle,42
+p503,ਉਹਨਾ ਲੋਕਾਂ ਨਾਲ ਵੀ ਪਤਾ ਨਹੀਂ ਕਦੋਂ ਖਤਮ ਹੋ ਗਏ ਰਿਸ਼ਤੇ ਜਿਹਨਾ ਨੂੰ ਮਿਲ ਕੇ ਲੱਗਾ ਸੀ ਕਿ ਇਹ ਤਾਂ ਜ਼ਿੰਦਗੀ ਭਰ ਸਾਥ ਨਿਭਾਉਣਗੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1690,ਛੋਟੇ ਹੁੰਦੇ ਚੱਪਲ ਨਾਲ ਸਜ਼ਾ ਮਿਲਦੀ ਸੀ ਤੇ ਹੁਣ ਮੋਬਾਇਲ ਹੀ ਖੋਹ ਲੈਂਦੇ ਨੇ ਘਰਦੇ,Gurmukhi,other_humor,1,0,0,0,0,none,2,regular_humor,1,sarcasm,A,oracle,42
+p094,"ਸਵੇਰੇ ਸਵੇਰੇ ਮੈਨੂੰ ਮਾਸੂਮ ਨੂੰ ਜਗਾਕੇ ਇਹ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ, ਦੇਖੋ ਟਾਈਮ ਕੀ ਹੋ ਰਿਹਾ ਹੈ, ਟਾਈਮ ਤਾਂ ਉਹ ਖ਼ੁਦ ਵੀ ਦੇਖ ਸਕਦੇ ਆ।",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2363,ਮਰਨ ਵਾਲੇ ਨੂੰ ਰੋਣ ਵਾਲੇ ਬਥੇਰੇ ਮਿਲ ਜਾਂਦੇ ਨੇ ਪਰ ਜੋ ਜਿੰਦਾ ਹੈ ਉਸਨੂੰ ਸਮਝਣ ਵਾਲਾ ਕੋਈ ਵਿਰਲਾ ਹੀ ਮਿਲਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2137,ਬੇਬੇ ਕਹਿੰਦੀ ਉਠ ਪੁੱਤ ਕਾਲਜ ਨਹੀਂ ਜਾਣਾ। ਮੈਂ ਕਿਹਾ ਬੇਬੇ ਕਿਉਂ ਅੱਜ ਨੀ ਕੋਈ ਬਾਬਾ ਫੜਿਆ ਗਿਆ?,Gurmukhi,sarcasm,1,1,0,0,1,Punjabi_social,1,sarcasm,1,sarcasm,A,oracle,42
+p1423,ਨਾ ਕਿਸੇ ਨਾਲ ਲੜਦੇ ਆ ਨਾ ਲੜਾਉਣੇ ਆ ਬਸ 4 ਦਿਨ ਦੀ ਜਿੰਦਗੀ ਐਸ਼ ਨਾਲ ਜਿਉਂਦੇ ਆ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1511,ਲੜਾਕੂ ਘਰਵਾਲੀਆਂ ਦਾ ਨਵਾਂ ਅਵਿਸ਼ਕਾਰ,Gurmukhi,sarcasm,1,1,0,0,1,Indian_social,1,sarcasm,0,non_humorous,A,oracle,42
+p450,ਮੁਸਕਰਾਓ ਕਿਉਂਕਿ ਦੁਨੀਆਂ ਦਾ ਹਰ ਆਦਮੀ ਖਿੜੇ ਹੋਏ ਫੁੱਲਾਂ ਤੇ ਖਿੜੇ ਹੋਏ ਚਿਹਰਿਆਂ ਨੂੰ ਪਸੰਦ ਕਰਦਾ ਹੈ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1848,"ਗੱਲ ਤੀਜੇ ਦੀ ਸੀ, ਛੱਡ ਅਸੀਂ ਇੱਕ ਦੂਜੇ ਨੂੰ ਦਿੱਤਾ..",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2069,"ਮੋਬਾਇਲ ਰਿਸ਼ਤੇ ਖਾ ਰਿਹਾ, ਨਸ਼ਾ ਜਵਾਨੀ ਖਾ ਰਿਹਾ, ਖੇਡਾਂ ਵੀਡੀਓ ਗੇਮਾਂ ਖਾ ਰਹੀਆਂ, ਸਿਹਤ ਬਿਮਾਰੀਆਂ ਖਾ ਰਹੀਆਂ, ਚਿੰਤਾ ਬੰਦੇ ਨੂੰ ਖਾ ਰਹੀ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1215,"ਪਟਿਆਲਾ ਦੁਨੀਆ ਦਾ ਇੱਕਲਾ ਅਜਿਹਾ ਸ਼ਹਿਰ ਹੈ ਜਿਸਦੇ ਨਾਮ ਤੇ ਕੋਰਟ ਹੈ, ਬੈਂਕ ਹੈ, ਸੂਟ ਹੈ, ਪੱਗ ਹੈ, ਸਲਵਾਰ ਹੈ, ਜੁੱਤੀ ਹੈ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1758,2 ਰੰਗਲੀ ਦੁਨੀਆ ਹੈ ਮਿੱਤਰਾਂ ਜੇ ਕਿਸੇ ਨੂੰ ਜਿਆਦਾ ਇੱਜਤ ਦੇ ਦਿਉ ਅਗਲਾ ਸਮਝਦਾ ਇਹਨੂੰ ਪਤਾ ਨਹੀ ਕਿੰਨੀ ਕੁ ਲੋੜ ਆ ਮੇਰੇ ਬਿਨਾ ਇਹਦਾ ਸਰਦਾ ਨਹੀ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1140,Moto ਘੁੱਟ ਕੇ ਹੱਥ ਪਾਲਾ ਫਿਰ ਨਾ ਕਹੀ ਦੱਸਿਆ ਨੀ ਜੇ ਡਿੱਗ ਗਈ Naa ਮੈਂ ਫਿਰ ਲੈ ਕੇ ਨੀ ਜਾਣੀ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1179,ਘਰ ਹੀ ਪਾ ਲਿਆ ਲੱਗਦਾ ਏ ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਦੁੱਖਾਂ ਨੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2359,ਕਿੰਨਾ ਸੌਖਾ ਹੈ ਨਾ ਆਪਣੇ ਸੁਪਨੇ ਮਾਰ ਕੇ ਜਿੰਦਗੀ ਜਿਉਣਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p251,ਕੋਈ ਇਸ ਤਰਾਂ ਦਾ Word ਦੱਸੋ ਜਿਸਦੀ ਆਦਤ ਹੋਵੇ ਤੁਹਾਨੂੰ ਵਾਰ ਵਾਰ ਬੋਲਣ ਦੀ?,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p1410,ਮੈਂ ਸੋਚ ਰਹੀ ਸੀ ਕਿ ਕਿਸੇ ਸ਼ਰੀਫ ਮੁੰਡੇ ਨੂੰ BF ਬਣਾ ਲਵਾ ਫਿਰ ਯਾਦ ਆਇਆ ਕਿ ਸ਼ਰੀਫ ਮੁੰਡੇ ਤਾਂ GF ਹੀ ਨਹੀਂ ਬਣਾਉਂਦੇ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1770,Phone ਚ' ਮੇਰੀ Jaan ਆ ਤੇ ਘਰਵਾਲੇ ਇਸੇ ਗੱਲੋਂ ਪਰੇਸ਼ਾਨ ਆ।,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p430,"ਨਸ਼ੇ ਦੀ ਹੋਵੇ ਚਾਹੇ ਇਨਸਾਨ ਦੀ, ਆਦਤ ਮਾੜੀ ਹੁੰਦੀ ਏ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1537,"ਜਿਉਂਦੇ ਦੀਆਂ ਚੁਗਲੀਆਂ, ਮਰੇ ਦੀ ਸਿਫ਼ਤ ਅਜੀਬ ਫ਼ਿਤਰਤ ਹੈ ਦੁਨੀਆਂ ਦੀ !",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p428,ਬਚਪਨ ਹੀ ਚੰਗਾ ਸੀ ਦੰਦ ਹੀ ਟੁੱਟਦੇ ਸੀ ਦਿਲ ਨਹੀਂ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p268,ਕੱਲ ਤੋਂ ਪੜਨਾ ਸ਼ੁਰੂ ਇਹ ਕਹਿੰਦੇ-ਕਹਿੰਦੇ ਹਰ ਵਾਰ Paper ਬਿਨ੍ਹਾਂ ਪੜੇ ਹੀ ਦੇਈਦੇ ਆ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2458,ਗੱਲ ਕਰਨੀ ਜਾ ਨਹੀ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p133,ਸ਼ੁਹਰਤ ਦੀ ਉਡਾਰੀ ਭਰਦਾ ਏ ਤਾਂ ਗੁਮਾਨ ਨਾ ਕਰ ਪੰਛੀ ਦੱਸਦੇ ਨੇ ਅੰਬਰਾਂ ਵਿੱਚ ਟਿਕਾਣੇ ਨਹੀਂ ਹੁੰਦੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p814,"10 ਰੁਪਏ ਦਾ ਤੇਲ ਪਾਈਸਰ, ਇੰਨਾ ਤੇਲ ਪਵਾਕੇ ਲੱਗਦਾ ਕਿਤੇ ਦੂਰ ਜਾਣਾਨਹੀ ਯਾਰ ਜਾਣਾ ਤਾਂ ਕਿਤੇ ਨੀ ਮੈਨੂੰ ਤਾਂ ਬੱਸ ਸ਼ੌਕ ਹੀ ਆ.. ਇੰਨਾ ਪੈਸਾ ਉਡਾਉਣ ਦਾ",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2014,ਖੁਸ਼ ਨਸੀਬ ਹੈ ਤੂੰ ਸੋਹਣਿਆ ਕਿ ਅਸੀ ਤੈਨੂੰ Dil ਚ ਵਸਾਇਆ ਨਹੀ ਤਾਂ ਅਸੀ ਉਹ ਆ ਜਿੰਨਾ ਦੇ ਸੁਪਨੇ ਵਿੱਚ ਵੀ ਲੋਕੀ ਇਜ਼ਾਜਤ ਨਾਲ ਆਉਂਦੇ ਨੇ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1219,"ਧੋਖਾ ਦੇਣ ਵਾਲਿਆਂ ਦਾ ਵੀ ਸ਼ੁਕਰੀਆ ਅਦਾ ਕਰਿਆ ਕਰੋ, ਕਿਉਂਕਿ ਅਗਰ ਉਹ ਤੁਹਾਡੀ ਜ਼ਿੰਦਗੀ ਚ ਨਾ ਆਉਂਦੇ ਤਾਂ ਤੁਹਾਨੂੰ ਕਦੇ ਵੀ ਦੁਨੀਆਦਾਰੀ ਦੀ ਸਮਝ ਨਾ ਆਉਂਦੀ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1651,ਬਹੁਤ ਖੁਸ਼ ਹਾਂ ਤੇਰੀ ਰਜ਼ਾ ਚ ਰੱਬਾ ਜੇ ਗਵਾ ਲਿਆ ਤੇਰੀ ਮਰਜ਼ੀ ਸਮਝ ਲਈ... ਜੇ ਮਿਲ ਗਿਆ ਤੇਰੀ ਮੇਹਰ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p797,ਕੀ ਗੱਲ ਏ ਹੁਣ ਸਾਡੀ ਯਾਦ ਨੀ ਆਉਂਦੀ?,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2243,"ਉਹ ਜਦ ਵੀ message ਕਰਦੀ ਸੀ, ਚਾਅ ਦੁੱਗਣਾ ਹੋ ਕੇ ਚੜਦਾ ਸੀ! ਉਹਨੇ hlo ਦੇ ਨਾਲ G ਲਿਖਣਾ, ਮੈਂ G ਨੂੰ 100 ਵਾਰੀ ਪੜਦਾ ਸੀ।",Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p1346,ਯਾਦ ਰੱਖਣਾ ਕੋਈ ਕਿਸੇ ਦੇ ਲਈ ਨਹੀਂ ਰੋਂਦਾ ਸਭ ਨੂੰ ਆਪਣੀ ਆਪਣੀ ਖੁਸ਼ੀ ਪਿਆਰੀ ਹੁੰਦੀ ਹੈ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p727,ਯਕੀਨ ਕਰੋ ਜੋ ਭੁੱਲ ਚੁੱਕਾ ਹੈ ਉਹ ਵੀ ਯਾਦ ਕਰੇਗਾ ਬਸ ਉਸਦੇ ਮਤਲਬ ਦਾ ਕੰਮ ਪੈਣ ਦਿਓ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p817,ਨਖਰੇ ਓਨੇ ਹੀ ਰੱਖੋਜਿੰਨੇ ਸ਼ਕਲ ਨੂੰ Suit ਕਰਨ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1480,ਇੱਕ ਮੁੰਡਾ ਮੈਨੂੰ ਕਹਿੰਦਾ ਚਲਦਾ ਚਲਦਾ ਐਵੇਂ ਰੁਕ ਜਾਂਦਾ ਹਾਂ ਬੈਠਾ ਬੈਠਾ ਸੌਂ ਜਾਂਦਾ ਹਾਂ ਕਿ ਇਹੀ ਪਿਆਰ ਹੈਮੈਂ ਕਿਹਾ ਨਹੀਂ ਵੀਰੇ ਇਹ ਕਮਜ਼ੋਰੀ ਹੈ ਕੈਲਸ਼ੀਅਮ ਦੀਆਂ ਗੋਲੀਆਂ ਖਾਇਆ ਕਰੋ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1458,ਸਾਨੂੰ ਸਾਡੇ ਵਰਗੇ ਕਮਲਿਆਂ ਨਾਲ ਹੀ ਮਿਲਾਇਆ ਕਰ ਰੱਬਾ ਬਹੁਤੀਆਂ ਅਕਲਾਂ ਵਾਲੇ ਸਾਡਾ ਮਜ਼ਾਕ ਉਡਾਉਂਦੇ ਨੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p172,"ਮੈਨੂੰ ਕਹਿੰਦੀ ਤੂੰ ਦੇਸੀ ਆ, ਮੈਂ ਵੀ ਕਹਿ ਦਿੱਤਾ ਤੂੰ ਵੀ ਦਿਖਾ ਕਿਥੇ ਤੇਰੇ NIKE ਦਾ TAG ਲੱਗਾ ਆ",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2253,ਜਿਸ ਜਿਸ ਕੋਲ I Phone ਨਹੀਂ ਹੈਗਾ ਹੱਥ ਖੜੇ ਕਰੋ? ਹੁਣ ਥੱਲੇ ਕਰ ਲਓ ਹੱਥ ਮੈਂ ਕਿਹੜਾ ਲੈ ਕੇ ਦੇਣਾ ਆ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1662,"ਪੀਜ਼ਾ ਬਰਗਰ ਜਿੰਨੇ ਮਰਜੀ ਖਾ ਲਓ ਬਾਹਰੋਂ, ਬੇਬੇ ਦੇ ਹੱਥ ਦੀਆਂ ਰੋਟੀਆਂ ਨੀ ਭੁਲਾਈਆਂ",Gurmukhi,non_humorous,0,0,0,0,0,Punjabi_social,0,non_humorous,0,non_humorous,A,oracle,42
+p1963,ਕੁੱਝ ਲੋਕ ਰੈਸਟੋਰੈਂਟ ਚ ਖਾਣਾ ਖਾਣ ਤੋਂ ਬਾਅਦ ਸੌਂਫ ਤੇ ਏਦਾਂ ਟੁੱਟ ਪੈਂਦੇ ਨੇ ਜਿਦਾਂ ਬਿਲ ਦੇ ਸਾਰੇ ਪੈਸੇ ਸੌਂਫ ਖਾਕੇ ਹੀ ਵਸੂਲ ਕਰਨਗੇ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p554,ਜਦੋਂ ਦੇ ਫੋਨ Smart ਹੋਏ ਐ ਦੁਨੀਆਂ ਸਾਲੀ ਕਮਲੀ ਹੋ ਗਈ... ਆਹ tiktok ਨੇ ਤਾਂ miss pooja ਵਾਂਗੂੰ ਕਮਲਿਆਂ ਦੀ ਝੜੀ ਲਗਾ ਤੀ,Gurmukhi+English,sarcasm,1,1,0,1,1,Indian_social,1,sarcasm,1,sarcasm,A,oracle,42
+p1391,"ਮਜ਼ਾਕ ਬਣਾ ਦੇਣਾ ਲੋਕਾਂ ਨੇ, ਅੱਧ ਵਿਚਾਲੇ ਨਾ ਛੱਡੀ ਮਾਲਕਾ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p648,ਮੈਂ Toilet ਜਾਣਾ ਓਏ..,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p854,ਜਿਹਦਾ ਕਰੋ ਦਿਲੋਂ ਕਰੋ ਨਹੀਂ ਤਾਂ ਨਾ ਕਰੋ ਕੁੱਝ ਫਰਕ ਨਹੀਂ ਪੈਂਦਾ ਵਕਤ ਤਾਂ ਲੰਘ ਹੀ ਜਾਂਦਾ ਔਖਾ-ਸੌਖਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p772,ਜਦ ਬੱਚਾ ਵੱਡਾ ਹੋ ਜਾਂਦਾ ਹੈ ਉਸਦੀ ਪੈਨਸਿਲ ਲੈ ਕੇ ਉਸਨੂੰ Pen ਇਸਲਈ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ ਤਾਂਕਿ ਉਹ ਸਮਝ ਜਾਵੇ ਕਿ ਉਸਦੀਆਂ ਗਲਤੀਆਂ ਨੂੰ ਮਿਟਾਉਣਾ ਹੁਣ ਆਸਾਨ ਨਹੀਂ ਹੋਵੇਗਾ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1267,ਇਸ ਮੁੱਖੜੇ ਦੀ ਮੁਸਕਾਨ ਬਣਜਾ ਅਸੀਂ ਗੁਮਨਾਮ ਜਿਹੇ ਆ ਮੇਰੀ ਪਹਿਚਾਣ ਬਣਜਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2021,ਬਸ ਤੇਰੀ ਉਡੀਕ ਕਰ ਰਹੇ ਹਾਂ ਸੱਜਣਾਂ ਕਦੋਂ ਮੁੜ ਕੇ ਆਵੇਂਗਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1517,ਆਪਣੇ ਹੰਕਾਰ ਦੀ ਫੁੰਕਾਰ ਕਿਤੇ ਹੋਰ ਮਾਰ ਯਾਰ ਅਣਖਾਂ ਵਿੱਚ ਗਰਜਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1315,ਸਬਰ ਸਬਰ ਤੋਂ ਵੱਡੀ ਕੋਈ ਦੌਲਤ ਨਹੀਂ ਹੁੰਦੀ ਤੇ ਜਿਸਨੂੰ ਪਰਮਾਤਮਾ ਨੇ ਸਬਰ ਬਖਸ਼ ਦਿੱਤਾ ਉਸ ਦੇ ਨਾਲ ਦੁਨੀਆ ਭਾਵੇਂ ਨਿੱਤ ਧੋਖੇ ਕਰੇ ਉਸਨੂੰ ਕੋਈ ਫਰਕ ਨਹੀਂ ਪੈਂਦਾ ਕਿਉਂਕਿ ਉਸਨੂੰ ਪਤਾ ਹੈ ਕਿ ਮੇਰਾ ਹਰ ਜਵਾਬ ਰੱਬ ਨੇ ਦੇਣਾ ਹੀ ਦੇਣਾ ਇੱਕ ਦਿਨ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1133,ਹਰ ਕੋਈ ਕਹਿੰਦਾ ਹੈ ਕਿ ਪਤਨੀ ਸਿਰਫ਼ ਤਕਲੀਫ਼ ਦਿੰਦੀ ਹੈਪਰ ਕਦੇ ਕਿਸੇ ਨੇ ਇਹ ਨਹੀਂ ਕਿਹਾ ਕਿ ਤਕਲੀਫ਼ ਵਿੱਚ ਸਾਥ ਵੀ ਸਿਰਫ਼ ਪਤਨੀ ਹੀ ਦਿੰਦੀ ਹੈ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2313,ਆਹ ਖੇਲ Blue whale ਤੋਂ ਵੀ ਜਾਦਾ ਖਤਰਨਾਕ ਹੈ ਇਸ ਖੇਲ ਨੂੰ ਖੇਲਨ ਵਾਲਾ ਅੱਜ ਤੱਕ ਸੁਖੀ ਨਹੀਂ ਰਿਹਾ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1439,ਮੁੰਡਾ ਇਕ ਅਜਿਹੀ ਭੈੜੀ ਚੀਜ਼ ਦਾ ਨਾਮ ਆ ਜੋ ਹਰ ਕੁੜੀ ਨੂੰ ਸੋਹਣੀ ਹੋਣ ਦਾ ਭੁਲੇਖਾ ਪਾ ਦਿੰਦਾ...,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2202,Mummy ਜੀ ਤੁਸੀਂ ਤਾਂ Moto ਤੋਂ ਵੀ ਜਿਆਦਾ Cute ਹੋ। ਹਾਏ ਮੇਰਾ ਜਵਾਈ ਕਿੰਨਾ ਪਿਆਰਾ ਆ। ਹਾਏ ਰੱਬਾ Patlu ਤਾਂ ਮੇਰੀ Mummy ਨਾਲ ਵੀ Flirt ਕਰੀ ਜਾਂਦਾ ਏ।,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p1777,ਇਹ ਵੀ PASS ਹੋ ਗਿਆ ਲੈ ਇਹ ਵੀ ਸਾਲਾ ਮੇਰੇ ਨਾਲ ਹੀ DHOKHA ਹੋ ਗਿਆ,Gurmukhi+English,sarcasm,1,1,0,1,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2234,ਗਮ ਨੂ ਪਾਲਣਾ ਨਹੀ ਫਲਉਣਾ ਸਿਖੇ ਕਿ ਪਤਾ ਅੱਗੇ ਜਿੰਦਗੀ ਵਿਚ ਖੁਸ਼ੀਆਂ ਹੋਣ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1085,5 ਜਲੰਧਰ ਸ਼ੇਰਾਂ ਦਾ ਇਲਾਕਾ ਹੈ ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਆਕੜ ਆਪਣੀ ਜੇਬ ਵਿੱਚ ਹੀ ਰੱਖੋ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p118,"ਪੈਣਚੋ ਹੱਥ ਜੋੜਦੇ ਆ ਤੇਰੇ ਅੱਗੇ, ਆਵਦੀਆਂ ਅੱਖਾਂ ਠੀਕ ਕਰਵਾ ਲਾ",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p739,ਕੁਝ ਲੋਕ ਤਾਂ ਐਨੇ Sweet ਹੁੰਦੇ ਨੇ ਕਿ ਉਹ ਖੁਦ ਹੀ ਪਹਿਲਾਂ Msg ਕਰ ਦਿੰਦੇ ਨੇ ਕਿਉਂਕਿ ਉਹ ਜਾਣਦੇ ਨੇ ਕਿ Ego Relationship ਨੂੰ ਮਾਰ ਸਕਦੀ ਹੈ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p2290,ਗੁੱਸਾ ਨਹੀ ਕਰੀਦਾ ਦੁਨੀਆ ਦੇ ਤਾਹਨਿਆਂ ਦਾ. ਅਣਜਾਨ ਲੋਕਾਂ ਲਈ ਤਾਂ ਹੀਰਾ ਵੀ ਕੱਚ ਦਾ ਹੁੰਦਾ।,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1875,"ਧਰਮ ਸਾਰੇ ਉੱਚੇ ਨੇ, ਨੀਵੀਂ ਹੈ ਤਾਂ ਬੰਦੇ ਦੀ ਸੋਚ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1863,ਲਾਏ ਨਈ ਦਿਮਾਗ ਜਿੱਥੇ ਸਾਂਝ ਦਿੱਲ ਦੀ 😎💞,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1783,ਆਉਣ ਵਾਲਾ Time ਤੇਰੀ ਭੈਣ ਦਾ,Gurmukhi+English,non_humorous,0,0,0,1,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1437,"ਦੁਸ਼ਮਣੀ ਕੀਤੀ ਆ ਤਾਂ ਦਰਦ ਸਹਿਣਾ ਸਿੱਖੋ, ਨਹੀਂ ਤਾਂ ਬੱਲਿਆ ਔਕਾਤ ਵਿੱਚ ਰਹਿਣਾ ਸਿੱਖੋ..",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1992,ਜੋ ਸਫਲ ਹੁੰਦੇ ਨੇ ਉਹ ਆਖਰੀ ਦਮ ਤੱਕ ਲੜਦੇ ਨੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2167,ਕਿਹੜੇ ਮੂੰਹ ਤੇਰੀ ਤਾਰੀਫ਼ ਕਰਾਂ ਇਹ ਗੱਲ ਸਭ ਤੋਂ ਪਹਿਲਾਂ... ਰਾਵਣ ਨੇ ਆਪਣੀ ਘਰਵਾਲੀ ਨੂੰ ਕਹੀ ਹੋਊਗੀ,Gurmukhi,sarcasm,1,1,0,0,1,Indian_social,1,sarcasm,1,sarcasm,A,oracle,42
+p2432,ਉਹ ਸਮਝ ਹੀ ਨਈ ਸੀ ਰਿਹਾ। ਫੇਰ ਮੈਂ ਖੁਦ ਨੂੰ ਸਮਝਾ ਲਿਆ।,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p635,ਰੱਬਾ ਜੇ ਮੀਂਹ ਪਾਉਣਾ ਤੇ ਜ਼ੋਰ ਨਾਲ ਪਾਏ। ਕਿਉਂ ਕੁੜੀਆਂ ਵਾਂਗ ਨਖਰੇ ਜਹੇ ਕਰੀ ਜਾਂਦਾ।,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p102,"ਪੱਪੂ (ਕੁੜੀ ਨੂੰ ) - ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਕੋਈ ਲੋਨ ਦਿੱਤਾ ਸੀ ? ਕੁੜੀ - ਨਹੀਂ , ਕਿਉਂ ? ਪੱਪੂ - ਪਤਾ ਨਹੀਂ ਕਿਉਂ, ਤੇਰੇ ਵੱਲ Interest ਵਧਦਾ ਜਾ ਰਿਹਾ ਆ ..",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,2,other_humor,A,oracle,42
+p1019,ਉਹ ਸਾਲਿਓ ਇਹ ਬੰਦਾ ਆ Mp3 ਨੀ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2104,ਕਿੰਨੀ ਵਾਰ ਕਿਹਾ ਆ ਕੇ SINGLE ਹੀ ਆ ਹੁਣ ਸਰਕਾਰੀ ਨੌਕਰੀ ਤਾਂ ਬਣਵਾਉਣ ਤੋਂ ਰਹੇ,Gurmukhi+English,other_humor,1,0,0,0,1,Punjabi_political,2,regular_humor,1,sarcasm,A,oracle,42
+p423,"ਜੁੱਤੀ ਕਸੂਰੀ ਪੈਰੀਂ ਨਾ ਪੂਰੀ ਹਾਏ ਰੱਬਾ ਵੇ ਸਾਨੂੰ ਤੁਰਨਾ ਪਿਆ। ਜਿਹਨਾਂ ਰਾਹਾਂ ਦੀ ਮੈਂ ਸਾਰ ਨਾ ਜਾਣਾ, ਉਨੀਂ ਰਾਹੀਂ ਸਾਨੂੰ ਮੁੜਨਾ ਪਿਆ।",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p205,ਕਿੱਥੇ ਨੇ ਉਹ ਦਾਨੀ ਬੰਦੇ ਜੋ ਠੰਡ ਚ ਕੰਬਲ ਵੰਡਦੇ ਸੀ। ਬਾਈ ਹੁਣ ਗਰਮੀ ਚ a.c-cooler ਤੇ ਵੰਡ ਦਿਓ।,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,2,other_humor,A,oracle,42
+p082,"ਪਹਿਲਾ ਪੈਗ — ਵੀਰੇ ਲਾਇਫ ਸੈਟ ਆ ਆਪਣੀ... ਕੈਸ਼ ਵੀ ਹੈ...
+
+
+ਚੌਥਾ ਪੈਗ — ਯਾਰ, ਕੁੱਤਾ ਬਣਾ ਰੱਖਿਆ ਹੈ ਹਰਾਮਜ਼ਾਦਿਆਂ ਨੇ।",Gurmukhi,sarcasm,1,1,0,1,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p190,"ਜੇ ਕਿਤੇ IELTS P.S.E.B ਦੇ UNDER ਹੁੰਦੀ, ਤਾਂ ਹੁਣ ਤੱਕ ਸਾਰੇ ਪੰਜਾਬੀ CANADA ਹੋਣੇ ਸੀ",Gurmukhi+English,sarcasm,1,1,0,0,1,Punjabi_diaspora,1,sarcasm,1,sarcasm,A,oracle,42
+p044,Birthday ਤੁਹਾਡੀ ਜ਼ਿੰਦਗੀ ਦਾ ਇੱਕ ਮਾਤਰ ਉਹ ਦਿਨ ਹੁੰਦਾ ਹੈ ਜਿਸ ਦਿਨ ਤੁਹਾਡੇ ਰੋਣ ਦੀ ਅਵਾਜ਼ ਨਾਲ ਤੁਹਾਡੀ Mummy ਮੁਸਕਰਾਈ ਸੀ। ਉਸਦੇ ਬਾਅਦ ਫਿਰ ਅਜਿਹਾ ਦਿਨ ਕਦੇ ਨਹੀਂ ਆਉਂਦਾ ਕਿ ਔਲਾਦ ਦੇ ਰੋਣ ਤੇ ਮਾਂ ਮੁਸਕਰਾਵੇ।,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1132,ਬੁਰਾ ਹੋਵੇ ਵਕਤ ਤਾਂ ਸਾਰੇ ਅਜ਼ਮਾਉਣ ਲੱਗਦੇ ਨੇਵੱਡਿਆਂ ਨੂੰ ਛੋਟੇ ਵੀ ਅੱਖਾਂ ਦਿਖਾਉਣ ਲੱਗਦੇ ਨੇਨਵੇਂ ਅਮੀਰਾਂ ਦੇ ਘਰੇ ਭੁੱਲਕੇ ਵੀ ਨਾ ਜਾਇਓਹਰ ਇੱਕ ਚੀਜ਼ ਦੀ ਕੀਮਤ ਦੱਸਣ ਲੱਗਦੇ ਨੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2457,ਗੱਲ ਕਰਨ ਲਈ TIME ਤੇ MOOD ਨਹੀ ਮਨ ਹੋਣਾ ਚਾਹੀਦਾ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p560,ਦਿਲ ਚ ਰੱਖ ਅਰਮਾਨ ਦੁਨਿਆ ਦੇ ਨਾਲ ਚੱਲੀ ਜਾਨੇ ਆ ਜਿਹੜੇ ਮਾਰ ਦੇ ਨੇ ਮੇਹਣੇ ਮਾੜੇ ਟਾਇਮ ਕਰਕੇ ਝੱਲੀ ਜਾਨੇ ਆ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p920,ਪਵਾਤਾ ਮੀਂਹ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p413,"ਲਾਡ ਲੁਡਾਵਣ ਮਾਵਾਂ, ਵਾਰੇ ਜਾਵਣ ਮਾਵਾਂ, ਕੁਝ ਵੀ ਕੋਲ ਨਾ ਰੱਖਣ ਪੁੱਤਰਾਂ ਤੇ ਸਭ ਲੁਟਾਵਣ ਮਾਵਾਂ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1343,ਸਾਰੀਆ ਮਾਂਵਾ ਦਾ Favorite dialogue ਤੇਰੇ ਉਮਰ ਦੀਆ ਕੁੜੀਆ ਘਰ ਦਾ ਸਾਰਾ ਕੰਮ ਕਰ ਲਈਆ ਤੂੰ ਫੋਨ ਚ ਵੜੀ ਰਹੀਆ,Gurmukhi+English,other_humor,1,1,1,0,0,none,2,dark_humor,2,other_humor,A,oracle,42
+p545,"ਅੰਗਰੇਜ਼ੀ ਚ ਮੈਂ ਉਹ ਬੋਲਦਾਂ ਜੋ ਬੋਲਣਾ ਪੈਂਦਾ, ਪੰਜਾਬੀ ਚ ਮੈਂ ਉਹ ਬੋਲਦਾਂ, ਜੋ ਬੋਲਣਾ ਚਾਹੁੰਦਾ ਹਾਂ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p775,ਛੱਡ ਦਿੱਤਾ ਤਕਦੀਰ ਦੇ ਫ਼ਲਸਫ਼ੇ ਤੇ ਯਕੀਨ ਕਰਨਾ ਜਦੋਂ ਲੋਕ ਬਦਲ ਸਕਦੇ ਹਨ ...... ਤਾਂ ਤਕਦੀਰ ਕੀ ਚੀਜ਼ ਹੈ .....,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2448,ਕੋਲਗੇਟ ਦੀ ਨਮਕ ਵਾਲੀ ਐਡ ਦੀ ਸਫਲਤਾ ਦੇ ਬਾਅਦ ਹੁਣ ਲੋਕ ਪੁੱਛਿਆ ਕਰਨਗੇ ਕੀ ਤੁਹਾਡੀ ਸਬਜੀ ਵਿੱਚ ਪਿਆਜ ਹੈ ????,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p405,ਗੱਲ ਸਿਰਫ Respect ਦੀ ਹੁੰਦੀ ਏ ਨਹੀਂ ਤਾਂ ਜਿਹੜਾ ਸੁਣ ਸਕਦਾ ਏ ਉਹ ਸੁਣਾ ਵੀ ਸਕਦਾ ਹੈ।,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1536,ਬੇਗਾਨਿਆਂ ਤੋਂ ਨਹੀਂ ਆਪਣਿਆਂ ਤੋਂ ਬਚੋ ਕਿਉਂਕਿ ਧੋਖਾ ਹਮੇਸ਼ਾ ਭੇਤੀ ਹੀ ਦਿੰਦਾ ਐ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2051,"ਜੋ ਰੋਜ਼ ਮੇਰੇ ਕੋਲੋਂ ਕਹਾਣੀ ਸੁਣ ਕੇ ਸੌਂਦੇ ਸੀ, ਉਹਨਾਂ ਬੱਚਿਆਂ ਨੂੰ ਹੁਣ ਮੇਰਾ ਬੋਲਣਾ ਚੰਗਾ ਨਹੀਂ ਲੱਗਦਾ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1885,ਮਜ਼ਬੂਰ ਨਹੀਂ ਕਰਦੇ ਤੈਨੂੰ...!! ਗੱਲ ਕਰਨ ਲਈ ਚਾਹਤ ਹੁੰਦੀ ਤਾਂ ਦਿਲ ਤੇਰਾ ਵੀ ਕਰਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1200,ਮੈ ਉਹ ਖੁਸ਼ਨਸੀਬ ਇਨਸਾਨ ਹਾ ਜਿਹੜਾ ਲੋੜ ਪੈਣ ਤੇ ਹੀ ਹਰ ਕਿਸੇ ਨੂੰ ਯਾਦ ਆਉਂਦਾ ਹਾ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p2174,Edit ਵਾਲੇ ਚਿੱਬ ਕੱਢਤੇ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p213,ਸਿਰਫ ਹਿੰਮਤ ਵਾਲੇ ਲੋਕ ਹੀ ਖੁਦ ਦੀਆਂ ਮੁਸੀਬਤਾਂ ਨਾਲ ਲੜਦੇ ਹੋਏ ਵੀ ਕਿਸੇ ਦੀ ਮਦਦ ਲਈ ਸਮਾਂ ਕੱਢਦੇ ਨੇ...!!!,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2463,"ਬਸ ਹੁਣ ਹੋਰ ਨਹੀਂ, ਤੇਰੀ ਮੇਰੀ-ਯਾਰੀ 30 Feb ਨੂੰ ਖਤਮ ਹੈ",Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p536,ਪੰਡਤਾਂ ਨੂੰ ਹੱਥ ਕਿਉਂ ਵਿਖਾਉਂਦੀ ਰਹਿੰਦੀ ਏਂ ਜਦੋਂ ਤੇਰੇ ਲੇਖਾਂ ਚ ਮੈਂ ਲਿਖਿਆ..,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2393,ਸੱਚਾ ਤੇ ਸਿਆਣਾ ਦੋਸਤ ਲੱਭਣਾ ਬਹੁਤ ਮੁਸ਼ਕਿਲ ਹੁੰਦਾ! ਮੈਨੂੰ ਤਾਂ ਖੁੱਦ ਨੂੰ ਬੜੀ ਹੈਰਾਨੀ ਹੁੰਦੀ ਤੁਸੀ ਮੈਨੂੰ ਲੱਭ ਕਿਵੇਂ ਲਿਆ!,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p299,ਮੀਂਹ ਪੈਣ ਤੋਂ ਬਾਅਦ ਸ਼ਹਿਰਾਂ ਵਾਲੇ ਪਿੰਡਾਂ ਵਾਲੇ,Gurmukhi,non_humorous,0,0,0,0,0,Punjabi_social,0,non_humorous,0,non_humorous,A,oracle,42
+p789,ਟਿਕਟ ਚੈਕਰ - ਕੁੜੀ ਨੂੰ ਆਪਣੀ ਟਿਕਟ ਦਿਖਾ. ਕੁੜੀ - ਆਹ ਲਓ But ਦੇਖ ਕੇ Delete ਕਰ ਦਿਓ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,2,other_humor,A,oracle,42
+p1769,ਮੇਰੇ ਸਵੇਰੇ ਜਲਦੀ ਉੱਠਣ ਨਾਲ ਘਰਦਿਆਂ ਨੂੰ ਕੋਈ ਖੁਸ਼ੀ ਨਹੀਂ ਹੁੰਦੀ ਕਿਉਂਕਿ ਉਹਨਾਂ ਨੂੰ ਪਤਾ ਜਲਦੀ ਉੱਠ ਕੇ ਵੀ ਮੋਬਾਇਲ ਚ ਹੀ ਵੜਿਆ ਰਹਿਣਾ।,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2293,"ਸਾਡੇ ਸਾਰਿਆਂ ਦਾ ਇੱਕ ਅਜਿਹਾ ਦੋਸਤ ਜ਼ਰੂਰ ਹੁੰਦਾ ਹੈ ਜੋ ਧੂੜਾਂ-ਪੱਟ ਡਰਾਇਵਿੰਗ ਕਰਦਾ ਹੈ, ਨਾਮ ਦੱਸੋ ਉਸਦਾ?",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1135,ਚਾਰਜ ਹੁੰਦੇ ਹੋਏ ਮੋਬਾਈਲ ਨੂੰ ਇਸਤੇਮਾਲ ਕਰਨ ਨਾਲ ਮੋਬਾਈਲ ਦੀ ਬੈਟਰੀ ਜਲਦੀ ਖਰਾਬ ਹੁੰਦੀ ਹੈ।ਇਹੀ ਕਾਰਨ ਹੈ ਕਿ ਮੋਬਾਈਲ ਕੰਪਨੀਆਂ ਚਾਰਜਿੰਗ ਕੇਬਲ ਦੀ ਲੰਬਾਈ ਛੋਟੀ ਰੱਖਦੀਆਂ ਹਨ।,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1778,"ਅਸੀ Single ਹੀ ਕਾਫੀ ਹਾਂ, ਹੱਥ ਜੋੜਕੇ ਪਿਆਰ ਵਾਲੇ ਨਾਟਕਾਂ ਤੋਂ ਮੰਗਦੇ ਮੁਆਫੀ ਹਾਂ।",Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1941,ਹੁਣ ਤਾਂ ਇਹ ਵਹਿਮ ਵੀ ਨੀ ਰਿਹਾ ਕਿ ਕੋਈ ਸਾਨੂੰ ਵੀ ਯਾਦ ਕਰਦਾ ਹੋਊ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p895,ਕਿਵੇਂ ਸਮਝਾਵਾਂ ਆਪਣੇ ਨੂੰ..ਕਿ ਕਿਸੇ ਨੂੰ ਚਾਹੁਣ ਨਾਲਉਹ ਆਪਣਾ ਨਹੀਂ ਹੋ ਜਾਂਦਾ..,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p711,Parhai ਸਾਡੀ shaddi ਸਾਡੀ future ਸਾਡਾ ਤੇ Tension ਰਿਸ਼ਤੇਦਾਰਾਂ ਨੂੰ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1855,ਅਸੂਲ ਇੱਕ ਰੱਖੋ ਜੇ ਕਰਨਾ ਤਾਂ ਦਿਲੋਂ ਕਰਨਾ ਜੇ ਨਹੀਂ ਤਾਂ ਉੱਤੋਂ ਉੱਤੋਂ ਵੀ ਨਹੀਂ ਕਰਨਾ..,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1383,ਲੱਖ ਬੁਰੇ ਹੋਵਾਂਗੇ ਅਸੀਂ ..ਪਰ ਆਪਣੇ ਫਾਇਦੇ ਲਈ ਕਦੇ ਕਿਸੇ ਨਾਲ ਧੋਖਾ ਨੀ ਕੀਤਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p650,ਜਦੋਂ ਕੁੜੀ ਆਪਣੀ ਸਹੇਲੀ ਨੂੰ Advice ਦਿੰਦੀ ਆ: ਤੂੰ ਨਾ Msg ਕਰੀ ਆਪੇ msg ਕਰੂਗਾ... ਤੇ ਜਦੋਂ ਮੁੰਡਾ ਆਪਣੇ ਦੋਸਤ ਨੂੰ Advice ਦਿੰਦਾ ਆ: ਸਾਲਿਆ ਕਰਲਾ Msg ਜਾਂਦੀ ਲੱਗਦੀ ਹੱਥੋਂ...,Gurmukhi+English,sarcasm,1,1,0,1,0,none,1,sarcasm,2,other_humor,A,oracle,42
+p1229,"ਨਾ ਸ਼ਕਲੇ ਮਾੜੇ ਆ ਨਾ ਅਕਲੇ ਤਿੱਖੇ ਆ, ਅੱਖਾਂ ਨਾਲ ਤੁਰਨਾ ਅਸੀਂ ਜਨਮੇਂ ਸਿੱਖੇ ਆ।",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1116,"ਮੰਮੀ: ਸਾਰਾ ਦਿਨ ਫੋਨ ਚਲਾਉਂਦਾ ਰਹਿਣਾ, ਦੇਖ ਫੋਨ ਦੇ ਬਾਹਰ ਵੀ ਇੱਕ ਦੁਨੀਆ ਹੈਗੀ ਆ।ਮੈਂ: ਵੋ ਦੁਨੀਆ ਵੋ ਮਹਿਫਿਲ ਮੇਰੇ ਕਾਮ ਕੀ ਨਹੀਂ",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1444,"ਪਿਆਰ ਤਾਂ ਕਰਦੀ ਨੀ ਬਾਂਦਰੀ ਜਿਹੀ, ਸ਼ੱਕ ਤੀਜੇ ਦਿਨ ਕਰਨ ਲੱਗ ਜਾਂਦੀ",Gurmukhi,other_humor,1,0,0,0,0,none,2,regular_humor,0,non_humorous,A,oracle,42
+p1820,ਦਿੱਲੀ ਉਹਨਾਂ ਦੀ ਗੱਲ ਸੁਣਦੀ ਨਹੀਂ ਜਿਨ੍ਹਾਂ ਤੱਖਤ ਬਣਾਏ ਆ।,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p586,ਬਾਪੂ ਜੀ ਕਹਿੰਦੇ ਆ ਕਿ ਸਿੱਖਿਆ ਸਭ ਦਾ ਹੱਕ ਆ ਇਸਲਈ ਮੈਂ ਸੋਚਿਆ ਜਿਆਦਾ ਪੜ੍ਹਾਈ ਕਰਕੇ ਕਿਉਂ ਕਿਸੇ ਦਾ ਹੱਕ ਮਾਰਾ,Gurmukhi,sarcasm,1,1,0,0,1,Punjabi_social,1,sarcasm,0,non_humorous,A,oracle,42
+p756,Photo ਜੜੀ ਦੇਖ Akh ਖੜੀ ਦੇਖ ਸ਼ਕੀਨੀ ਚੜੀ ਦੇਖ Time ਆ ਗਿਆ ਏ Motto ਦਾ ਤੂੰ ਬੱਸ ਘੜੀ ਦੇਖ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,2,other_humor,A,oracle,42
+p2353,ਕੋਈ ਨੀ ਮਰਦਾ ਕਿਸੇ ਤੇ ਸਭ ਟਾਇਮ ਪਾਸ ਹੀ ਕਰਦੇ ਨੇ,Gurmukhi,other_humor,1,1,1,0,0,none,2,dark_humor,0,non_humorous,A,oracle,42
+p1932,ਚੁੱਪਚਾਪ ਸਹਿੰਦੇ ਰਹੋ ਤਾਂ ਤੁਸੀਂ ਚੰਗੇ ਓ ਜਦੋਂ ਆਪਣੇ ਹੱਕਾਂ ਲਈ ਬੋਲਦੇ ਓ ਤਾਂ ਤੁਹਾਡੇ ਤੋਂ ਬੁਰਾ ਕੋਈ ਨਹੀਂ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2338,ਜਦੋਂ ਕੁੱਝ ਕਹਿ ਨਾ ਸਕੋ ਤਾਂ ਰੋ ਲਿਆ ਕਰੋਰੱਬ ਸਭ ਜਾਣਦਾ ਹੈ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p330,ਡਰ ਬਹੁਤ ਕੁੱਤੀ ਚੀਜ਼ ਆ।,Gurmukhi,sarcasm,1,1,0,1,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p2385,ਅੱਗਿਓ ਜਵਾਬ ਦੇਣਾ ਬੇਸ਼ਕ ਗ਼ਲਤ ਗੱਲ ਹੈ ਪਰ ਸੁਣਦੇ ਰਹੋ ਤਾਂ ਲੋਕ ਬੋਲਣ ਦੀ ਹੱਦ ਹੀ ਭੁੱਲ ਜਾਂਦੇ ਨੇ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p887,"Hun.... ਉਸ ਮੋੜ ਤੇ ਫਿਰ ਸ਼ੁਰੂ ਕਰਨੀ ਹੈ zindgi, ਜਿੱਥੇ ਬਾਕੀ ਸਾਰੇ Apne ਸੀ... ਪਰ ਤੂੰ ਅਜਨਬੀ ਸੀ...!",Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p2268,"ਅੰਤ ਨਿਸਚਿਤ ਹੈ,ਖੜਨਾ ਐਥੇ ਕਿਸੇ ਨੇ ਵੀ ਨਹੀਂ ...",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p928,"ਇੱਕ ਸਾਲ ਵਿੱਚ 50 ਦੋਸਤ ਬਣਾਉਣਾ ਕੋਈ ਵੱਡੀ ਗੱਲ ਨਹੀਂ, 'ਪਰ' 50 ਸਾਲਾਂ ਤੱਕ ਇੱਕ ਦੋਸਤ ਨਾਲ ਦੋਸਤੀ ਨਿਭਾਉਣਾ ਹੀ ਅਸਲੀ ਦੋਸਤ ਦੀ ਏ",Gurmukhi,non_humorous,0,0,0,1,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p454,ਕਿੰਨੇ ਮਸਲੇ ਹੱਲ ਹੋ ਜਾਵਣ ਭਾਈ ਜੇ ਭਾਈ ਦੇ ਵੱਲ ਹੋ ਜਾਵਣ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p349,ਏਨੇ ਤਾਂ ਚਲਾਣਾ ਦੇ ਵੱਧਦੇ ਰੇਟ ਵੇਖ ਮੋਟਰਸਾਈਕਲ ਹੀ ਸੰਭਾਲ ਕੇ ਰੱਖ ਦਿੱਤਾ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p776,"ਇਕ ਪੁਰਾਣੀ ਆਦਤ ਏ ਸਾਡੀ ""ਬੋਲਦੇ ਅਸੀਂ ਬਹੁਤ ਘੱਟ ਆ"" ""ਸੁਣਦੇ ਜਮ੍ਹਾ ਈ ਨਹੀ""",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1585,ਮੈਂ ਕਿਹਾ ਜੀ ਮੇਰਾ ਜੀਅ ਨੀ ਲੱਗਦਾ ਕੁੱਝ ਕਰੋ ਕਮਲੀ ਨੇ Block ਕਰਤਾ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1106,ਹੋਰ ਸੁਣਾਉਆਪੇ ਸੌਂ ਜਾਂਦੇ ਜੇ ਜਾਂ ਗਾਲਾਂ ਖਾ ਕੇ ਈ ਨੀਂਦ ਆਉਂਦੀ ਆ ?ਆਪਾਂ ਤਾਂ ਪੂਰਾ ਇੱਜਤ ਮਾਨ ਕਰਵਾ ਕੇ ਰੱਖ ਦੇ ਆ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p834,ਅਸੀਂ ਦਿਲ ਦੇ ਨੀ ਮਾੜੇ ਸਾਡਾ ਰੱਬ ਜਾਣਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2152,ਅੰਬ ਗਏ ਅਮਰੂਦ ਗਏ ਤੇ ਅੰਗੂਰ ਵੀ ਖੱਟੇ ਰਿਹ ਗਏ ਸੱਚਾ ਪਿਆਰ ਕਰਨ ਵਾਲੇ ਕਦੋਂ ਦੇ ਮਰ ਗਏ ਹੁਣ ਤਾਂ ਸਿਰਫ ਉੱਲੂ ਦੇ ਪੱਠੇ ਰਿਹ ਗਏ,Gurmukhi,other_humor,1,1,1,0,0,none,2,dark_humor,1,sarcasm,A,oracle,42
+p1403,"ਸਮੁੰਦਰ ਵੱਡਾ ਹੋ ਕੇ ਵੀ ਆਪਣੀਆਂ ਹੱਦਾਂ ਚ ਰਹਿੰਦਾ ਹੈ, ਇਨਸਾਨ ਛੋਟਾ ਹੋ ਕੇ ਵੀ ਔਕਾਤ ਭੁੱਲ ਜਾਂਦਾ ਹੈ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p317,Free ਹੋ? ਹਾਂਜੀ! ਆਓ ਫਿਰ ਚਾਰ ਲਾਵਾਂ ਲੈਣੇ ਆ।,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p742,ਸਰਦੀ ਦੇ ਮੌਸਮ ਦੀ ਇੱਕ ਪਰੇਸ਼ਾਨੀ ਇਹ ਵੀ ਹੈ ਕਿ ਛਾਂਵੇ ਬੈਠੋ ਤਾਂ ਠੰਡ ਲਗਦੀ ਹੈ ਅਤੇ ਧੁੱਪੇ ਬੈਠੋ ਤਾਂ ਮੋਬਾਈਲ ਦੀ ਸਕਰੀਨ ਨਹੀਂ ਦਿਸਦੀ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p275,Boy: ਚੱਲੇਗੀ ਮੇਰੇ ਨਾਲ? Girl: ਕਿੱਥੇ? Boy: ਜਿਥੇ ਤੁਸੀ ਕਹੋ। Girl: Ok Lets Go Shopping... Boy: ਸੌਂ ਲੱਗੇ ਭੈਣ ਮੈਂ ਤਾਂ ਮਜ਼ਾਕ ਕਰਦਾ ਸੀ ਤੂੰ ਤਾਂ serious ਲੈ ਗਈ।,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p284,ਰਾਵੀ ਅਤੇ ਬਿਆਸ ਦੇ ਵਿਚਕਾਰਲੇ ਇਲਾਕੇ ਨੂੰ ਮਾਝਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਬਿਆਸ ਅਤੇ ਸਤਲੁਜ ਦੇ ਵਿਚਕਾਰਲੇ ਇਲਾਕੇ ਨੂੰ ਦੋਆਬਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ...,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p693,ਬੇਰੁਜ਼ਗਾਰੀ ਭੱਤਾ ਤਾਂ ਕਿੱਥੇ ਸਾਨੂੰ ਤਾਂ ਕਿਸੇ ਨੇ ਗੋਲੀ ਆਲਾ ਬੰਤਾ ਨੀ ਪੁੱਛਿਆ ਹਲੇ ਤੱਕ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2168,"ਫੈਨ ਤਾਂ ਸਾਡੇ ਵੀ ਬਹੁਤ ਨੇ, ਪਰ ਸਾਲੇ ਛੱਤ ਨਾਲ ਲਟਕੇ ਆ",Gurmukhi,sarcasm,1,1,0,1,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1188,ਟਰੇਨ ਅੱਗਿਓਂ ਦੀ ਬਚ ਕੇ ਨਿਕਲ ਸਕਦੇ ਓ ਤੁਸੀਂ ਪਰ ਕੁੜੀਆਂ ਦੀ ਸਕੂਟਰੀ ਅੱਗੋਂ ਨੀ...,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p303,ਯਾਰੀ ਜੇ ਲਾਈ ਹੋਵੇਂ ਇਮਾਨ ਰੱਖ ਕੇ ਫਿਰ ਯਾਰ ਕਦੀ ਬੇਈਮਾਨ ਨਹੀਂ ਹੁੰਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1899,ਚਮਚਾ ਜਿਸ ਵੀ ਭਾਂਡੇ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਉਸਨੂੰ ਹੀ ਖਾਲੀ ਕਰ ਦਿੰਦਾ ਹੈ। ਇਸ ਲਈ ਚਮਚਿਆਂ ਤੋਂ ਸਾਵਧਾਨ ਰਹੋ।,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1784,ਅੱਜ ਕੱਲ ਜੂੜਿਆਂ ਵਾਲੇ ਦੇਖਣ ਨੂੰ ਬਹੁਤ ਘੱਟ ਮਿਲਦੇ ਆ ਪਰ ਆਹ ਫੋਟੋ ਦੇਖ ਕੇ ਮਨ ਨੂੰ ਸ਼ਕੂਨ ਜਿਹਾ ਜਰੂਰ ਮਿਲਿਆ...,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p076,ਅਸੀਂ ਅੱਜ ਵੀ ਆਪਣੇ ਬੋਲਣ ਦੇ STYLE ਤੇ ਦਮ ਰੱਖਦੇ ਆ ਹੋਸ਼ ਉੱਡ ਜਾਂਦੇ ਲੋਕਾਂ ਦੇ ਜਦ ਅਸੀਂ MEHFIL ਵਿੱਚ ਕਦਮ ਰੱਖਦੇ ਆ।,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1841,Sorry ਜੀ ਹੁਣ ਆਪਾਂ ਗੱਲ ਨੀ ਕਰ ਸਕਦੇ। ਕਿਉਂ? ਪੇਪਰਾਂ ਕਰਕੇ? ਨਹੀਂ O Phone ਤੁਹਾਡੇ ਸਾਲੇ ਨੇ ਖੋ ਲਿਆ,Gurmukhi+English,sarcasm,1,1,0,1,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2282,Time ਤਾਂ ਲੰਘ ਜਾਂਦਾ ਪਰ ਤੇਰੀ ਕਮੀ ਬਹੁਤ ਮਹਿਸੂਸ ਹੁੰਦੀ ਆ,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2009,ਹੇ ਮੇਰੇ ਦਾਤਾ ਸੁਣ ਲਉ ਹਾਲ ਗਰੀਬਾਂ ਦਾ ਪੰਨਾਂ ਲਿਖ ਦਿਉ ਕੋਈ ਨਵਾਂ ਨਸੀਬਾਂ ਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p882,AKKAD HAREK VICH HUNDI HAI BAS KOI BINA MATLAB DIKHAUNDA TE KOI TIME AAUN TE,Romanized,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p221,"ਨਾ ਨੈੱਟ ਹੁੰਦਾ ਸੀ , ਨਾ ਟੀ ਵੀ , ਮੋਬਾਇਲ ਸੀਜ਼ਿੰਦਗੀ ਜਿਉਣ ਦਾਸਿੱਧਾ ਜਿਹਾ ਸਟਾਇਲ ਸੀਸਾਡੇ ਜਿਹੇ ਘਰ ਪਰਿਵਾਰ ਨਾਲ ਆਬਾਦ ਸੀਚੌਂਕੇ ਵਿੱਚ ਰੋਟੀ ਖਾਣ ਦਾ ਵੱਖਰਾ ਸਵਾਦ ਸੀ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p850,ਲੋਕ ਦੇਖ ਰਹੇ ਸੀ ਤਮਾਸ਼ਾ ਦਿਲ ਪਰਚਾਉਣ ਲਈ ਉਹ ਵੇਚ ਰਹੀ ਸੀ ਖੁਆਬ ਰੋਟੀ ਕਮਾਉਣ ਲਈ। ਅਣਮੁੱਲੇ ਵਿਚਾਰ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p406,"ਕਿਸਮਤ ਲਿਖੀ ਨਹੀਂ ""ਬਣਾਈ ਜਾਂਦੀ ਆ"", ਇੱਜ਼ਤ ਮਿਲਦੀ ਨੀ ""ਕਮਾਈ ਜਾਂਦੀ""।",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p769,ਆਕੜ ਨਹੀਂ ਮੇਰੇ ਚ ਬਸ ਘੱਟ ਬੋਲਣਾ ਆਦਤ ਏ ਮੇਰੀ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p363,ਕੋਈ ਦੱਸ ਸਕਦਾ? ਇਸ ਤਸਵੀਰ ਵਿੱਚ ਕਿਸ ਦੀ ਕਮੀ ਹੈ..?,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2044,ਦਿਲ ਲਗਾਉਣ ਚ ਮੁੰਡੇ ਅਤੇ ਚੂਨਾ ਲਗਾਉਣ ਚ ਕੁੜੀਆ ਮਾਹਿਰ ਹੁੰਦੀਆ ਹਨ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p793,ਜਿਹੜੀ ਕੁੜੀ ਮੇਰੀ Post ਤੇ Comment ਨਾਂ ਕਰੇ ਰੱਬ ਕਰੇ ਉਸ ਦੀ ਬਰਾਤ 3 ਪਹੀਏ ਵਾਲੇ TEMPO ਤੇ ਆਵੇ,Gurmukhi+English,sarcasm,1,1,0,0,1,Indian_social,1,sarcasm,2,other_humor,A,oracle,42
+p1471,""" ਰੱਬਾ ਚੱਕ ਲੈ ""ਹੁਣ ਤਾਂ ਸਾਨੂੰ ਸਾਡੇ ਆਪਣੇ ਵੀ ਪਸੰਦ ਨਹੀਂ ਕਰਦੇ",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p1868,ਰੋਟੀ ਨਹੀਂ ਤਾਂ ਮੋਬਾਇਲ ਨੰਬਰ ਹੀ ਦੇ ਦੇ time ਤਾਂ ਪਾਸ ਹੋ ਜਾਵੇਗਾ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1508,ਅੱਜ ਮੈਨੂੰ ਮੋਟਰਸਾਈਕਲ ਤੇ ਜਾਂਦੇ ਨੂੰ ਇੱਕ ਪੁਲਸ ਵਾਲਾ ਰੋਕਨ ਲੱਗਿਆ ਕਹਿੰਦਾ ਹੈਲਮੇਟ ਹੈਨੀ? ਮੈਂ ਕਿਹਾ ਪਰਾਂ ਹੋ ਜਾ ਬਰੇਕ ਵੀ ਹੈਨੀ,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1776,KI BANU ਪੇਪਰਾਂ DA SACHE PATSHAH WAHEGURU JAANE,Gurmukhi+English,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p1324,ਜਿਹੜੇ ਪਰਿਵਾਰ ਵਿੱਚ ਘਰ ਦਾ ਮੋਢੀ ਹੀ ਤੱਕੜੀ ਵਿੱਚ ਫ਼ਰਕ ਰੱਖਣ ਲੱਗ ਜਾਵੇ ਫ਼ੇਰ ਉਸ ਘਰ ਦੇ ਭਾਂਡੇ ਤਾਂ ਖੜਕਦੇ ਹੀ ਖੜਕਦੇ ਨੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1539,ਖ਼ੁਦਾ ਕਾ ਬੰਦਾ ਹੂੰ ਝੂਠ ਨਹੀਂ ਬੋਲੂੰਗਾ ਖ਼ੁਦਾ ਸੇ ਬਰਕਰ ਚਾਹਾ ਥਾ ਤੁਮੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1740,ਖੁਸ਼ ਮਿਜ਼ਾਜ ਸੀ ਮੈ ਵੀ ਕਦੇ। ਦਿਲ ਤੇ ਲੱਗੀ ਸੱਟ ਨੇ ਰੋਣਾ ਸਿਖਾਤਾ। ਚਾਹ ਕੇ ਵੀ ਹੁਣ ਹੱਸ ਨਾ ਪਾਇਆ। ਜਿੰਦਗੀ ਨੇ ਦਰਦ ਢੋਣਾ ਸਿਖਾਤਾ....,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p188,"""ਆ ਦੇਖ"" ਕਿੰਨੇ ਦਿਨਾ ਦੀ ਖੋਜ ਦੇ ਬਾਅਦ ਮੈਨੂੰ ਤੇਰੀ ਪੁਰਾਣੀ ਫੋਟੋ ਮਿਲ ਹੀ ਗਈ",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1138,ਸਾਂਭ ਲਵੋ ਮਾਪੇ ਰੱਬ ਮਿਲੇਗਾ ਆਪੇ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1294,ਭੁੱਖੇ ਭਾਣੇ ਜੋ ਸਿਰਫ 40 ਸਿੱਖਾਂ ਨਾਲ 10 ਲੱਖ ਦੀ ਫੌਜ ਨੂੰ ਹਰਾ ਗਿਆ ਸੋਚੋ ਉਹ ਕਿੱਡਾ ਗੁਰੂ ਹੋਵੇਗਾ 🙏🙏,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p896,ਪਿਆਰ ਇਕ ਮਿੱਠਾ ਅਹਿਸਾਸ ਹੈਉਪਰ ਲਿਖੀ ਲਾਇਨ ਸਿਰਫ ਬਕਵਾਸ ਹੈ.,Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p2428,ਜਿਹੜਾ ਇਨਸਾਨ ਸਭ ਦਾ ਦਿਲੋਂ ਕਰਦਾ ਆ ਉਹ ਕਿਤੇ ਨਾ ਕਿਤੇ ਆਵਦੀ ਕਦਰ ਗਵਾ ਲੈਂਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2383,"ਹੰਕਾਰ ਦੀ ਬਿਮਾਰੀ ਸ਼ਰਾਬ ਜਿਹੀ ਹੁੰਦੀ ਹੈ, ਖੁਦ ਨੂੰ ਛੱਡ ਕੇ ਸਭ ਨੂੰ ਪਤਾ ਲੱਗ ਜਾਂਦਾ ਹੈ ਕਿ ਚੜ੍ਹ ਗਈ ਹੈ",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p270,ਹਾਏ ਰੱਬਾ ਇਹ ਨੀਂਦ ਜੇ ਕਿਤੇ Sleeping ਦੀ ਕੋਈ University ਹੁੰਦੀ ਤਾਂ ਅਸੀਂ ਤਾਂ ਉੱਥੇ ਦੇ Topper ਹੋਣਾ ਸੀ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p2095,"ਹੁਣ ਜਦੋਂ ਕਦੇ ਵੀ ਤੇਰਾ ਜੇਠ ਆ ਜਾਂਦਾ, ਆਵਦੀ ਕੱਟੀ ਨੂੰ ਜੱਠੀ ਪਾ ਕੇ ਰੋ ਲਈਦਾ",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1509,ਅੱਛਾ ਮੈਂ ਤੇ ਕੁੱਤੇ ਲਈ ਖਰੀਦਣਾ ਸੀ ਕੱਲੇਲਾਂ,Gurmukhi,sarcasm,1,1,0,1,0,none,1,sarcasm,0,non_humorous,A,oracle,42
+p025,ਤੁਸੀਂ ਕੱਲ੍ਹ ਕਿੰਨੇ ਵਜੇ ਘਰ ਆਓਗੇ?,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p1184,ਹਰ ਕਿਸੇ ਦੇ ਅੰਦਰ ਆਪਣੀ ਤਾਕਤ ਤੇ ਆਪਣੀ ਕਮਜ਼ੋਰੀ ਹੁੰਦੀ ਹੈ ਮੱਛੀ ਜੰਗਲ ਚ ਨਹੀ ਦੌੜ ਸਕਦੀ ਤੇ ਸ਼ੇਰ ਪਾਣੀ ਚ ਰਾਜਾ ਨਹੀ ਬਣ ਸਕਦਾ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2374,ਰੱਬ ਤਾਂ ਨਹੀਂ ਅਸੀਂ ਪਰ ਗੁਨਾਹਾਂ ਦੀ ਚਾਦਰ ਚਿੱਟੀ ਏ ਕੀ ਲੈਣਾ ਮਾੜੇ ਕੰਮ ਕਰਕੇ ਆਖਿਰ ਹੋਣਾ ਮਿੱਟੀ ਏ..,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p308,"ਬੱਚਾ- ਚੱਲ ਯਾਰ “ਕਾਂ ਉੱਡ, ਚਿੜੀ ਉੱਡ” ਖੇਡੀਏ। ਦੂਜਾ ਬੱਚਾ- ਰਹਿਣਦੇ ਭਰਾਵਾਂ, ਮੈਂ ਸੁਣਿਆ “ਕਾਂ ਉੱਡ, ਚਿੜੀ ਉੱਡ” ਵਾਲੇ ਨੂੰ ਬਹੁਤ ਗਾਲ੍ਹਾਂ ਪੈ ਰਹੀਆਂ।",Gurmukhi,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42
+p1606,"ਉਸ ਸਿੱਖਿਆ ਦਾ ਕੋਈ ਮਤਲਬ ਨਹੀਂ, ਜੋ ਇਨਸਾਨੀਅਤ ਨਾ ਸਿਖਾਉਂਦੀ ਹੋਵੇ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p949,ਗੁੱਸਾ ਚਾਹੇ ਕਿੰਨਾ ਵੀ ਹੋਵੇ ਤੇਰੇ ਨਾਲ ਪਰ ਛੱਡ ਕੇ ਜਾਣ ਦਾ ਖਿਆਲ ਅੱਜ ਤੱਕ ਨੀ ਆਇਆ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p2330,ਹੰਝੂ ਚਾਹੇ ਜਾਨਵਰ ਦੇ ਹੋਣ ਜਾਂ ਇਨਸਾਨ ਦੇ ਬਾਹਰ ਉਦੋਂ ਹੀ ਆਉਂਦੇ ਹਨ ਜਦ ਦਿਲ ਵਿੱਚ ਬਹੁਤ ਦਰਦ ਭਰਿਆ ਹੋਵੇ।,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p978,ਤੇਰੇ ਨਾਲ ਇੱਦਾਂ ਦਾ ਰਿਸ਼ਤਾ ਏ ਕਮਲਿਆ ਦੁੱਖ ਕੋਈ ਵੀ ਹੋਵੇ ਯਾਦ ਤੇਰੀ ਆਉਂਦੀ ਆ,Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p032,Tusi mainu meeting da time dass sakde ho?,Romanized,non_humorous,0,0,0,0,0,none,0,non_humorous,1,sarcasm,A,oracle,42
+p1157,ਮਤੀਰੇ ਨਾਲੋ ਮੋਟੇ ਦਿਮਾਗ ਆਲੀਆ ਕੁੜੀਆ ਵੀ ਆਪਣੀ INSTA ਦੀ BIO ਚ BORN_INTELLIGENT ਲਿਖਦੀਆ,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,2,other_humor,A,oracle,42
+p534,ਖਾਂਜੀ ਨਾ ਭੁਲੇਖਾ ਵੇਖ ਸਾਊ ਸ਼ਕਲਾਂ ਬੰਦੇ ਸੱਪ ਨੇ ਜਿੰਨ੍ਹਾਂ ਦੇ ਨਾਲ ਲਿੰਕ ਜੱਟ ਦੇ..😇💪,Gurmukhi,non_humorous,0,0,0,1,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p1146,"ਸਾਹਿਬ ਨੂੰ ਸਦਾ ਚੇਤੇ ਰੱਖੀ, ਜੇਕਰ ਉਸਨੂੰ ਤੂੰ ਭੁੱਲ ਜਾਵੇਂਗਾ, ਕੱਖਾਂ ਵਰਗਾ ਹਾਲ ਹੋ ਜਾਊ ਤੇਰਾ, ਦੁੱਖਾਂ ਵਿੱਚ ਰੁਲ ਜਾਵੇਗਾ",Gurmukhi,non_humorous,0,0,0,0,0,none,0,non_humorous,0,non_humorous,A,oracle,42
+p348,"ਸਾਹਿਬਾ ਤੀਰ ਤੋੜ ਯਾਰ ਮਰਵਾ ਤਾ ਨੀ ਨਾ ਤੀਰ ਹੀ ਤੋੜੇ ਸੀ, ਲੱਤਾਂ ਤਾਂ ਨਹੀ, ਪਤੰਦਰਾ ਭੱਜ ਜਾਂਦਾ!",Gurmukhi,other_humor,1,1,1,0,0,none,2,dark_humor,1,sarcasm,A,oracle,42
+p1817,Tag ਕਰੋ ਉਸ ਦੋਸਤ ਨੂੰ ਜਿਸਨੂੰ ਜਦੋਂ ਦੇਖੀਏ ਮੋਬਾਈਲ ਚ ਹੀ ਵੜਿਆ ਰਹਿੰਦਾ।,Gurmukhi+English,sarcasm,1,1,0,0,0,none,1,sarcasm,1,sarcasm,A,oracle,42

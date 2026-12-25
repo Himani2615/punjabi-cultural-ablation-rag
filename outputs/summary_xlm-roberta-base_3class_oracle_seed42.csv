@@ -1,0 +1,2 @@
+model_name,label_mode,gating,condition,condition_name,seed,accuracy,macro_f1,dep1_acc,dep1_macro_f1
+xlm-roberta-base,3class,oracle,D,western_mismatched,42,0.6819407008086253,0.5224223385308632,0.3333333333333333,0.3318181818181818

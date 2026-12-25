@@ -1,0 +1,3 @@
+model_name,label_mode,gating,condition,condition_name,seed,accuracy,macro_f1,dep1_acc,dep1_macro_f1
+google/muril-base-cased,3class,oracle,A,zero_context,42,0.6630727762803235,0.4357346357346357,0.3333333333333333,0.1728395061728395
+google/muril-base-cased,3class,oracle,C,punjabi_specific,42,0.7439353099730458,0.49811270600744284,0.8095238095238095,0.4473684210526316

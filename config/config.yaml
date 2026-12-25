@@ -1,0 +1,56 @@
+# ==============================================================================
+# Configuration: Punjabi Cultural Ablation RAG
+# ==============================================================================
+
+project:
+  name: "punjabi-cultural-ablation-rag"
+  version: "1.0.0"
+  description: "Evaluating Cultural Grounding in Low-Resource NLP: An Ablation Study of Punjabi Dark Humour, Sarcasm, and Offensive Content"
+
+paths:
+  data:
+    annotated: "data/annotated/combined_dataset.csv"
+    raw: "data/raw"
+    processed: "data/processed"
+    evaluation: "data/evaluation"
+  knowledge_bases:
+    punjabi: "cultural_knowledge/punjabi_context.txt"
+    indian: "cultural_knowledge/indian_context.txt"
+    western: "cultural_knowledge/western_context.txt"
+  indexes:
+    base_dir: "indexes"
+    punjabi: "indexes/punjabi"
+    indian: "indexes/indian"
+    western: "indexes/western"
+  models:
+    baseline_dir: "models/xlmr_punjabi_baseline"
+    pretrained_name: "xlm-roberta-base"
+  results:
+    output_dir: "results"
+
+retrieval:
+  top_k: 2
+  min_score: 0.35  # Threshold gating so non-cultural rows fall back to plain text
+  embedding_type: "huggingface"
+  embedding_model_name: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  chunk_delimiter: "---"
+
+classifier:
+  model_name: "xlm-roberta-base"
+  max_sequence_length: 256
+  context_max_length: 128
+  batch_size: 8
+  num_labels: 5
+  labels:
+    - "dark_humor"
+    - "non_humorous"
+    - "offensive_humor"
+    - "regular_humor"
+    - "sarcasm"
+
+ablation:
+  conditions:
+    A: "zero_context"
+    B: "pan_indian"
+    C: "punjabi_specific"
+    D: "western_mismatched"
