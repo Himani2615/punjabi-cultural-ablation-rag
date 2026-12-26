@@ -1,0 +1,2 @@
+model_name,label_mode,gating,condition,condition_name,seed,accuracy,macro_f1,dep1_acc,dep1_macro_f1
+xlm-roberta-base,3class,oracle,B,pan_indian,42,0.6711590296495957,0.5069617270434353,0.19047619047619047,0.16

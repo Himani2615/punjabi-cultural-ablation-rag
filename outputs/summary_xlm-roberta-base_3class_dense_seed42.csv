@@ -1,0 +1,2 @@
+model_name,label_mode,gating,condition,condition_name,seed,accuracy,macro_f1,dep1_acc,dep1_macro_f1
+xlm-roberta-base,3class,dense,C,punjabi_specific,42,0.7115902964959568,0.47674566768603466,0.6666666666666666,0.26666666666666666

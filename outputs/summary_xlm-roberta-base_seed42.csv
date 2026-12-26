@@ -1,0 +1,3 @@
+model_name,condition,condition_name,seed,accuracy,macro_f1
+xlm-roberta-base,A,zero_context,42,0.6900269541778976,0.27813263962890994
+xlm-roberta-base,C,punjabi_specific,42,0.6981132075471698,0.28308570365085767

@@ -30,14 +30,14 @@ paths:
 
 retrieval:
   top_k: 2
-  min_score: 0.0
-  embedding_type: "huggingface"  # Changed from 'tfidf'
+  min_score: 0.35  # Threshold gating so non-cultural rows fall back to plain text
+  embedding_type: "huggingface"
   embedding_model_name: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
   chunk_delimiter: "---"
 
 classifier:
   model_name: "xlm-roberta-base"
-  max_sequence_length: 256       # Changed from 128
+  max_sequence_length: 256
   context_max_length: 128
   batch_size: 8
   num_labels: 5
