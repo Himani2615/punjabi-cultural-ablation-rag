@@ -1,4 +1,2 @@
 model_name,label_mode,gating,condition,condition_name,seed,accuracy,macro_f1,dep1_acc,dep1_macro_f1
-xlm-roberta-base,3class,oracle,A,zero_context,100,0.6549865229110512,0.4253106927525532,0.5,0.2298850574712644
-xlm-roberta-base,3class,oracle,C,punjabi_specific,100,0.7277628032345014,0.48703588797140424,0.85,0.4594594594594595
-xlm-roberta-base,3class,oracle,D,western_mismatched,100,0.7169811320754716,0.4822103117845224,0.85,0.4594594594594595
+xlm-roberta-base,3class,oracle,B,pan_indian,100,0.7035040431266847,0.527087247675483,0.4,0.3939393939393939
