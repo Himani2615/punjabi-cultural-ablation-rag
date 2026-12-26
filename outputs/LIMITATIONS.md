@@ -51,3 +51,7 @@ Several entries missing from the merged `outputs/summary_*.csv` set (including X
 2. **Verify dense C `seed=100`**: Inspect the prediction distribution for `xlm-roberta-base_3class_dense_C_seed100_preds.csv` and rerun if collapsed
 3. **Add `C vs B` McNemar tests & deduplicate baselines**: Extend `src/analyze_results.py` to test Condition C vs B and merge duplicate baseline rows
 4. **Expand `dep=1` dataset**: Collect more culture-dependent samples to improve statistical power
+
+## Collapsed Runs (Excluded from Headline Comparisons)
+* **`xlm-roberta-base`, dense, Condition C, `seed=100`:** Completely collapsed to a single class, predicting `non_humorous` (`predicted_id=0`) for all 371/371 evaluation rows (`acc=0.5741`, `macro_f1=0.2432`, `dep=1 acc=0.0000`). Do not cite as a valid dense retrieval baseline.
+* **`xlm-roberta-base`, oracle, Condition A, `seed=2024`:** Exhibits the same constant-class collapse signature (`acc=0.5741`, `macro_f1=0.2432`, `dep=1 acc=0.0000`). Flagged and excluded from headline comparisons.
