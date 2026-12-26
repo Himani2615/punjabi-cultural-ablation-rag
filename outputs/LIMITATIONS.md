@@ -1,51 +1,53 @@
-﻿# Limitations
+# Limitations
 
-This document outlines the limitations and missing experiments in the Punjabi Cultural RAG Ablation Study.
+This document outlines the current limitations, data hygiene observations, and remaining missing experiments in the Punjabi Cultural RAG Ablation Study.
 
-## Missing Experiments
+## Remaining Missing Experiments
 
-### 1. Dense Retrieval with seed=100
+### 1. XLM-R Dense Retrieval with seed=2024
 - **Status**: Not completed
-- **Expected**: xlm-roberta-base_3class_dense_C_seed100 predictions and summary
-- **Impact**: Unable to compare Dense retrieval performance across different random seeds for Condition C
+- **Expected**: `xlm-roberta-base_3class_dense_C_seed2024` predictions and summary (and optional A/D dense runs)
+- **Impact**: Dense retrieval for XLM-R currently covers seeds `42` and `100` only; `seed=2024` is still missing
 
-### 2. Dense Retrieval with seed=2024
+### 2. MuRIL Oracle Retrieval with seeds 100 and 2024
 - **Status**: Not completed
-- **Expected**: Dense retrieval experiments with seed=2024 for Conditions A, C, D
-- **Impact**: Limited seed diversity for Dense retrieval ablation
+- **Expected**: `google/muril-base-cased` 3-class oracle predictions and summaries for seeds `100` and `2024`
+- **Impact**: MuRIL results currently reflect `seed=42` only (Conditions A and C), limiting multi-seed robustness claims
 
-### 3. Oracle Retrieval with seed=2024
-- **Status**: Not completed
-- **Expected**: Oracle retrieval experiments with seed=2024 for all conditions
-- **Impact**: Limited seed diversity for Oracle retrieval ablation
+## Completed / Recovered Since Previous Draft
+- **XLM-R 3-class Oracle (`seed=2024`)**: Recovered and merged for Conditions A, B (`pan_indian`), C, and D (`merged_summary.csv`, `paper_tables.tex`)
+- **XLM-R 3-class Oracle Condition B (`pan_indian`)**: Prediction CSVs recovered and merged across seeds `42`, `100`, and `2024`
+- **XLM-R 3-class Dense (`seed=100`, Condition C)**: Recovered and merged, though flagged for verification below
 
-## Data Limitations
+## Data & Analysis Limitations
 
-### 1. Small Culture-Dependent Slice (dep=1)
-- **Sample Size**: n=20-21 samples with culture_dependency == 1
-- **Impact**: Statistical power for dep=1 analyses is limited
-  - McNemar's test on dep=1 slice has low power due to small sample size
+### 1. Anomalous Dense C `seed=100` Metrics
+- **Observation**: `summary_xlm-roberta-base_3class_dense_seed100.csv` reports `accuracy=0.5741`, `macro_f1=0.2432`, and `dep1_acc=0.0` (identical to XLM-R oracle Condition A at `seed=2024`)
+- **Impact**: Likely a collapsed/mis-saved run or constant-class prediction; should be sanity-checked before treating as a valid dense retrieval baseline
+
+### 2. Small Culture-Dependent Slice (dep=1)
+- **Sample Size**: n=20-21 samples with `culture_dependency == 1`
+- **Impact**: Statistical power for `dep=1` analyses is limited
+  - Paired significance tests on the `dep=1` slice have low power due to small sample size
   - Results should be interpreted with caution
-  - Some comparisons show p=1.0000 due to zero discordant pairs (e.g., XLM-R seed100 Oracle C vs D on dep=1)
+  - Some comparisons show `p=1.0000` due to zero discordant pairs (e.g., XLM-R `seed=100` Oracle C vs D on `dep=1`)
 
-### 2. Baseline Model Limitations
-- **Missing Culture Dependency Labels**: Baseline prediction files (xlm-roberta-base_A_seed42_preds.csv, xlm-roberta-base_C_seed42_preds.csv) do not include the culture_dependency column
-- **Impact**: Unable to compute dep=1 accuracy/macro F1 for baseline models
-- **Workaround**: Dep-1 metrics for baseline models are marked as "N/A" in the results table
+### 3. Baseline Model Limitations
+- **Missing Culture Dependency Labels**: Baseline prediction files (`xlm-roberta-base_A_seed42_preds.csv`, `xlm-roberta-base_C_seed42_preds.csv`) do not include the `culture_dependency` column
+- **Impact**: Unable to compute `dep=1` accuracy/macro F1 for baseline models
+- **Workaround**: `dep=1` metrics for baseline models are marked as `N/A` in `paper_tables.tex`
+
+### 4. Analysis Script Gaps
+- **Missing `C vs B` McNemar Pairs**: `src/analyze_results.py` does not yet include Condition C vs B (`pan_indian`) McNemar comparisons in its automated output
+- **Duplicate Baseline Rows**: `outputs/merged_summary.csv` currently contains both blank-gating and `gating=none` baseline rows for XLM-R `seed=42` (A/C) with identical metrics; these should be deduplicated
 
 ## Summary File Discrepancies
 
 ### Reconciled Discrepancies
-The following summary entries were missing from outputs/summary_*.csv but were reconstructed from prediction files:
-- xlm-roberta-base Oracle Condition A, seed=42
-- xlm-roberta-base Oracle Condition C, seed=42
-- xlm-roberta-base Baseline Condition A, seed=42
-- xlm-roberta-base Baseline Condition C, seed=42
-
-These were computed directly from the prediction files to ensure completeness of the analysis.
+Several entries missing from the merged `outputs/summary_*.csv` set (including XLM-R oracle A/C/D across seeds and baseline A/C `seed=42`) were reconstructed directly from `outputs/predictions/*.csv` via `src/analyze_results.py` to keep `outputs/merged_summary.csv` complete.
 
 ## Recommendations for Future Work
-
-1. **Expand dep=1 dataset**: Collect more culture-dependent samples to improve statistical power for cultural dependency analyses
-2. **Complete missing seed runs**: Run Dense and Oracle retrieval with seed=100 and seed=2024 to enable more robust ablation comparisons
-3. **Add culture_dependency to baseline**: Ensure baseline prediction files include culture_dependency labels for consistent evaluation
+1. **Complete remaining seed runs**: Run XLM-R dense `seed=2024` and MuRIL oracle seeds `100` and `2024`
+2. **Verify dense C `seed=100`**: Inspect the prediction distribution for `xlm-roberta-base_3class_dense_C_seed100_preds.csv` and rerun if collapsed
+3. **Add `C vs B` McNemar tests & deduplicate baselines**: Extend `src/analyze_results.py` to test Condition C vs B and merge duplicate baseline rows
+4. **Expand `dep=1` dataset**: Collect more culture-dependent samples to improve statistical power
