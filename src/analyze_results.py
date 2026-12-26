@@ -385,6 +385,13 @@ def main():
     print("\n[3] Reconciling summary with predictions...")
     summary_df = reconcile_summary_with_predictions(summary_df, predictions)
     
+    # Deduplicate baseline/summary rows (prefer gating=none over blank)
+    key_cols = [c for c in ["model_name", "label_mode", "condition", "seed"] if c in summary_df.columns]
+    if "gating" in summary_df.columns and key_cols:
+        g = summary_df["gating"].fillna("").astype(str).str.strip().str.lower()
+        summary_df["_g_rank"] = g.map(lambda x: 0 if x == "none" else (1 if x else 2))
+        summary_df = summary_df.sort_values(key_cols + ["_g_rank"]).drop_duplicates(key_cols, keep="first").drop(columns=["_g_rank"])
+
     # Save merged summary
     summary_output = outputs_dir / "merged_summary.csv"
     summary_df.to_csv(summary_output, index=False)
@@ -414,6 +421,9 @@ def main():
         ("XLM-R seed100 Oracle C vs D", 
          'xlm-roberta-base_3class_oracle_C_seed100',
          'xlm-roberta-base_3class_oracle_D_seed100'),
+        ("XLM-R seed42 Oracle C vs B", 'xlm-roberta-base_3class_oracle_C_seed42', 'xlm-roberta-base_3class_oracle_B_seed42'),
+        ("XLM-R seed100 Oracle C vs B", 'xlm-roberta-base_3class_oracle_C_seed100', 'xlm-roberta-base_3class_oracle_B_seed100'),
+        ("XLM-R seed2024 Oracle C vs B", 'xlm-roberta-base_3class_oracle_C_seed2024', 'xlm-roberta-base_3class_oracle_B_seed2024'),
     ]
     
     for name, key1, key2 in comparisons:
