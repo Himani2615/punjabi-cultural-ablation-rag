@@ -1,0 +1,17 @@
+pair,scope,n,B_only,X_only,p_exact
+B_vs_A,seed_42_ALL,371,47,9,2.571572048082338e-07
+B_vs_A,seed_42_dep1,21,10,0,0.001953125
+B_vs_A,seed_100_ALL,371,15,16,1.0
+B_vs_A,seed_100_dep1,20,4,0,0.125
+B_vs_A,seed_2024_ALL,371,28,18,0.18392482137699062
+B_vs_A,seed_2024_dep1,14,1,1,1.0
+B_vs_A,pooled_3seed_ALL,1113,90,43,5.632966571164188e-05
+B_vs_A,pooled_3seed_dep1,55,15,1,0.000518798828125
+B_vs_C,seed_42_ALL,371,17,9,0.16863754391670227
+B_vs_C,seed_42_dep1,21,0,0,1.0
+B_vs_C,seed_100_ALL,371,8,14,0.28627872467041016
+B_vs_C,seed_100_dep1,20,0,0,1.0
+B_vs_C,seed_2024_ALL,371,15,13,0.8505540192127228
+B_vs_C,seed_2024_dep1,14,0,0,1.0
+B_vs_C,pooled_3seed_ALL,1113,40,36,0.7310088822226056
+B_vs_C,pooled_3seed_dep1,55,0,0,1.0
