@@ -1,0 +1,5 @@
+model,gating,pair,seeds,A_only_all,C_only_all,p_all,A_only_dep1,C_only_dep1,p_dep1,D_only_all,D_only_dep1
+xlm-roberta-base,dense,A_vs_C,"42,100,2024",232.0,185,0.024166553043140457,13.0,17,0.584664711728692,,
+xlm-roberta-base,oracle,A_vs_C,"42,100,2024",140.0,165,0.16926513869103507,1.0,21,1.0967254638671875e-05,,
+xlm-roberta-base,oracle,C_vs_D,"42,100,2024",,79,0.01701206358244109,,16,0.052478790283203125,113.0,6.0
+google_muril-base-cased,oracle,A_vs_C,"42,100,2024",42.0,85,0.00017009447829625175,1.0,15,0.000518798828125,,
