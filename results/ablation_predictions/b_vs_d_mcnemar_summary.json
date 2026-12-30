@@ -1,0 +1,14 @@
+{
+  "model": "google/muril-base-cased",
+  "gating": "oracle",
+  "classes": 3,
+  "comparison": "B_vs_D",
+  "rows_per_seed": 371,
+  "pooled_rows": 1113,
+  "per_seed": {
+    "42":   {"acc_b": 0.7655, "acc_d": 0.7601, "dep1_n": 21, "dep1_acc_b": 0.8095, "dep1_acc_d": 0.8095, "dep1_agreement": 1.0, "b_only": 19, "d_only": 17, "p_value": 0.8679},
+    "100":  {"acc_b": 0.7412, "acc_d": 0.7466, "dep1_n": 20, "dep1_acc_b": 0.8500, "dep1_acc_d": 0.8500, "dep1_agreement": 1.0, "b_only": 13, "d_only": 15, "p_value": 0.8506},
+    "2024": {"acc_b": 0.7197, "acc_d": 0.7089, "dep1_n": 14, "dep1_acc_b": 0.6429, "dep1_acc_d": 0.6429, "dep1_agreement": 1.0, "b_only": 14, "d_only": 10, "p_value": 0.5413}
+  },
+  "pooled": {"acc_b": 0.7421, "acc_d": 0.7385, "dep1_n": 55, "b_only": 46, "d_only": 42, "p_value": 0.7493, "dep1_b_only": 0, "dep1_d_only": 0, "dep1_p_value": 1.0}
+}
