@@ -1,0 +1,44 @@
+{
+  "model": "xlm-roberta-base",
+  "label_mode": "3class",
+  "mode": "dense_backfill",
+  "conditions": {
+    "B": {
+      "mean": 0.7151841868823001,
+      "sd_ddof1": 0.027663619619659727,
+      "per_seed": {
+        "42": {
+          "rows": 371,
+          "acc": 0.7223719676549866
+        },
+        "100": {
+          "rows": 371,
+          "acc": 0.738544474393531
+        },
+        "2024": {
+          "rows": 371,
+          "acc": 0.6846361185983828
+        }
+      }
+    },
+    "D": {
+      "mean": 0.7070979335130279,
+      "sd_ddof1": 0.019499132447628624,
+      "per_seed": {
+        "42": {
+          "rows": 371,
+          "acc": 0.7169811320754716
+        },
+        "100": {
+          "rows": 371,
+          "acc": 0.7196765498652291
+        },
+        "2024": {
+          "rows": 371,
+          "acc": 0.6846361185983828
+        }
+      }
+    }
+  },
+  "note_ac_alignment": "dense A and C CSVs were in Desktop/xlm_verify.zip, not this folder; verify split-ID overlap before pooling with B/D."
+}
