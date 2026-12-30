@@ -280,83 +280,230 @@
         "A": {
           "42": {
             "status": "OK",
+            "source": "xlm_verify.zip",
             "rows": 371,
             "cols": 4,
+            "has_id": true,
             "acc": 0.6469002695417789
           },
           "100": {
             "status": "OK",
+            "source": "xlm_verify.zip",
             "rows": 371,
             "cols": 4,
+            "has_id": true,
             "acc": 0.7008086253369272
           },
           "2024": {
             "status": "OK",
+            "source": "xlm_verify.zip",
             "rows": 371,
             "cols": 4,
+            "has_id": true,
             "acc": 0.5741239892183289
           }
         },
         "B": {
           "42": {
-            "status": "MISSING"
+            "status": "OK",
+            "source": "repo",
+            "rows": 371,
+            "cols": 4,
+            "has_id": true,
+            "acc": 0.7223719676549866
           },
           "100": {
-            "status": "MISSING"
+            "status": "OK",
+            "source": "repo",
+            "rows": 371,
+            "cols": 4,
+            "has_id": true,
+            "acc": 0.738544474393531
           },
           "2024": {
-            "status": "MISSING"
+            "status": "OK",
+            "source": "repo",
+            "rows": 371,
+            "cols": 4,
+            "has_id": true,
+            "acc": 0.6846361185983828
           }
         },
         "C": {
           "42": {
             "status": "OK",
+            "source": "xlm_verify.zip",
             "rows": 371,
             "cols": 17,
+            "has_id": true,
             "acc": 0.7115902964959568
           },
           "100": {
             "status": "OK",
+            "source": "xlm_verify.zip",
             "rows": 371,
             "cols": 17,
+            "has_id": true,
             "acc": 0.5741239892183289
           },
           "2024": {
             "status": "OK",
+            "source": "xlm_verify.zip",
             "rows": 371,
             "cols": 4,
+            "has_id": true,
             "acc": 0.628032345013477
           }
         },
         "D": {
           "42": {
-            "status": "MISSING"
+            "status": "OK",
+            "source": "repo",
+            "rows": 371,
+            "cols": 4,
+            "has_id": true,
+            "acc": 0.7169811320754716
           },
           "100": {
-            "status": "MISSING"
+            "status": "OK",
+            "source": "repo",
+            "rows": 371,
+            "cols": 4,
+            "has_id": true,
+            "acc": 0.7196765498652291
           },
           "2024": {
-            "status": "MISSING"
+            "status": "OK",
+            "source": "repo",
+            "rows": 371,
+            "cols": 4,
+            "has_id": true,
+            "acc": 0.6846361185983828
           }
         }
       },
-      "seed_mean_sd": {
-        "A": {
-          "mean": 0.6406109613656783,
-          "sd_ddof1": 0.06357606314585619,
-          "n_seeds": 3
+      "id_overlap": {
+        "42": {
+          "A_vs_B": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "A_vs_C": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "A_vs_D": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "B_vs_C": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "B_vs_D": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "C_vs_D": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          }
         },
-        "C": {
-          "mean": 0.6379155435759208,
-          "sd_ddof1": 0.06926402110407198,
-          "n_seeds": 3
+        "100": {
+          "A_vs_B": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "A_vs_C": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "A_vs_D": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "B_vs_C": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "B_vs_D": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "C_vs_D": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          }
+        },
+        "2024": {
+          "A_vs_B": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "A_vs_C": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "A_vs_D": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "B_vs_C": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "B_vs_D": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          },
+          "C_vs_D": {
+            "n1": 371,
+            "n2": 371,
+            "intersection": 371,
+            "same_split_371": true
+          }
         }
       },
       "mcnemar_pairs": [
         {
           "seed": 42,
           "pair": "C_vs_A",
-          "n_aligned": 371,
+          "n_merged": 371,
+          "label_exact_match": true,
           "acc_C": 0.7115902964959568,
           "acc_A": 0.6469002695417789,
           "only_1": 57,
@@ -365,9 +512,70 @@
           "p_exact": 0.014866752945626234
         },
         {
+          "seed": 42,
+          "pair": "B_vs_A",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_B": 0.7223719676549866,
+          "acc_A": 0.6388140161725068,
+          "only_1": 50,
+          "only_2": 19,
+          "discordant_n": 69,
+          "p_exact": 0.00024439701657757496
+        },
+        {
+          "seed": 42,
+          "pair": "B_vs_C",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_B": 0.7223719676549866,
+          "acc_C": 0.7115902964959568,
+          "only_1": 23,
+          "only_2": 19,
+          "discordant_n": 42,
+          "p_exact": 0.6439689563703723
+        },
+        {
+          "seed": 42,
+          "pair": "B_vs_D",
+          "n_merged": 371,
+          "label_exact_match": true,
+          "acc_B": 0.7223719676549866,
+          "acc_D": 0.7169811320754716,
+          "only_1": 19,
+          "only_2": 17,
+          "discordant_n": 36,
+          "p_exact": 0.8679394004284404
+        },
+        {
+          "seed": 42,
+          "pair": "C_vs_D",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_C": 0.7115902964959568,
+          "acc_D": 0.7169811320754716,
+          "only_1": 23,
+          "only_2": 25,
+          "discordant_n": 48,
+          "p_exact": 0.8854334972865135
+        },
+        {
+          "seed": 42,
+          "pair": "D_vs_A",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_D": 0.7169811320754716,
+          "acc_A": 0.6388140161725068,
+          "only_1": 47,
+          "only_2": 18,
+          "discordant_n": 65,
+          "p_exact": 0.00042213032347520506
+        },
+        {
           "seed": 100,
           "pair": "C_vs_A",
-          "n_aligned": 371,
+          "n_merged": 371,
+          "label_exact_match": true,
           "acc_C": 0.5741239892183289,
           "acc_A": 0.7008086253369272,
           "only_1": 37,
@@ -376,15 +584,136 @@
           "p_exact": 2.3164303287606513e-05
         },
         {
+          "seed": 100,
+          "pair": "B_vs_A",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_B": 0.738544474393531,
+          "acc_A": 0.6873315363881402,
+          "only_1": 37,
+          "only_2": 18,
+          "discordant_n": 55,
+          "p_exact": 0.014453833533827728
+        },
+        {
+          "seed": 100,
+          "pair": "B_vs_C",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_B": 0.738544474393531,
+          "acc_C": 0.5741239892183289,
+          "only_1": 86,
+          "only_2": 25,
+          "discordant_n": 111,
+          "p_exact": 5.03214154913279e-09
+        },
+        {
+          "seed": 100,
+          "pair": "B_vs_D",
+          "n_merged": 371,
+          "label_exact_match": true,
+          "acc_B": 0.738544474393531,
+          "acc_D": 0.7196765498652291,
+          "only_1": 18,
+          "only_2": 11,
+          "discordant_n": 29,
+          "p_exact": 0.26493089646101
+        },
+        {
+          "seed": 100,
+          "pair": "C_vs_D",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_C": 0.5741239892183289,
+          "acc_D": 0.7196765498652291,
+          "only_1": 31,
+          "only_2": 85,
+          "discordant_n": 116,
+          "p_exact": 5.444609183150127e-07
+        },
+        {
+          "seed": 100,
+          "pair": "D_vs_A",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_D": 0.7196765498652291,
+          "acc_A": 0.6873315363881402,
+          "only_1": 34,
+          "only_2": 22,
+          "discordant_n": 56,
+          "p_exact": 0.1408954235984807
+        },
+        {
           "seed": 2024,
           "pair": "C_vs_A",
-          "n_aligned": 371,
+          "n_merged": 371,
+          "label_exact_match": true,
           "acc_C": 0.628032345013477,
           "acc_A": 0.5741239892183289,
           "only_1": 86,
           "only_2": 66,
           "discordant_n": 152,
           "p_exact": 0.12300910631534787
+        },
+        {
+          "seed": 2024,
+          "pair": "B_vs_A",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_B": 0.6846361185983828,
+          "acc_A": 0.5741239892183289,
+          "only_1": 66,
+          "only_2": 25,
+          "discordant_n": 91,
+          "p_exact": 2.0283289208145556e-05
+        },
+        {
+          "seed": 2024,
+          "pair": "B_vs_C",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_B": 0.6846361185983828,
+          "acc_C": 0.628032345013477,
+          "only_1": 45,
+          "only_2": 24,
+          "discordant_n": 69,
+          "p_exact": 0.015432297453701269
+        },
+        {
+          "seed": 2024,
+          "pair": "B_vs_D",
+          "n_merged": 371,
+          "label_exact_match": true,
+          "acc_B": 0.6846361185983828,
+          "acc_D": 0.6846361185983828,
+          "only_1": 15,
+          "only_2": 15,
+          "discordant_n": 30,
+          "p_exact": 1.0
+        },
+        {
+          "seed": 2024,
+          "pair": "C_vs_D",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_C": 0.628032345013477,
+          "acc_D": 0.6846361185983828,
+          "only_1": 27,
+          "only_2": 48,
+          "discordant_n": 75,
+          "p_exact": 0.02029840699010744
+        },
+        {
+          "seed": 2024,
+          "pair": "D_vs_A",
+          "n_merged": 371,
+          "label_exact_match": false,
+          "acc_D": 0.6846361185983828,
+          "acc_A": 0.5741239892183289,
+          "only_1": 71,
+          "only_2": 30,
+          "discordant_n": 101,
+          "p_exact": 5.5330705875801516e-05
         }
       ]
     }
