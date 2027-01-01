@@ -1,0 +1,75 @@
+﻿id,culture_tag,primary_label,predicted_label,text,matched_kb_doc_id,hit_at_1,hit_at_3,notes
+p1842,Indian_social,sarcasm,sarcasm,ਸੱਭ ਡਿਗਰੀਆਂ-ਡੁਗਰੀਆਂ ਹੋ ਗਈਆਂ ਮੇਰੀ ਸਹੇਲੀਆਂ ਦੇ ਵਿਆਹ ਦੀ ਹੁਣ ਤਿਆਰੀ ਆ,IN_005,0,1,Wedding trope; no exact match for degree/friend marriage
+p586,Punjabi_social,sarcasm,non_humorous,ਬਾਪੂ ਜੀ ਕਹਿੰਦੇ ਆ ਕਿ ਸਿੱਖਿਆ ਸਭ ਦਾ ਹੱਕ ਆ ਇਸਲਈ ਮੈਂ ਸੋਚਿਆ ਜਿਆਦਾ ਪੜ੍ਹਾਈ ਕਰਕੇ ਕਿਉਂ ਕਿਸੇ ਦਾ ਹੱਕ ਮਾਰਾ,IN_001,0,1,Education sarcasm; adjacent to academic pressure
+p1176,Indian_social,sarcasm,non_humorous,ਕੁਆਰਾ ਬੰਦਾ ਰਾਤ ਨੂੰ ਗਾਣੇ ਸੁਣਦਾ ਸੁਣਦਾ ਸੌਂਦਾ ਹੈ ਤੇ ਵਿਆਹਿਆ ਬੰਦਾ ਤਾਹਨੇ ਸੁਣਦਾ ਸੁਣਦਾ ਸੌਂਦਾ ਹੈ,IN_005,0,1,Marriage taunts; adjacent to wedding trope
+p294,Punjabi_social,sarcasm,sarcasm,ਹੁਣ ਇਹ ਅਫਵਾਹ ਕੌਣ ਫੈਲਾ ਰਿਹਾ ਹੈ ਕਿ ਐਸ਼ਵਰਿਆ ਰਾਏ ਬੱਬਲ ਰਾਏ ਦੇ ਚਾਚੇ ਦੀ ਕੁੜੀ ਆ,PJ_002,0,0,Pop-culture rumor joke; not in KB
+p1973,Indian_social,sarcasm,sarcasm,ਮੈਂ ਆਪਣੇ ਵਿਆਹ ਵਿੱਚ ਬਸ ਉਹਨਾਂ ਨੂੰ ਹੀ ਬੁਲਾਉਣਾ ਜਿਹੜੇ ਮੇਰੀਆਂ ਪੋਸਟਾਂ ਨੂੰ LIKE COMMENT ਕਰਦੇ ਹਨ,IN_005,0,1,Social media + wedding invite
+p2027,Punjabi_social,sarcasm,sarcasm,ਮੱਝ ਛੱਪੜ ਚੋਂ ਜਨਾਨੀ ਪੇਕੇ ਚੋਂ SHARABI ਠੇਕੇ ਚੋਂ ਤੇ ਵੇਹਲੇ ਸੈਅਰਚੇਟ ਚੋਂ ਕੱਢਣੇ ਬਹੁਤ ਔਖੇ ਨੇ...!,PJ_006,0,0,General Punjabi rural proverb/banter
+p1618,Indian_social,sarcasm,sarcasm,ਉਹ ਦਿਨ ਆ ਰਹੇ ਆ ਜਦੋਂ ਕੁੜੀਆਂ ਠੰਡ ਨਾਲ ਕੰਬਦੀਆਂ ਰਹਿਣਗੀਆਂ ਪਰ ਵਿਆਹ ਦੇ ਫੰਕਸ਼ਨ ਤੇ ਸਵੈਟਰ ਨਹੀ ਪਾਉਣਗੀਆਂ,IN_005,0,1,Wedding fashion in winter; adjacent
+p1042,Punjabi_political,sarcasm,non_humorous,ਮੋਦੀ ਸੇਠ,NONE,0,0,Political figure (Modi); no political docs in KB
+p2185,Indian_social,sarcasm,sarcasm,ਕੁੱਝ ਲੋਕ ਤਾਂ ਇਦਾ ਖੁਸ਼ ਹੋ ਰਹੇ ਹਨ ਜਿਦਾ ਨਵਾਂ ਸਾਲ ਨਹੀਂ ਨਵੀਂ ਸਾਲੀ ਆਈ ਹੋਵੇ,PJ_008,1,1,Direct Jija-Saali wordplay (ਨਵਾਂ ਸਾਲ / ਨਵੀਂ ਸਾਲੀ)
+p306,Punjabi_political,sarcasm,sarcasm,ਪੁਲੀਸ ਨੂੰ ਕੈਪਟਨ ਸਰਕਾਰ ਨੇ ਦਿੱਤੀਆਂ ਵੋਟਾਂ ਵਾਸਤੇ ਬੁਲਟ ਪਰੂਫ ਗੱਡੀਆਂ,NONE,0,0,Punjab politics (Captain govt); no political docs
+p2149,Punjabi_social,sarcasm,sarcasm,"ਛੱਡ ਦਿੰਦੀ Message ਤੂੰ SEEN ਕਰਕੇ, ਹੋਰ ਕਿਹੜੇ ਬਾਪੂ ਨਾਲ Tu ਗੱਲਾਂ ਮਾਰਦੀ।",PJ_004,0,0,Flirting/seen-zoned banter; not in KB
+p1039,Punjabi_political,sarcasm,sarcasm,"ਠੰਡ ਕਾਰਨ ਭਾਰੀ ਨੁਕਸਾਨ, ਚਾਹ ਪੀਂਦੇ ਸਮੇਂ ਹਥ ਕੰਬਣ ਨਾਲ ਅੱਧਾ ਬਿਸਕੁਟ ਚਾਹ ਵਿਚ ਡਿਗਿਆ, ਸਰਕਾਰ ਕੋਲੋਂ ਕੀਤੀ ਭਾਰੀ ਮੁਆਵਜੇ ਦੀ ਮੰਗ 😂",PJ_009,1,1,Direct Chaah/tea comedic hyperbole
+p1760,Punjabi_political,sarcasm,sarcasm,ਜੇ ਮੋਦੀ ਰਿਹਾ ਤਾਂ ਪੈਟਰੋਲ ਐਦਾ ਮਿਲੂ,NONE,0,0,Political/petrol meme; no political docs
+p222,Punjabi_social,other_humor,sarcasm,"ਪਿੰਡ ਛੱਡ ਚੰਡੀਗੜ੍ਹ ਲੈ ਲਏ ਦਾਖਲੇ... ਤਾਂਹੀ ਤਾਂ ਅੰਨਦਾਤੇ ਮਰਦੇ, ਲੈ-ਲੈ ਫਾਹੇ ਬਈ",PJ_006,0,1,Agrarian/village migration irony; adjacent to Jatt agrarian
+p234,Indian_social,other_humor,sarcasm,"ਬੱਚਾ: ਮੰਮੀ ਤੇਰਾ ਵਿਆਹ ਕਿਦੇ ਨਾਲ ਹੋਇਆ ਸੀ...
+
+
+ਮੰਮੀ: ਮਰਜਾਣਿਆਂ ਤੇਰੇ ਪਿਓ ਨਾਲ, ਹੋਰ ਕਿਦੇ ਨਾਲ ਹੋਣਾ ਸੀ..
+
+
+ਬੱਚਾ: ਆਹ ਵੀ ਕੋਈ ਵਿਆਹ ਹੋਇਆ ਸਾਲਾ ਘਰ ਦੇ ਬੰਦੇ ਨਾਲ ਹੀ ਕਰਾ ਲਿਆ, ਹੋਰ ਲੋਕੀ ਮਰ ਗਏ ਸੀ... :D",IN_005,0,0,Family marriage joke; no exact KB trope
+p1032,Punjabi_social,sarcasm,sarcasm,"ਪਤਲੂ ਮੈਨੂੰ ਵਿਆਹ ਕੇ ਲੈ ਜਾਵੇ Plz ਤੁਹਾਡੇ ਬਿਨਾਂ ਮੇਰਾ ਦਿਲ ਨਹੀ ਲਗਦਾ, Moto ਤੈਨੂੰ ਵਿਆਹ ਕੇ ਲੈ ਤਾ ਜਾਵਾ ਪਰ ਮੇਰੀ ਬੇਬੇ ਨੂੰ ਨੂਹ ਚਾਹੀਦੀ ਹੈ ਚੁੜੇਲ ਨਹੀ",IN_005,0,0,Wedding/mother-in-law banter; not in KB
+p058,Punjabi_social,sarcasm,non_humorous,"ਨਜ਼ਰਾਂ ਦਾ ਖੇਲ ਤਾਂ ਜਵਾਕ ਖੇਡਿਆ ਕਰਦੇ ਨੇ, ਜੱਟੀ ਤਾਂ ਜਦੋਂ ਵੀ ਵਾਰ ਕਰਦੀ ਏ ਦਿਲ ਤੇ ਦਿਮਾਗ ਤੇ ਕਰਦੀ ਆ",PJ_006,0,1,Jatti pride/attitude trope; adjacent to Jatt tropes
+p272,Punjabi_political,sarcasm,sarcasm,"ਕੈਪਟਨ ਦਾ ਐਲਾਨ :- ਜਿਨ੍ਹਾਂ-ਜਿਨ੍ਹਾਂ ਵੀ ਨੌਕਰੀਆਂ ਲਈ ਫਾਰਮ ਭਰੇ ਸਨ ਉਹ ਆਪਣਾ ਨਾਮ ਪਟਵਾਰੀ ਕੋਲ ਲਿਖਾ ਦੇਣ, ਵਿਸਾਖੀ ਤੋਂ ਵਾਢੀਆਂ ਸ਼ੁਰੂ ਹਨ...!!!",NONE,0,0,Punjab politics/harvest satire; no political docs
+p018,Indian_social,other_humor,sarcasm,ਵਿਆਹ ਤੋਂ ਬਾਅਦ ਆਜ਼ਾਦੀ ਬਾਰੇ joke ਸੁਣਾਉਣਾ ਵੀ ਥੋੜ੍ਹਾ risky sport ਆ।,IN_005,0,0,Post-marriage freedom joke; not in KB
+p681,Punjabi_social,sarcasm,sarcasm,ਮੈਡਮ: ਮੱਝ ਪੂਛ ਕਿਉਂ ਹਿਲਾਉਂਦੀ ਆ? ਬੱਚਾ: ਕਿਉਂਕਿ ਪੂਛ ਚ ਇੰਨੀ ਤਾਕਤ ਨਹੀਂ ਕੀ ਉਹ ਮੱਝ ਨੂੰ ਹਿਲਾ ਸਕੇ,PJ_002,0,1,Spontaneous clever wit/jugat
+p1287,Punjabi_social,sarcasm,non_humorous,ਬੇਬੇ ਬਿਨਾ ਨਾਨਕੇ ਨਈਂ ਸਾਰ ਪੁੱਛਦੇਬਾਪੂ ਬਿਨਾ ਦਾਦਕੇ ਨਾ ਸਿਰ ਤੇ ਹੱਥ ਰੱਖਦੇ,NONE,0,0,Emotional family reflection (nanake/dadke); not a KB trope
+p1014,Punjabi_social,sarcasm,sarcasm,ਤੁਹਾਡਾ ਸਟੇਟਸ ਦੇਖ ਕੇ ਜਦੋਂ ਕੋਈ ਏਦਾ ਕਹੇ। Plz send me ਤਾਂ ਸੱਚੀ ਧਰਮ ਨਾਲ ਸਰਪੰਚਾਂ ਵਾਲੀ feeling ਆਉਂਦੀ ਆ।,PJ_001,1,1,Direct Sarpanch trope (ਸਰਪੰਚਾਂ ਵਾਲੀ feeling)
+p2135,Indian_social,sarcasm,sarcasm,ਵਿਆਹ ਤੋਂ ਬਾਅਦ ਹੁਣ ਤੁਸੀਂ ਮੈਨੂੰ ਪਿਆਰ ਨਹੀਂ ਕਰਦੇ। ਲੈ ਦੱਸ? ਪਾਸ ਹੋਣ ਤੋਂ ਬਾਅਦ ਕੋਈ ਪੜ੍ਹਦਾ ਹੁੰਦਾ।,IN_005,0,0,Post-marriage love/exam analogy; not in KB
+p010,Punjabi_syaapa,other_humor,sarcasm,ਜਦੋਂ assignment ਦੀ deadline ਕੱਲ੍ਹ ਹੋਵੇ ਤੇ ਅੱਜ ਹੀ ਯਾਦ ਆਵੇ—ਇਹੀ ਅਸਲੀ ਸਿਆਪਾ ਆ।,PJ_003,1,1,Direct Syaapa trope (ਇਹੀ ਅਸਲੀ ਸਿਆਪਾ ਆ)
+p2104,Punjabi_political,other_humor,sarcasm,ਕਿੰਨੀ ਵਾਰ ਕਿਹਾ ਆ ਕੇ SINGLE ਹੀ ਆ ਹੁਣ ਸਰਕਾਰੀ ਨੌਕਰੀ ਤਾਂ ਬਣਵਾਉਣ ਤੋਂ ਰਹੇ,NONE,0,0,Single/govt-job political sarcasm; not in KB
+p1004,Punjabi_social,other_humor,other_humor,ਬੇਬੇ :- ਅੱਜ ਰਿਸ਼ਤੇ ਦਾਰ ਆਏ ਆ ਤੇ ਉਹ ਤੇਰੇ ਕਮਰੇ ਚ ਸੌਣ ਗੇ ਕੁੜੀ:-,IN_005,0,1,Relatives visiting/room trope; adjacent
+p237,Indian_social,sarcasm,sarcasm,"ਜਵਾਈ 14 ਕੁ ਦਿਨਾਂ ਤੋਂ ਸਹੁਰੇ ਘਰ ਸੀ
+
+
+ਸੱਸ: ਬੇਟਾ ਘਰ ਕਦੋਂ ਜਾਣਾ?
+
+
+ਜਵਾਈ: ਕਿਉਂ ਜੀ?
+
+
+ਸੱਸ: ਬੇਟਾ ਬਹੁਤ ਦਿਨ ਹੋ ਗਏ ਤੁਹਾਨੂੰ
+
+
+ਜਵਾਈ: ਤੁਹਾਡੀ ਬੇਟੀ ਵੀ ਤਾਂ ਸਾਡੇ ਘਰ 6-6 ਮਹੀਨੇ ਲਾ ਆਉਂਦੀ ਹੈ
+
+
+ਸੱਸ: ਬੇਟਾ ਜੀ ਉਹ ਵਿਆਹੀ ਹੋਈ ਹੈ
+
+
+ਜਵਾਈ: ਸਾਲਿਓ ਨਾਂ ਮੈਂ ਇੱਥੇ ਅਗਵਾ ਕਰਕੇ ਲਿਆਂਦਾ ਗਿਆ ਹਾਂ?",PJ_008,0,1,In-laws/jawaei banter; adjacent to Jija-Saali
+p022,Punjabi_social,other_humor,non_humorous,"ਕੰਮ ਤਾਂ ਕੁਝ ਕੀਤਾ ਨਹੀਂ, ਪਰ attitude ਐਵੇਂ ਜਿਵੇਂ ਪਿੰਡ ਦਾ ਸਰਪੰਚ ਹੋਵੇ।",PJ_001,1,1,Direct Sarpanch trope (ਪਿੰਡ ਦਾ ਸਰਪੰਚ)
+p1617,Indian_social,sarcasm,sarcasm,ਪਤਾ ਨਹੀ ਉਹ ਦਿਨ ਕਦੋ ਆਵੇਗਾ ਜਦੋ ਮੈ ਰਾਤ ਨੂੰ ਘਰ ਜਾਂਦੇ ਹੋਏ ਘਰਵਾਲੀ ਨੂੰ ਫੋਨ ਕਰਕੇ ਪੁੱਛੂ ਕਿ ਕੁਝ ਲੈ ਕੇ ਆਉਣਾ ਤਾਂ ਦੱਸਦੇ,IN_005,0,0,Domestic marriage wish; not in KB
+p157,Indian_social,sarcasm,sarcasm,ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਮੁੰਡੇ ਨੇ ਕੁੜੀ ਨੂੰ ਕਿਹਾ ਸੀ ਬਸ ਤੂੰ ਹਾਂ ਕਰਦੇ ਸਾਰੀ ਦੁਨੀਆਂ ਤੇਰੇ ਕਦਮਾਂ ਵਿੱਚ ਰੱਖ ਦੇਵਾਂਗਾ। ਬੰਦਾ ਜੁਬਾਨ ਦਾ ਪੱਕਾ ਨਿਕਲਿਆ।,IN_005,0,0,Pre-marriage promise joke; not in KB
+p079,Punjabi_social,sarcasm,sarcasm,"ਬੇਬੇ ਮੈਂ ਵਿਆਹ ਉਹਦੇ ਨਾਲ ਕਰਾਂਗਾ ਜਿਹੜੀ ਮੇਰੀ ਬੁੱਢੀ ਬੇਬੇ ਦੀ ਸੇਵਾ ਕਰੇਗੀ।
+
+
+ਬੇਬੇ ਨੇ ਤਿੰਨ ਚਾਰ ਚਪੇੜਾਂ ਮਾਰੀਆਂ— ਵੇ ਕੰਜਰਾ ਬੁੱਢੀ ਕਿਹਨੂੰ ਕਹਿੰਦਾ ਏ।",IN_007,1,1,Direct maternal slapping/discipline hyperbole (ਚਪੇੜਾਂ)
+p265,,dark_humor,sarcasm,,,,,
+p546,,sarcasm,non_humorous,,,,,
+p340,,dark_humor,sarcasm,,,,,
+p2157,,sarcasm,sarcasm,,,,,
+p017,,sarcasm,sarcasm,,,,,
+p786,,sarcasm,sarcasm,,,,,
+p1506,,sarcasm,sarcasm,,,,,
+p907,,sarcasm,sarcasm,,,,,
+p532,,sarcasm,sarcasm,,,,,
+p101,,sarcasm,sarcasm,,,,,
+p2137,,sarcasm,sarcasm,,,,,
+p1511,,sarcasm,non_humorous,,,,,
+p554,,sarcasm,sarcasm,,,,,
+p2167,,sarcasm,sarcasm,,,,,
+p190,,sarcasm,sarcasm,,,,,
+p793,,sarcasm,sarcasm,,,,,
