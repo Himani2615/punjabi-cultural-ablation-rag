@@ -5,9 +5,9 @@ google_muril-base-cased_3class_oracle_B_seed100_preds.csv,371,0.7412,0.4919,351,
 google_muril-base-cased_3class_oracle_B_seed2024_preds.csv,371,0.7197,0.4759,357,0.7227,0.471,14,0.6429,0.3913,0.8009,0.6269,0.0,15.0,0.4667,0.3371
 google_muril-base-cased_3class_oracle_C_seed100_preds.csv,371,0.7574,0.5053,351,0.7521,0.4932,20,0.85,0.4595,0.8246,0.6914,0.0,24.0,0.625,0.3256
 google_muril-base-cased_3class_oracle_C_seed2024_preds.csv,371,0.7143,0.4704,357,0.7171,0.465,14,0.6429,0.3913,0.8,0.6113,0.0,15.0,0.5333,0.3258
-xlm-roberta-base_3class_dense_B_seed100_preds.csv,371,0.7385,0.489,351,0.7436,0.4849,20,0.65,0.2626,,,,,,
+xlm-roberta-base_3class_dense_B_seed100_preds.csv,371,0.7385,0.489,351,0.7436,0.4849,20,0.65,0.2626,,,,24.0,0.5417,0.317
 xlm-roberta-base_3class_dense_B_seed2024_preds.csv,371,0.6846,0.4411,357,0.6947,0.4405,14,0.4286,0.2222,,,,,,
 xlm-roberta-base_3class_dense_B_seed42_preds.csv,371,0.7224,0.482,350,0.7257,0.4767,21,0.6667,0.2667,,,,,,
-xlm-roberta-base_3class_dense_D_seed100_preds.csv,371,0.7197,0.4769,351,0.7236,0.4721,20,0.65,0.2626,,,,,,
+xlm-roberta-base_3class_dense_D_seed100_preds.csv,371,0.7197,0.4769,351,0.7236,0.4721,20,0.65,0.2626,,,,24.0,0.5417,0.3285
 xlm-roberta-base_3class_dense_D_seed2024_preds.csv,371,0.6846,0.4456,357,0.6947,0.4456,14,0.4286,0.2222,,,,,,
 xlm-roberta-base_3class_dense_D_seed42_preds.csv,371,0.717,0.4725,350,0.7229,0.4672,21,0.619,0.2626,,,,,,
